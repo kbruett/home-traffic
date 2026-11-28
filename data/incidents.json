@@ -15,17 +15,15 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 227,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599264019000",
-    "length_m": 733.028,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-11-28T23:39:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "delay_s": 86,
+    "description": "Stopped traffic",
+    "from": "Morris St",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599200014000",
+    "length_m": 78.6901,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-28T23:53:45Z",
+    "to": "Hill St"
    }
   ],
   "label": "Near home"
