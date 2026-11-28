@@ -15,23 +15,38 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 42,
+    "delay_s": 175,
     "description": "Stopped traffic",
-    "from": "Martin Luther King Ave",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713928013000",
-    "length_m": 60.541,
-    "roads": [],
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25648172440010002",
+    "length_m": 506.425897583,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
     "severity": 3,
-    "start": "2026-11-28T21:35:45Z",
-    "to": "Spring St"
+    "start": "2026-11-28T21:50:15Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 257,
+    "delay_s": 167,
+    "description": "Stopped traffic",
+    "from": "Clinton St",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25656828408014000",
+    "length_m": 87.6239,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-28T21:53:45Z",
+    "to": "Washington St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 276,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713932020000",
-    "length_m": 496.4882665246,
+    "length_m": 517.7070091615,
     "roads": [],
     "severity": 3,
     "start": "2026-11-28T20:55:45Z",
@@ -39,11 +54,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 187,
     "description": "Stopped traffic",
-    "from": "Lafayette Ave / Morris St",
+    "from": "Dumont Pl",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599224014000",
-    "length_m": 212.4074058395,
+    "length_m": 162.0306076782,
     "roads": [],
     "severity": 3,
     "start": "2026-11-28T21:43:15Z",
@@ -51,15 +66,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 206,
-    "description": "Backed up traffic",
+    "delay_s": 185,
+    "description": "Slow traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599264043001",
-    "length_m": 708.4472222118,
+    "length_m": 812.863201215,
     "roads": [
      "NJ-124"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-11-28T21:26:15Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
