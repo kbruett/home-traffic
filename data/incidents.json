@@ -15,37 +15,13 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25645287280003000",
-    "length_m": 43.6063153467,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-11-28T22:09:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 191,
-    "description": "Stopped traffic",
-    "from": "Clinton St",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25656828408014000",
-    "length_m": 87.6239,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-11-28T21:53:45Z",
-    "to": "Washington St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 255,
-    "description": "Stopped traffic",
+    "delay_s": 115,
+    "description": "Backed up traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713932020000",
-    "length_m": 468.2070446492,
+    "length_m": 450.927,
     "roads": [],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-11-28T20:55:45Z",
     "to": "US-202/Speedwell Ave (Spring St)"
    }
