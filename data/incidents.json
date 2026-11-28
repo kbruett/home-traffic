@@ -15,11 +15,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 169,
+    "delay_s": 42,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713928013000",
+    "length_m": 60.541,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-28T21:35:45Z",
+    "to": "Spring St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 257,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713932020000",
-    "length_m": 517.707,
+    "length_m": 496.4882665246,
     "roads": [],
     "severity": 3,
     "start": "2026-11-28T20:55:45Z",
@@ -27,11 +39,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 173,
+    "delay_s": 137,
+    "description": "Stopped traffic",
+    "from": "Lafayette Ave / Morris St",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599224014000",
+    "length_m": 212.4074058395,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-28T21:43:15Z",
+    "to": "South St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 206,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599264043001",
-    "length_m": 559.404163877,
+    "length_m": 708.4472222118,
     "roads": [
      "NJ-124"
     ],
