@@ -15,27 +15,27 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 200,
+    "delay_s": 148,
+    "description": "Stopped traffic",
+    "from": "Morris St (Spring St)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713932020000",
+    "length_m": 450.927,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-28T20:55:45Z",
+    "to": "US-202/Speedwell Ave (Spring St)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 127,
     "description": "Stopped traffic",
     "from": "Lafayette Ave / Morris St",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599224014000",
     "length_m": 212.4074058395,
     "roads": [],
     "severity": 3,
-    "start": "2026-11-28T21:11:45Z",
+    "start": "2026-11-28T21:22:45Z",
     "to": "South St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 155,
-    "description": "Backed up traffic",
-    "from": "Morris St (Spring St)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713932020000",
-    "length_m": 496.488,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-11-28T20:55:45Z",
-    "to": "US-202/Speedwell Ave (Spring St)"
    }
   ],
   "label": "Near home"
