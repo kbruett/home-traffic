@@ -12,20 +12,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 111,
-    "description": "Backed up traffic",
-    "from": "Morris St (Spring St)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713932020000",
-    "length_m": 490.339,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-11-28T22:55:45Z",
-    "to": "US-202/Speedwell Ave (Spring St)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
