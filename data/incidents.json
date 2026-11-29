@@ -15,15 +15,45 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 86,
+    "delay_s": 146,
     "description": "Stopped traffic",
-    "from": "Morris St",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599200014000",
-    "length_m": 78.6901,
-    "roads": [],
+    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599152010001",
+    "length_m": 149.488,
+    "roads": [
+     "US-202 N"
+    ],
     "severity": 3,
-    "start": "2026-11-28T23:53:45Z",
-    "to": "Hill St"
+    "start": "2026-11-29T00:01:15Z",
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 184,
+    "description": "Backed up traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599192027001",
+    "length_m": 645.6299941143,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
+    "start": "2026-11-28T23:55:15Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 211,
+    "description": "Backed up traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599264059000",
+    "length_m": 779.178155388,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
+    "start": "2026-11-28T23:55:15Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
