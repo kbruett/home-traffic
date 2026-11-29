@@ -12,7 +12,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 151,
+    "description": "Stopped traffic",
+    "from": "Abbett Ave (Martin Luther King Ave)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659713896013000",
+    "length_m": 203.414,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-29T14:54:15Z",
+    "to": "Spring St (Martin Luther King Ave)"
+   }
+  ],
   "label": "Near home"
  }
 }
