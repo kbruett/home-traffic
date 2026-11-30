@@ -37,11 +37,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 78,
+    "delay_s": 141,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659714776024000",
-    "length_m": 484.9283343676,
+    "length_m": 755.5528175233,
     "roads": [],
     "severity": 3,
     "start": "2026-11-30T12:17:15Z",
@@ -49,11 +49,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 109,
+    "delay_s": 275,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662600252016000",
-    "length_m": 400.4685254741,
+    "length_m": 538.1848020099,
     "roads": [],
     "severity": 3,
     "start": "2026-11-30T12:27:15Z",
@@ -61,23 +61,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 93,
-    "description": "Backed up traffic",
-    "from": "exit [163]",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883656019000",
-    "length_m": 771.6017668683,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-11-30T14:16:15Z",
-    "to": "State Route 17"
+    "delay_s": 145,
+    "description": "Stopped traffic",
+    "from": "CR-681/Totowa Rd (Riverview Dr/CR-640)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25679913764028001",
+    "length_m": 403.5401204858,
+    "roads": [
+     "County Hwy-640"
+    ],
+    "severity": 3,
+    "start": "2026-11-30T14:28:45Z",
+    "to": "US-46 (Riverview Dr/CR-640)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 77,
+    "delay_s": 86,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662600252008000",
-    "length_m": 2079.7894850677,
+    "length_m": 1936.7459346657,
     "roads": [
      "I-80 W"
     ],
@@ -87,11 +89,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 95,
+    "delay_s": 25,
     "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "from": "Exit 61 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25700112112008003",
-    "length_m": 2249.2002961967,
+    "length_m": 1181.6965411887,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -99,26 +101,27 @@
     "severity": 1,
     "start": "2026-11-30T12:10:45Z",
     "to": "Madison Ave/Exit 58 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 31,
-    "description": "Heavy traffic",
-    "from": "NJ-4/Exit 161 (Garden State Pkwy)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883376057001",
-    "length_m": 1201.5135965432,
-    "roads": [
-     "Garden State Pkwy N"
-    ],
-    "severity": 1,
-    "start": "2026-11-30T14:25:15Z",
-    "to": "NJ-17/Exit 163 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 143,
+    "description": "Backed up traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25656828380012000",
+    "length_m": 573.761,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-11-30T14:34:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   }
+  ],
   "label": "Near home"
  }
 }
