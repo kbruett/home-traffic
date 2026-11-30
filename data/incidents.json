@@ -37,21 +37,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 214,
+    "delay_s": 115,
     "description": "Stopped traffic",
-    "from": "Browertown Rd (McBride Ave)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25688570116028000",
-    "length_m": 534.0941634582,
-    "roads": [
-     "County Hwy-639"
-    ],
+    "from": "NJ-20 exit [60]",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25702997504033001",
+    "length_m": 396.4865656341,
+    "roads": [],
     "severity": 3,
-    "start": "2026-11-30T20:55:15Z",
-    "to": "Hillery St (McBride Ave)"
+    "start": "2026-11-30T23:20:15Z",
+    "to": "McLean Blvd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 191,
+    "delay_s": 246,
     "description": "Stopped traffic",
     "from": "Lakeview Ave",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25702997532009000",
@@ -63,11 +61,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 118,
+    "delay_s": 124,
     "description": "Stopped traffic",
     "from": "Broadway/Martin Luther King Way (McLean Blvd/NJ-20)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25708768336001001",
-    "length_m": 642.3737718246,
+    "length_m": 719.6044541337,
     "roads": [
      "NJ-20 S"
     ],
@@ -77,51 +75,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 130,
+    "delay_s": 186,
     "description": "Backed up traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25651057796036000",
-    "length_m": 390.771,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-11-30T23:24:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 51,
-    "description": "Backed up traffic",
-    "from": "NJ-20 exit [60]",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25702997504033001",
-    "length_m": 396.4865656341,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-11-30T23:20:15Z",
-    "to": "McLean Blvd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 248,
-    "description": "Slow traffic",
-    "from": "NJ-17/Exit 163 (Garden State Pkwy)",
+    "from": "Paramus Rd/Exit 160 (Garden State Pkwy)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25711653976017000",
-    "length_m": 5063.5586729132,
+    "length_m": 2537.5141011333,
     "roads": [
      "Garden State Pkwy S"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-11-30T20:12:15Z",
     "to": "US-46/Exit 157 (Garden State Pkwy)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 149,
+    "delay_s": 101,
     "description": "Slow traffic",
     "from": "Garden State Pkwy/Exit 62 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25711653996024000",
-    "length_m": 2606.4766558815,
+    "length_m": 2657.1375845726,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -134,22 +106,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 130,
-    "description": "Backed up traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25651057796036000",
-    "length_m": 390.771,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-11-30T23:24:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
