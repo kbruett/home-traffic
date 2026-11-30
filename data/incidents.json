@@ -12,7 +12,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 63,
+    "description": "Heavy traffic",
+    "from": "Harter Rd/Exit 33 (I-287)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25671255276008000",
+    "length_m": 3021.9,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-11-30T08:21:45Z",
+    "to": "Morris Ave/Exit 36 (I-287)"
+   }
+  ],
   "label": "Near home"
  }
 }
