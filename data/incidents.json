@@ -37,11 +37,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 272,
+    "delay_s": 78,
+    "description": "Stopped traffic",
+    "from": "US Highway 46",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659714776024000",
+    "length_m": 484.9283343676,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-30T12:17:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 109,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662600252016000",
-    "length_m": 538.1848020099,
+    "length_m": 400.4685254741,
     "roads": [],
     "severity": 3,
     "start": "2026-11-30T12:27:15Z",
@@ -49,23 +61,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 65,
+    "delay_s": 93,
     "description": "Backed up traffic",
-    "from": "US Highway 46",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659714776024000",
-    "length_m": 532.6818875581,
+    "from": "exit [163]",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883656019000",
+    "length_m": 771.6017668683,
     "roads": [],
     "severity": 2,
-    "start": "2026-11-30T12:17:15Z",
-    "to": "I-80 W"
+    "start": "2026-11-30T14:16:15Z",
+    "to": "State Route 17"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 94,
+    "delay_s": 77,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662600252008000",
-    "length_m": 1936.7459346657,
+    "length_m": 2079.7894850677,
     "roads": [
      "I-80 W"
     ],
@@ -75,11 +87,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 191,
+    "delay_s": 95,
     "description": "Slow traffic",
     "from": "Garden State Pkwy/Exit 62 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25700112112008003",
-    "length_m": 2813.8796998414,
+    "length_m": 2249.2002961967,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -90,17 +102,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 109,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 157 (Garden State Pkwy)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25711654056009000",
-    "length_m": 2068.287577289,
+    "delay_s": 31,
+    "description": "Heavy traffic",
+    "from": "NJ-4/Exit 161 (Garden State Pkwy)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883376057001",
+    "length_m": 1201.5135965432,
     "roads": [
      "Garden State Pkwy N"
     ],
     "severity": 1,
-    "start": "2026-11-30T13:38:15Z",
-    "to": "NJ-4/Exit 161 (Garden State Pkwy)"
+    "start": "2026-11-30T14:25:15Z",
+    "to": "NJ-17/Exit 163 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
