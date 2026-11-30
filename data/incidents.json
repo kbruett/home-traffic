@@ -37,41 +37,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 268,
-    "description": "Stopped traffic",
-    "from": "Lakeview Ave",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25702997532009000",
-    "length_m": 786.0435746796,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-11-30T23:07:45Z",
-    "to": "McLean Blvd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 59,
+    "delay_s": 46,
     "description": "Backed up traffic",
-    "from": "NJ-20 exit [60]",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25702997504033001",
-    "length_m": 396.4865656341,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-11-30T23:20:15Z",
-    "to": "McLean Blvd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 37,
-    "description": "Heavy traffic",
-    "from": "Bergen Toll Plaza (Garden State Pkwy)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25711653976017000",
-    "length_m": 2289.6792882975,
+    "from": "Broadway/Martin Luther King Way (McLean Blvd/NJ-20)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883012034000",
+    "length_m": 451.1540961292,
     "roads": [
-     "Garden State Pkwy S"
+     "NJ-20 S"
     ],
-    "severity": 1,
-    "start": "2026-11-30T20:12:15Z",
-    "to": "US-46/Exit 157 (Garden State Pkwy)"
+    "severity": 2,
+    "start": "2026-11-30T23:52:15Z",
+    "to": "US-46/Crooks Ave (McLean Blvd/NJ-20)"
    }
   ],
   "label": "Paramus commute"
