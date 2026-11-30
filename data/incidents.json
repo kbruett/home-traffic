@@ -37,7 +37,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 249,
+    "delay_s": 310,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25659714776024000",
@@ -49,7 +49,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 251,
+    "delay_s": 311,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662600252016000",
@@ -61,51 +61,35 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 152,
-    "description": "Backed up traffic",
-    "from": "Horseneck Rd (Hook Mountain Rd)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25671256640012001",
-    "length_m": 348.4679107586,
+    "delay_s": 115,
+    "description": "Stopped traffic",
+    "from": "Minnisink Rd exit [54]",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25679913740021000",
+    "length_m": 201.8914720418,
     "roads": [],
-    "severity": 2,
-    "start": "2026-11-30T13:35:15Z",
-    "to": "US-46/Chapin Rd (Hook Mountain Rd)"
+    "severity": 3,
+    "start": "2026-11-30T13:57:15Z",
+    "to": "Minnisink Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 163,
-    "description": "Backed up traffic",
-    "from": "Two Bridges Rd (CR-613)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25674142676013002",
-    "length_m": 764.8621338269,
-    "roads": [
-     "County Hwy-613"
-    ],
-    "severity": 2,
-    "start": "2026-11-30T13:01:45Z",
-    "to": "New Dutch Ln/Sherwood Ln (Passaic Ave/CR-613)"
+    "delay_s": 122,
+    "description": "Stopped traffic",
+    "from": "Midland Ave exit [62]",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25708768416009000",
+    "length_m": 704.0911869655,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-11-30T14:00:15Z",
+    "to": "Garden State Pkwy N"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 264,
-    "description": "Backed up traffic",
-    "from": "CR-681/Totowa Rd (Riverview Dr/CR-640)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25679913764028000",
-    "length_m": 974.3047180069,
-    "roads": [
-     "County Hwy-640"
-    ],
-    "severity": 2,
-    "start": "2026-11-30T12:40:45Z",
-    "to": "US-46 (Riverview Dr/CR-640)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 318,
+    "delay_s": 271,
     "description": "Backed up traffic",
     "from": "Garden State Pkwy/Exit 62 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25700112112008003",
-    "length_m": 3574.7925315533,
+    "length_m": 3362.4388631409,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -116,23 +100,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 93,
+    "delay_s": 174,
     "description": "Backed up traffic",
-    "from": "Midland Ave exit [62]",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25708768416009000",
-    "length_m": 704.0911869655,
-    "roads": [],
+    "from": "US-46/Exit 157 (Garden State Pkwy)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25711654056009000",
+    "length_m": 2296.4713856709,
+    "roads": [
+     "Garden State Pkwy N"
+    ],
     "severity": 2,
-    "start": "2026-11-30T13:55:15Z",
-    "to": "Garden State Pkwy N"
+    "start": "2026-11-30T13:38:15Z",
+    "to": "NJ-4/Exit 161 (Garden State Pkwy)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 157,
+    "delay_s": 156,
     "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662600252008000",
-    "length_m": 2777.252992177,
+    "length_m": 2904.5099725797,
     "roads": [
      "I-80 W"
     ],
@@ -142,44 +128,45 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 325,
+    "delay_s": 39,
+    "description": "Slow traffic",
+    "from": "NJ-23/Burgess Pl (NJ-23)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25677028284010002",
+    "length_m": 818.6798404386,
+    "roads": [
+     "NJ-23 S",
+     "NJ-23"
+    ],
+    "severity": 1,
+    "start": "2026-11-30T13:43:15Z",
+    "to": "I-80 (NJ-23)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 88,
     "description": "Slow traffic",
     "from": "Union Blvd/Exit 55 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25702997504016000",
-    "length_m": 5799.9105434103,
+    "length_m": 2881.1112379721,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
     ],
     "severity": 1,
     "start": "2026-11-30T13:08:45Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
+    "to": "NJ-19/Main St/Exit 57 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 57,
+    "delay_s": 63,
     "description": "Slow traffic",
     "from": "exit [163]",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883660035000",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883660035001",
     "length_m": 771.6017668683,
     "roads": [],
     "severity": 1,
-    "start": "2026-11-30T13:39:45Z",
+    "start": "2026-11-30T13:59:45Z",
     "to": "State Route 17"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 133,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 157 (Garden State Pkwy)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25711654056009000",
-    "length_m": 2562.8743618668,
-    "roads": [
-     "Garden State Pkwy N"
-    ],
-    "severity": 1,
-    "start": "2026-11-30T13:38:15Z",
-    "to": "Paramus Rd/Exit 160 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
