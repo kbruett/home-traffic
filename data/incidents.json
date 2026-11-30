@@ -37,18 +37,18 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 43,
-    "description": "Heavy traffic",
-    "from": "Squirrelwood Rd/Exit 56 (I-80)",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25694341096008000",
-    "length_m": 2690.6881952745,
+    "delay_s": 58,
+    "description": "Slow traffic",
+    "from": "NJ-20/Exit 60 (I-80)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25708768452032003",
+    "length_m": 1688.1214730634,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
     ],
     "severity": 1,
-    "start": "2026-11-30T11:39:15Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
+    "start": "2026-11-30T11:48:15Z",
+    "to": "Garden State Pkwy/Exit 62 (I-80)"
    }
   ],
   "label": "Paramus commute"
