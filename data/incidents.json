@@ -37,11 +37,39 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 58,
+    "delay_s": 87,
     "description": "Slow traffic",
-    "from": "NJ-20/Exit 60 (I-80)",
+    "from": "NJ-24/Exit 37 (I-287)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25651058268008001",
+    "length_m": 3257.6007585097,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-11-30T12:03:45Z",
+    "to": "I-80/Exit 41 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 45,
+    "description": "Slow traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25674142644016000",
+    "length_m": 1251.6542465921,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-11-30T11:58:15Z",
+    "to": "US-46/NJ-23/Exit 53 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 51,
+    "description": "Slow traffic",
+    "from": "Exit 61 (I-80)",
     "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25708768452032003",
-    "length_m": 1688.1214730634,
+    "length_m": 1460.6790703221,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
@@ -54,7 +82,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 135,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25662599496065000",
+    "length_m": 1117.31,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-11-30T12:03:45Z",
+    "to": "State Route 24"
+   }
+  ],
   "label": "Near home"
  }
 }
