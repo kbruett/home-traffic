@@ -15,11 +15,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 203,
+    "delay_s": 285,
+    "description": "Stopped traffic",
+    "from": "exit [39A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714280035000",
+    "length_m": 662.1566494593,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T12:34:45Z",
+    "to": "State Route 10"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 300,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024000",
-    "length_m": 532.6818875581,
+    "length_m": 755.5528175233,
     "roads": [],
     "severity": 3,
     "start": "2026-12-01T11:55:15Z",
@@ -27,7 +39,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 279,
+    "delay_s": 277,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
@@ -39,7 +51,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 251,
+    "delay_s": 130,
+    "description": "Stopped traffic",
+    "from": "I-280 exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
+    "length_m": 702.3609650381,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T12:18:15Z",
+    "to": "Essex Fwy"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 263,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485656024000",
@@ -53,25 +77,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 211,
-    "description": "Stopped traffic",
-    "from": "I-80 (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
-    "length_m": 2051.8876990282,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-01T12:07:45Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 153,
+    "delay_s": 213,
     "description": "Backed up traffic",
     "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
-    "length_m": 796.329,
+    "length_m": 898.703,
     "roads": [
      "County Hwy-650"
     ],
@@ -81,23 +91,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 78,
+    "delay_s": 203,
     "description": "Backed up traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
-    "length_m": 702.3609650381,
-    "roads": [],
+    "from": "Livingston Ave/Exit 5B (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766880008000",
+    "length_m": 2172.3004980208,
+    "roads": [
+     "I-280 E"
+    ],
     "severity": 2,
-    "start": "2026-12-01T12:18:15Z",
-    "to": "Essex Fwy"
+    "start": "2026-12-01T12:21:15Z",
+    "to": "Pleasant Valley Way/Exit 7 (I-280)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 52,
+    "delay_s": 184,
     "description": "Slow traffic",
-    "from": "Parsippany Rd/Exit 40 (I-287)",
+    "from": "I-80/Exit 41 (I-287)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828700016000",
-    "length_m": 1615.6254010703,
+    "length_m": 5071.730522244,
     "roads": [
      "I-287 S"
     ],
@@ -107,11 +119,39 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 112,
+    "delay_s": 69,
     "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "from": "I-287/Exit 43 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829236080000",
+    "length_m": 1644.4808410854,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T12:30:15Z",
+    "to": "I-280/Exit 47A (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 44,
+    "description": "Slow traffic",
+    "from": "I-80/Smith Rd (I-80 Exp)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600184016001",
+    "length_m": 915.5626464403,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T12:34:15Z",
+    "to": "I-280/US-46 (I-80 Exp)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 113,
+    "description": "Slow traffic",
+    "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600256032000",
-    "length_m": 2777.252992177,
+    "length_m": 2338.3629389212,
     "roads": [
      "I-80 W"
     ],
@@ -121,17 +161,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 85,
+    "delay_s": 46,
     "description": "Slow traffic",
-    "from": "Livingston Ave/Exit 5B (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766880008000",
-    "length_m": 1487.9121630998,
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679912600016000",
+    "length_m": 1232.4159235396,
     "roads": [
      "I-280 E"
     ],
     "severity": 1,
-    "start": "2026-12-01T12:21:15Z",
-    "to": "Pleasant Valley Way/Exit 7 (I-280)"
+    "start": "2026-12-01T12:35:15Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 125,
+    "description": "Slow traffic",
+    "from": "I-80 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
+    "length_m": 2051.8876990282,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T12:07:45Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -148,7 +202,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 162,
+    "delay_s": 191,
     "description": "Stopped traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
@@ -160,11 +214,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 153,
+    "delay_s": 213,
     "description": "Backed up traffic",
     "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
-    "length_m": 796.329,
+    "length_m": 898.703,
     "roads": [
      "County Hwy-650"
     ],
