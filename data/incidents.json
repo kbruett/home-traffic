@@ -37,15 +37,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 205,
+    "delay_s": 69,
     "description": "Stopped traffic",
-    "from": "US-46 exit [53]",
-    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25677028196017000",
-    "length_m": 376.5367475957,
-    "roads": [],
+    "from": "Broadway/Martin Luther King Way (McLean Blvd/NJ-20)",
+    "id": "TTI-d6105829-532b-44da-8e9e-9c0fbba8d424-TTL25705883012034001",
+    "length_m": 451.1540961292,
+    "roads": [
+     "NJ-20 S"
+    ],
     "severity": 3,
-    "start": "2026-12-01T00:14:45Z",
-    "to": "NJ-23"
+    "start": "2026-12-01T00:16:45Z",
+    "to": "US-46/Crooks Ave (McLean Blvd/NJ-20)"
    }
   ],
   "label": "Paramus commute"
