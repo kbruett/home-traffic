@@ -12,7 +12,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 88,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
+    "length_m": 43.6063,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T20:09:45Z",
+    "to": "Littleton Rd"
+   }
+  ],
   "label": "Near home"
  }
 }
