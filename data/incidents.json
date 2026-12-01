@@ -12,7 +12,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 119,
+    "description": "Backed up traffic",
+    "from": "Spring St (Morris St)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599180036000",
+    "length_m": 412.833,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-12-01T19:20:15Z",
+    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
+   }
+  ],
   "label": "Near home"
  }
 }
