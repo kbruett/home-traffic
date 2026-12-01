@@ -15,7 +15,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 189,
+    "delay_s": 196,
     "description": "Backed up traffic",
     "from": "I-287 exit [43A-B]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651058516016000",
@@ -24,20 +24,6 @@
     "severity": 2,
     "start": "2026-12-01T14:28:45Z",
     "to": "I-287 S"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 26,
-    "description": "Slow traffic",
-    "from": "I-280/Exit 47A (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600256032000",
-    "length_m": 938.3004993253,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-01T11:55:45Z",
-    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Montclair commute"
