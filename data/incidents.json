@@ -15,17 +15,41 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 119,
-    "description": "Backed up traffic",
-    "from": "Spring St (Morris St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599180036000",
-    "length_m": 412.833,
+    "delay_s": 54,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
+    "length_m": 43.6063153467,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T19:36:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 148,
+    "description": "Stopped traffic",
+    "from": "I-287 (James St)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599152012000",
+    "length_m": 309.7664613629,
     "roads": [
-     "County Hwy-510"
+     "County Hwy-663"
     ],
+    "severity": 3,
+    "start": "2026-12-01T19:32:45Z",
+    "to": "NJ-24/South St (James St)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 145,
+    "description": "Backed up traffic",
+    "from": "Atno Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828372014000",
+    "length_m": 275.065,
+    "roads": [],
     "severity": 2,
-    "start": "2026-12-01T19:20:15Z",
-    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
+    "start": "2026-12-01T19:33:45Z",
+    "to": "Speedwell Ave"
    }
   ],
   "label": "Near home"
