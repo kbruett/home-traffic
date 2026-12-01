@@ -15,7 +15,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 103,
+    "delay_s": 152,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287028019000",
+    "length_m": 246.7933563756,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T20:28:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 58,
     "description": "Stopped traffic",
     "from": "State Route 10",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
@@ -39,11 +51,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 180,
+    "delay_s": 200,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172440010000",
+    "length_m": 682.1739811459,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-01T20:29:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 235,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020002",
-    "length_m": 430.967839576,
+    "length_m": 624.552108033,
     "roads": [
      "County Hwy-650"
     ],
@@ -53,7 +80,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 98,
+    "delay_s": 100,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
@@ -65,11 +92,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 92,
+    "delay_s": 47,
     "description": "Backed up traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600244024001",
-    "length_m": 755.5528175233,
+    "length_m": 532.6818875581,
     "roads": [],
     "severity": 2,
     "start": "2026-12-01T20:13:45Z",
@@ -77,11 +104,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 77,
+    "delay_s": 74,
     "description": "Slow traffic",
-    "from": "I-280/Exit 47A (I-80)",
+    "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308016001",
-    "length_m": 1809.7016162767,
+    "length_m": 1848.6383697516,
     "roads": [
      "I-80 W"
     ],
@@ -91,17 +118,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 36,
+    "delay_s": 56,
     "description": "Slow traffic",
-    "from": "Laurel Ave/Exit 6 (I-280)",
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
+    "length_m": 1336.195281501,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T20:29:45Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 66,
+    "description": "Slow traffic",
+    "from": "Livingston Ave/Exit 5B (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25697225204016000",
-    "length_m": 669.8067212844,
+    "length_m": 1748.7366194354,
     "roads": [
      "I-280 W"
     ],
     "severity": 1,
     "start": "2026-12-01T20:26:45Z",
-    "to": "Livingston Ave/Exit 5B (I-280)"
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -118,7 +159,19 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 103,
+    "delay_s": 152,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287028019000",
+    "length_m": 246.7933563756,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T20:28:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 58,
     "description": "Stopped traffic",
     "from": "State Route 10",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
@@ -142,17 +195,46 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 180,
+    "delay_s": 200,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172440010000",
+    "length_m": 682.1739811459,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-01T20:29:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 235,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020002",
-    "length_m": 430.967839576,
+    "length_m": 624.552108033,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 3,
     "start": "2026-12-01T20:19:45Z",
     "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 179,
+    "description": "Slow traffic",
+    "from": "Lafayette Ave/Exit 36 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828924032000",
+    "length_m": 3438.4181375426,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T20:09:15Z",
+    "to": "Parsippany Rd/Exit 40 (I-287)"
    }
   ],
   "label": "Near home"
