@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 253,
+    "delay_s": 149,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020002",
-    "length_m": 624.552108033,
+    "length_m": 390.7707452635,
     "roads": [
      "County Hwy-650"
     ],
@@ -29,11 +29,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 267,
+    "delay_s": 132,
+    "description": "Backed up traffic",
+    "from": "Bloomfield Ave (Prospect Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537856019004",
+    "length_m": 506.5559037496,
+    "roads": [
+     "County Hwy-577"
+    ],
+    "severity": 2,
+    "start": "2026-12-01T23:27:45Z",
+    "to": "I-280 (Prospect Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 98,
     "description": "Slow traffic",
-    "from": "I-80 (I-280)",
+    "from": "New Rd/Exit 1 (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679912748016000",
-    "length_m": 4442.3155147016,
+    "length_m": 2528.060792729,
     "roads": [
      "I-280 E"
     ],
@@ -56,11 +70,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 253,
+    "delay_s": 149,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020002",
-    "length_m": 624.552108033,
+    "length_m": 390.7707452635,
     "roads": [
      "County Hwy-650"
     ],
@@ -70,23 +84,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 86,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713928013000",
-    "length_m": 60.541,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-01T22:21:15Z",
-    "to": "Spring St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 281,
+    "delay_s": 160,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713932020000",
-    "length_m": 450.9270525761,
+    "length_m": 312.556,
     "roads": [],
     "severity": 3,
     "start": "2026-12-01T21:25:45Z",
