@@ -15,7 +15,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 44,
+    "delay_s": 60,
     "description": "Backed up traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024000",
@@ -27,17 +27,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 34,
+    "delay_s": 60,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600256032000",
-    "length_m": 721.7019071723,
+    "length_m": 1881.7176328643,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-01T11:55:45Z",
-    "to": "Beverwyck Rd/Exit 45 (I-80)"
+    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Montclair commute"
@@ -54,7 +54,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 400,
+    "delay_s": 411,
     "description": "Stopped traffic",
     "from": "Revere Rd",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484648014000",
