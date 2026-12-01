@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 100,
+    "delay_s": 203,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024000",
-    "length_m": 509.0915953273,
+    "length_m": 532.6818875581,
     "roads": [],
     "severity": 3,
     "start": "2026-12-01T11:55:15Z",
@@ -27,31 +27,111 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 198,
-    "description": "Backed up traffic",
+    "delay_s": 279,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
+    "length_m": 538.1848020099,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T12:13:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 251,
+    "description": "Stopped traffic",
+    "from": "exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485656024000",
+    "length_m": 1124.3708402846,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-01T12:17:45Z",
+    "to": "Edwards Rd exit [1]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 211,
+    "description": "Stopped traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
     "length_m": 2051.8876990282,
     "roads": [
      "I-280 E"
     ],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-01T12:07:45Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 85,
+    "delay_s": 153,
+    "description": "Backed up traffic",
+    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
+    "length_m": 796.329,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 2,
+    "start": "2026-12-01T12:19:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 78,
+    "description": "Backed up traffic",
+    "from": "I-280 exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
+    "length_m": 702.3609650381,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-01T12:18:15Z",
+    "to": "Essex Fwy"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 52,
     "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
+    "from": "Parsippany Rd/Exit 40 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828700016000",
+    "length_m": 1615.6254010703,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T12:22:15Z",
+    "to": "NJ-24/Exit 37 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 112,
+    "description": "Slow traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600256032000",
-    "length_m": 2134.8177868691,
+    "length_m": 2777.252992177,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-01T11:55:45Z",
     "to": "I-287/Exit 43 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 85,
+    "description": "Slow traffic",
+    "from": "Livingston Ave/Exit 5B (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766880008000",
+    "length_m": 1487.9121630998,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T12:21:15Z",
+    "to": "Pleasant Valley Way/Exit 7 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -68,15 +148,29 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 131,
-    "description": "Backed up traffic",
+    "delay_s": 162,
+    "description": "Stopped traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
-    "length_m": 1117.31,
+    "length_m": 1117.3077206131,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-01T12:12:45Z",
     "to": "State Route 24"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 153,
+    "description": "Backed up traffic",
+    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
+    "length_m": 796.329,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 2,
+    "start": "2026-12-01T12:19:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
