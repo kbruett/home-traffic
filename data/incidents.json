@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 422,
+    "delay_s": 412,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25642401864034001",
-    "length_m": 1834.1482327726,
+    "length_m": 977.3361277239,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -30,11 +30,38 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 365,
+    "delay_s": 210,
+    "description": "Stopped traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356010000",
+    "length_m": 460.5717112319,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-01T22:16:45Z",
+    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 80,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T22:21:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 674,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444042001",
-    "length_m": 1246.2321082137,
+    "length_m": 1273.6625936921,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -45,11 +72,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 446,
+    "delay_s": 638,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020002",
-    "length_m": 933.7388087209,
+    "length_m": 1164.4828797068,
     "roads": [
      "County Hwy-650"
     ],
@@ -59,7 +86,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 165,
+    "delay_s": 189,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600244024001",
@@ -71,7 +98,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 111,
+    "delay_s": 169,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
@@ -83,11 +110,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 154,
+    "delay_s": 232,
     "description": "Stopped traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056001",
-    "length_m": 913.5767421984,
+    "length_m": 948.8023765619,
     "roads": [],
     "severity": 3,
     "start": "2026-12-01T22:06:45Z",
@@ -95,11 +122,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 132,
+    "delay_s": 88,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664016000",
-    "length_m": 924.4839808827,
+    "length_m": 735.704950661,
     "roads": [
      "I-280 E"
     ],
@@ -109,37 +136,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 150,
+    "delay_s": 143,
     "description": "Stopped traffic",
     "from": "exit [6]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702995944004000",
     "length_m": 195.3843987091,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-01T22:14:45Z",
+    "start": "2026-12-01T22:21:15Z",
     "to": "Laurel Ave"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 605,
+    "delay_s": 54,
     "description": "Backed up traffic",
-    "from": "Lafayette Ave/Exit 36 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287604000000",
-    "length_m": 8760.7029600426,
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485736024002",
+    "length_m": 864.8938207046,
     "roads": [
-     "I-287 N"
+     "I-280 W"
     ],
     "severity": 2,
-    "start": "2026-12-01T22:00:15Z",
-    "to": "US-46 (I-287)"
+    "start": "2026-12-01T22:23:15Z",
+    "to": "I-80 (I-280)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 320,
+    "delay_s": 362,
     "description": "Backed up traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679912748016000",
-    "length_m": 4649.2927776153,
+    "length_m": 4498.6764078969,
     "roads": [
      "I-280 E"
     ],
@@ -149,11 +176,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 175,
+    "delay_s": 159,
     "description": "Backed up traffic",
     "from": "NJ-10/Mount Pleasant Ave (Mount Pleasant Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537796011000",
-    "length_m": 696.9507490186,
+    "length_m": 626.1695191421,
     "roads": [
      "County Hwy-577"
     ],
@@ -163,11 +190,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 39,
+    "delay_s": 37,
     "description": "Slow traffic",
     "from": "NJ-53/Main St/Exit 39 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287496008001",
-    "length_m": 1471.5597631847,
+    "length_m": 1186.925945766,
     "roads": [
      "I-80 E"
     ],
@@ -177,30 +204,58 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 181,
+    "delay_s": 627,
+    "description": "Slow traffic",
+    "from": "Morris Ave/Exit 36 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287604000000",
+    "length_m": 10374.2498814125,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T22:00:15Z",
+    "to": "Intervale Rd/Exit 43 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 56,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308008000",
-    "length_m": 3831.4904105625,
+    "length_m": 1541.7205305364,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-01T21:18:45Z",
-    "to": "I-287/Exit 43 (I-80)"
+    "to": "Beverwyck Rd/Exit 45 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 82,
+    "delay_s": 55,
     "description": "Slow traffic",
     "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766732024000",
-    "length_m": 3054.5683309636,
+    "length_m": 2059.1508389867,
     "roads": [
      "I-280 E"
     ],
     "severity": 1,
     "start": "2026-12-01T22:08:15Z",
+    "to": "Laurel Ave/Exit 6 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 39,
+    "description": "Heavy traffic",
+    "from": "Livingston Ave/Exit 5B (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766880016001",
+    "length_m": 2338.5287935648,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-01T22:24:15Z",
     "to": "Pleasant Valley Way/Exit 7 (I-280)"
    }
   ],
@@ -218,11 +273,38 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 365,
+    "delay_s": 210,
+    "description": "Stopped traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356010000",
+    "length_m": 460.5717112319,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-01T22:16:45Z",
+    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 80,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T22:21:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 674,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444042001",
-    "length_m": 1246.2321082137,
+    "length_m": 1273.6625936921,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -233,11 +315,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 446,
+    "delay_s": 638,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020002",
-    "length_m": 933.7388087209,
+    "length_m": 1164.4828797068,
     "roads": [
      "County Hwy-650"
     ],
@@ -247,11 +329,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 183,
+    "delay_s": 81,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713928013000",
+    "length_m": 60.541,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-01T22:21:15Z",
+    "to": "Spring St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 220,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713932020000",
-    "length_m": 240.086,
+    "length_m": 450.9270525761,
     "roads": [],
     "severity": 3,
     "start": "2026-12-01T21:25:45Z",
@@ -259,31 +353,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 131,
-    "description": "Stopped traffic",
-    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714080020000",
-    "length_m": 320.7468030963,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-01T22:12:15Z",
-    "to": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 605,
+    "delay_s": 275,
     "description": "Backed up traffic",
-    "from": "Lafayette Ave/Exit 36 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287604000000",
-    "length_m": 8760.7029600426,
+    "from": "US-202/Littleton Rd (NJ-10)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25636631020011001",
+    "length_m": 2347.5063503977,
     "roads": [
-     "I-287 N"
+     "NJ-10"
     ],
     "severity": 2,
-    "start": "2026-12-01T22:00:15Z",
-    "to": "US-46 (I-287)"
+    "start": "2026-12-01T20:59:15Z",
+    "to": "Miller Rd/Cooper Rd (NJ-10)"
    },
    {
     "category": "Traffic jam",
@@ -291,7 +371,7 @@
     "description": "Backed up traffic",
     "from": "Martin Luther King Ave",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828596030001",
-    "length_m": 902.3496517569,
+    "length_m": 889.9710828583,
     "roads": [],
     "severity": 2,
     "start": "2026-12-01T22:06:45Z",
@@ -299,23 +379,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 128,
-    "description": "Backed up traffic",
-    "from": "Morris St (Elm St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599224014002",
-    "length_m": 192.1396090788,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-01T22:13:45Z",
-    "to": "NJ-124/South St (Elm St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 297,
+    "delay_s": 172,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019000",
-    "length_m": 1077.0574796227,
+    "length_m": 710.7291041887,
     "roads": [
      "NJ-124"
     ],
@@ -339,17 +407,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 150,
+    "delay_s": 627,
     "description": "Slow traffic",
     "from": "Morris Ave/Exit 36 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25668369744000000",
-    "length_m": 3212.4244836617,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287604000000",
+    "length_m": 10374.2498814125,
     "roads": [
-     "I-287 S"
+     "I-287 N"
     ],
     "severity": 1,
-    "start": "2026-12-01T21:13:15Z",
-    "to": "Harter Rd/Exit 33 (I-287)"
+    "start": "2026-12-01T22:00:15Z",
+    "to": "Intervale Rd/Exit 43 (I-287)"
    }
   ],
   "label": "Near home"
