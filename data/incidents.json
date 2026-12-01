@@ -15,23 +15,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 60,
-    "description": "Backed up traffic",
+    "delay_s": 100,
+    "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024000",
-    "length_m": 484.9283343676,
+    "length_m": 509.0915953273,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-01T11:55:15Z",
     "to": "I-80 W"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 60,
+    "delay_s": 198,
+    "description": "Backed up traffic",
+    "from": "I-80 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
+    "length_m": 2051.8876990282,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 2,
+    "start": "2026-12-01T12:07:45Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 85,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600256032000",
-    "length_m": 1881.7176328643,
+    "length_m": 2134.8177868691,
     "roads": [
      "I-80 W"
     ],
@@ -54,15 +68,15 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 411,
-    "description": "Stopped traffic",
-    "from": "Revere Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484648014000",
-    "length_m": 254.972,
+    "delay_s": 131,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
+    "length_m": 1117.31,
     "roads": [],
-    "severity": 3,
-    "start": "2026-12-01T11:46:45Z",
-    "to": "De Kalb Pl"
+    "severity": 2,
+    "start": "2026-12-01T12:12:45Z",
+    "to": "State Route 24"
    }
   ],
   "label": "Near home"
