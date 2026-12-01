@@ -15,13 +15,13 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 196,
-    "description": "Backed up traffic",
-    "from": "I-287 exit [43A-B]",
+    "delay_s": 286,
+    "description": "Stopped traffic",
+    "from": "exit [43A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651058516016000",
-    "length_m": 1987.3212193431,
+    "length_m": 1862.7576876386,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-01T14:28:45Z",
     "to": "I-287 S"
    }
