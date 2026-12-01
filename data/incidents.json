@@ -175,7 +175,22 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 172,
+    "delay_s": 157,
+    "description": "Stopped traffic",
+    "from": "Spring St (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057684018000",
+    "length_m": 509.6242844742,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-01T13:51:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 173,
     "description": "Stopped traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
@@ -187,22 +202,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 148,
-    "description": "Backed up traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057684018000",
-    "length_m": 509.6242844742,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-01T13:51:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 167,
+    "delay_s": 164,
     "description": "Backed up traffic",
     "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
@@ -230,7 +230,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 128,
+    "delay_s": 127,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876018000",
