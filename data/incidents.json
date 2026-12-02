@@ -11,38 +11,38 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 80,
+    "delay_s": 46,
     "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
-    "length_m": 43.6063153467,
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011002",
+    "length_m": 52.4816098938,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-02T22:56:15Z",
+    "start": "2026-12-02T23:05:45Z",
     "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
     "delay_s": 210,
     "description": "Stopped traffic",
-    "from": "NJ-10 (Littleton Rd/US-202)",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172436010000",
-    "length_m": 1055.9889823502,
+    "length_m": 608.2708895659,
     "roads": [
      "US-202 S",
      "US-202 N"
     ],
     "severity": 3,
     "start": "2026-12-02T21:51:15Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 469,
+    "delay_s": 560,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
-    "length_m": 873.610875646,
+    "length_m": 1044.0611497203,
     "roads": [
      "County Hwy-650"
     ],
@@ -52,45 +52,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
-    "description": "Stopped traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056001",
-    "length_m": 702.3609650381,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T22:37:45Z",
-    "to": "Essex Fwy"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 43,
-    "description": "Stopped traffic",
-    "from": "exit [47A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664016000",
-    "length_m": 357.909089717,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T21:56:45Z",
-    "to": "Edwards Rd exit [1]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 111,
-    "description": "Stopped traffic",
-    "from": "NJ-23",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25677028108017000",
-    "length_m": 513.7858238285,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T22:14:45Z",
-    "to": "I-80 E"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 122,
+    "delay_s": 86,
     "description": "Stopped traffic",
     "from": "NJ-23",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25677028136026000",
@@ -102,11 +64,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 582,
+    "delay_s": 577,
     "description": "Stopped traffic",
     "from": "Lincoln Tunnel (NJ-3) exit [53]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913592009000",
-    "length_m": 845.0438235404,
+    "length_m": 1003.8925358369,
     "roads": [],
     "severity": 3,
     "start": "2026-12-02T22:13:45Z",
@@ -114,52 +76,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 172,
-    "description": "Stopped traffic",
-    "from": "NJ-19 (Broad St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705882444020000",
-    "length_m": 588.5705547679,
-    "roads": [
-     "County Hwy-509"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T22:20:15Z",
-    "to": "NJ-3 (Broad St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 2057,
-    "description": "Stopped traffic",
-    "from": "NJ-495 (NJ-3)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705882496009000",
-    "length_m": 16175.6717719567,
-    "roads": [
-     "NJ-3",
-     "NJ-3 W"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T19:30:45Z",
-    "to": "Valley Rd (NJ-3)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 212,
-    "description": "Stopped traffic",
-    "from": "State Route 17",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705883588027002",
-    "length_m": 630.6689282171,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T21:40:45Z",
-    "to": "Garden State Pkwy S"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 158,
+    "delay_s": 387,
     "description": "Stopped traffic",
     "from": "Piaget Ave (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768132009000",
-    "length_m": 733.4650584822,
+    "length_m": 728.0014396605,
     "roads": [
      "US-46 E"
     ],
@@ -169,11 +90,35 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 355,
+    "delay_s": 49,
+    "description": "Stopped traffic",
+    "from": "Lexington Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768340009002",
+    "length_m": 70.1584397187,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T22:42:15Z",
+    "to": "US-46 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 155,
+    "description": "Stopped traffic",
+    "from": "McLean Blvd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768344009000",
+    "length_m": 451.2213148533,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T23:05:15Z",
+    "to": "Clifton"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 581,
     "description": "Stopped traffic",
     "from": "Outwater Ln (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768344033000",
-    "length_m": 2058.3987724297,
+    "length_m": 3041.2220560294,
     "roads": [
      "US-46 W"
     ],
@@ -183,11 +128,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 859,
+    "delay_s": 999,
     "description": "Stopped traffic",
     "from": "Ridgewood Ave/Exit 165 (Garden State Pkwy)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768504081001",
-    "length_m": 6952.966144235,
+    "length_m": 6811.4383376289,
     "roads": [
      "Garden State Pkwy S"
     ],
@@ -197,7 +142,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 100,
+    "delay_s": 220,
+    "description": "Stopped traffic",
+    "from": "Midland Ave exit [62]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768532033000",
+    "length_m": 1173.2785785067,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T20:23:15Z",
+    "to": "Garden State Pkwy S"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 212,
+    "description": "Stopped traffic",
+    "from": "E State Route 4",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768796033001",
+    "length_m": 812.7807188063,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T20:50:15Z",
+    "to": "Garden State Pkwy S"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 141,
     "description": "Stopped traffic",
     "from": "NJ-20 exit [157]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653840033000",
@@ -209,25 +178,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 137,
-    "description": "Stopped traffic",
-    "from": "NJ-4/Broadway (Midland Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653956028001",
-    "length_m": 547.8711276612,
-    "roads": [
-     "County Hwy-67"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T22:28:15Z",
-    "to": "Outwater Ln (Midland Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 945,
+    "delay_s": 961,
     "description": "Stopped traffic",
     "from": "Ridgewood Ave (NJ-17)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25717425052043000",
-    "length_m": 5880.8806561407,
+    "length_m": 5346.1824985994,
     "roads": [
      "NJ-17"
     ],
@@ -237,49 +192,41 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 525,
+    "delay_s": 141,
     "description": "Backed up traffic",
-    "from": "Lafayette Ave/Exit 36 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287592024000",
-    "length_m": 7943.915857845,
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
+    "length_m": 296.054957736,
     "roads": [
-     "I-287 N"
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
     ],
     "severity": 2,
-    "start": "2026-12-02T21:27:45Z",
-    "to": "US-46 (I-287)"
+    "start": "2026-12-02T23:06:15Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 73,
+    "delay_s": 329,
     "description": "Backed up traffic",
-    "from": "US Highway 46",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600240008000",
-    "length_m": 755.5528175233,
-    "roads": [],
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600596016000",
+    "length_m": 5462.2224891891,
+    "roads": [
+     "Bergen Passaic Expy E",
+     "I-80 E"
+    ],
     "severity": 2,
-    "start": "2026-12-02T19:40:15Z",
-    "to": "I-80 W"
+    "start": "2026-12-02T22:50:45Z",
+    "to": "Minnisink Rd/Exit 54 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 49,
-    "description": "Backed up traffic",
-    "from": "I-280 W",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016001",
-    "length_m": 538.1848020099,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T19:44:45Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 257,
+    "delay_s": 177,
     "description": "Backed up traffic",
     "from": "I-80/NJ-23 (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455352009000",
-    "length_m": 2671.2058252179,
+    "length_m": 2315.8728883506,
     "roads": [
      "US-46 E"
     ],
@@ -289,11 +236,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 1365,
+    "delay_s": 1155,
     "description": "Backed up traffic",
     "from": "I-95/New Jersey Tpke/Exit 68 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455840088000",
-    "length_m": 16838.6167637325,
+    "length_m": 15937.874326072,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -304,113 +251,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 52,
-    "description": "Backed up traffic",
-    "from": "W Midland Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702998248028000",
-    "length_m": 251.5060753232,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T22:55:15Z",
-    "to": "State Route 17"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 39,
-    "description": "Backed up traffic",
-    "from": "Lexington Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768340009002",
-    "length_m": 70.1584397187,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T22:42:15Z",
-    "to": "US-46 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 146,
-    "description": "Backed up traffic",
-    "from": "Midland Ave exit [62]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768532033000",
-    "length_m": 1173.2785785067,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T20:23:15Z",
-    "to": "Garden State Pkwy S"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 157,
-    "description": "Backed up traffic",
-    "from": "W Century Rd (Paramus Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768760020001",
-    "length_m": 897.2996889507,
-    "roads": [
-     "County Hwy-75"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T22:38:15Z",
-    "to": "Garden State Pkwy (S Paramus Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 57,
-    "description": "Backed up traffic",
-    "from": "S Paramus Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768784028002",
-    "length_m": 312.8050182794,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T22:56:45Z",
-    "to": "Garden State Pkwy S"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 165,
-    "description": "Backed up traffic",
-    "from": "E State Route 4",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768796033001",
-    "length_m": 930.5414690044,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T20:50:15Z",
-    "to": "Garden State Pkwy S"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Backed up traffic",
-    "from": "NJ-4/Broadway (Saddle River Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711654092020002",
-    "length_m": 887.0963199636,
-    "roads": [
-     "County Hwy-79"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T21:54:45Z",
-    "to": "Pehle Ave (Saddle River Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 548,
+    "delay_s": 431,
     "description": "Slow traffic",
-    "from": "I-287/Exit 43 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25642402096008000",
-    "length_m": 9180.5002293973,
+    "from": "Lafayette Ave/Exit 36 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287592024000",
+    "length_m": 6944.8472455518,
     "roads": [
-     "I-80 W"
+     "I-287 N"
     ],
     "severity": 1,
-    "start": "2026-12-02T20:20:15Z",
-    "to": "Mt Hope Ave/Exit 35 (I-80)"
+    "start": "2026-12-02T21:27:45Z",
+    "to": "US-46 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 87,
+    "delay_s": 72,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651058512008001",
-    "length_m": 1848.6383697516,
+    "length_m": 2079.7894850677,
     "roads": [
      "I-80 W"
     ],
@@ -420,47 +279,29 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 33,
+    "delay_s": 29,
     "description": "Slow traffic",
-    "from": "NJ-23/Burgess Pl (NJ-23)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674142816002000",
-    "length_m": 811.110909935,
-    "roads": [
-     "NJ-23 S",
-     "NJ-23"
-    ],
+    "from": "US Highway 46",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600244024000",
+    "length_m": 484.9283343676,
+    "roads": [],
     "severity": 1,
-    "start": "2026-12-02T22:17:45Z",
-    "to": "I-80 (NJ-23)"
+    "start": "2026-12-02T23:05:45Z",
+    "to": "I-80 W"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 727,
-    "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455768032001",
-    "length_m": 13768.7138647454,
-    "roads": [
-     "Bergen Passaic Expy E",
-     "I-80 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-02T20:26:15Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 241,
+    "delay_s": 123,
     "description": "Slow traffic",
     "from": "US-46/Exit 156 (Garden State Pkwy)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653248073000",
-    "length_m": 5754.2543323239,
+    "length_m": 3397.7793174095,
     "roads": [
      "Garden State Pkwy S"
     ],
     "severity": 1,
     "start": "2026-12-02T22:24:15Z",
-    "to": "Watchung Ave/Exit 151 (Garden State Pkwy)"
+    "to": "NJ-3/Exit 153 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
@@ -481,38 +322,50 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 80,
+    "delay_s": 190,
     "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
-    "length_m": 43.6063153467,
+    "from": "Littleton Rd / Campus Dr",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287264014002",
+    "length_m": 258.1957099662,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-02T22:56:15Z",
+    "start": "2026-12-02T23:00:15Z",
+    "to": "State Route 10"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 46,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011002",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T23:05:45Z",
     "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
     "delay_s": 210,
     "description": "Stopped traffic",
-    "from": "NJ-10 (Littleton Rd/US-202)",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172436010000",
-    "length_m": 1055.9889823502,
+    "length_m": 608.2708895659,
     "roads": [
      "US-202 S",
      "US-202 N"
     ],
     "severity": 3,
     "start": "2026-12-02T21:51:15Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 469,
+    "delay_s": 560,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
-    "length_m": 873.610875646,
+    "length_m": 1044.0611497203,
     "roads": [
      "County Hwy-650"
     ],
@@ -522,23 +375,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 273,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828596030000",
-    "length_m": 686.2866320438,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T21:38:45Z",
-    "to": "Speedwell Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 71,
+    "delay_s": 47,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713928013000",
-    "length_m": 60.5409678161,
+    "length_m": 60.541,
     "roads": [],
     "severity": 3,
     "start": "2026-12-02T22:51:45Z",
@@ -546,11 +387,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 288,
+    "delay_s": 237,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713932020000",
-    "length_m": 450.9270525761,
+    "length_m": 312.5556444289,
     "roads": [],
     "severity": 3,
     "start": "2026-12-02T21:00:15Z",
@@ -558,23 +399,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 145,
-    "description": "Stopped traffic",
-    "from": "exit [37]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033000",
-    "length_m": 1023.5404775822,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T22:42:45Z",
-    "to": "State Route 24"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 255,
+    "delay_s": 280,
     "description": "Backed up traffic",
     "from": "US-202/Littleton Rd (NJ-10)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25636631016043000",
-    "length_m": 2291.3003668947,
+    "length_m": 2589.6494385909,
     "roads": [
      "NJ-10"
     ],
@@ -584,29 +413,44 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 525,
+    "delay_s": 141,
     "description": "Backed up traffic",
-    "from": "Lafayette Ave/Exit 36 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287592024000",
-    "length_m": 7943.915857845,
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
+    "length_m": 296.054957736,
     "roads": [
-     "I-287 N"
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
     ],
     "severity": 2,
-    "start": "2026-12-02T21:27:45Z",
-    "to": "US-46 (I-287)"
+    "start": "2026-12-02T23:06:15Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 112,
+    "delay_s": 207,
     "description": "Backed up traffic",
-    "from": "Prospect St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713840022000",
-    "length_m": 152.402,
+    "from": "Cottage Pl / Emmett Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828596030000",
+    "length_m": 575.8759817841,
     "roads": [],
     "severity": 2,
-    "start": "2026-12-02T22:32:15Z",
+    "start": "2026-12-02T21:38:45Z",
     "to": "Speedwell Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 132,
+    "description": "Backed up traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192043000",
+    "length_m": 517.1125821966,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T23:06:15Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
