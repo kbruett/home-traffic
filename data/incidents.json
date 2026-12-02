@@ -37,11 +37,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 427,
+    "delay_s": 551,
     "description": "Stopped traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
-    "length_m": 913.5767421984,
+    "length_m": 702.3609650381,
     "roads": [],
     "severity": 3,
     "start": "2026-12-02T12:35:15Z",
@@ -49,7 +49,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 800,
+    "delay_s": 694,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008002",
@@ -63,97 +63,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 66,
-    "description": "Stopped traffic",
-    "from": "Squirrelwood Rd exit [56]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570228021000",
-    "length_m": 197.754900859,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T13:53:15Z",
-    "to": "Squirrelwood Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 34,
-    "description": "Stopped traffic",
-    "from": "Valley Rd (NJ-19)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455724033000",
-    "length_m": 274.7894566578,
-    "roads": [
-     "NJ-19 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T14:04:45Z",
-    "to": "I-80 (NJ-19)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Stopped traffic",
-    "from": "Paterson",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455856001002",
-    "length_m": 225.5266138815,
-    "roads": [
-     "NJ-19 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T13:24:15Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 720,
-    "description": "Stopped traffic",
-    "from": "Paterson",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455860012000",
-    "length_m": 426.6543944898,
-    "roads": [
-     "NJ-19 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T13:09:45Z",
-    "to": "Oliver St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 128,
-    "description": "Stopped traffic",
-    "from": "exit [163]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705883660035000",
-    "length_m": 771.6017668683,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T12:57:45Z",
-    "to": "State Route 17"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 81,
-    "description": "Slow traffic",
+    "delay_s": 106,
+    "description": "Backed up traffic",
     "from": "I-80/Smith Rd (I-80 Exp)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485652008000",
-    "length_m": 1435.8633697144,
+    "length_m": 1395.2629892535,
     "roads": [
      "I-80 E"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-02T14:04:45Z",
     "to": "I-280/US-46 (I-80 Exp)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 82,
+    "description": "Backed up traffic",
+    "from": "exit [163]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705883660035000",
+    "length_m": 771.6017668683,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-02T12:57:45Z",
+    "to": "State Route 17"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 46,
     "description": "Slow traffic",
-    "from": "Ridgewood Ave (NJ-17)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702998260011000",
-    "length_m": 2021.6378397165,
+    "from": "I-287/Exit 43 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485640000000",
+    "length_m": 1776.3712124987,
     "roads": [
-     "NJ-17"
+     "I-80 E"
     ],
     "severity": 1,
-    "start": "2026-12-02T14:24:15Z",
-    "to": "Garden State Pkwy (NJ-17)"
+    "start": "2026-12-02T14:30:15Z",
+    "to": "US-46/Exit 47 (I-80)"
    }
   ],
   "label": "Paramus commute"
@@ -162,13 +108,13 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 136,
-    "description": "Backed up traffic",
+    "delay_s": 79,
+    "description": "Slow traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
-    "length_m": 1117.31,
+    "length_m": 1117.3077206131,
     "roads": [],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-02T14:11:45Z",
     "to": "State Route 24"
    }
