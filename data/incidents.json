@@ -15,15 +15,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 57,
+    "delay_s": 178,
     "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
-    "length_m": 43.6063,
-    "roads": [],
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796028000",
+    "length_m": 482.534,
+    "roads": [
+     "County Hwy-650"
+    ],
     "severity": 3,
-    "start": "2026-12-02T00:03:45Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-02T00:15:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Montclair commute"
@@ -40,15 +42,17 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 57,
+    "delay_s": 178,
     "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
-    "length_m": 43.6063,
-    "roads": [],
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796028000",
+    "length_m": 482.534,
+    "roads": [
+     "County Hwy-650"
+    ],
     "severity": 3,
-    "start": "2026-12-02T00:03:45Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-02T00:15:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
