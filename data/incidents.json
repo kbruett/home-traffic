@@ -39,35 +39,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 70,
+    "delay_s": 169,
     "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
-    "length_m": 43.6063153467,
-    "roads": [],
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
+    "length_m": 296.054957736,
+    "roads": [
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
+    ],
     "severity": 3,
-    "start": "2026-12-02T19:49:45Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-02T20:06:45Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 141,
-    "description": "Stopped traffic",
-    "from": "Early St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828408022000",
-    "length_m": 104.92,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T19:46:15Z",
-    "to": "Washington St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 125,
+    "delay_s": 145,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876018001",
-    "length_m": 346.8974702714,
+    "length_m": 346.897,
     "roads": [
      "US-202 S",
      "US-202 N"
