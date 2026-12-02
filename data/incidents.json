@@ -11,19 +11,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 61,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T23:24:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 248,
+    "delay_s": 205,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
@@ -37,22 +25,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 402,
-    "description": "Stopped traffic",
-    "from": "Riverview Dr (Union Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25682799188044000",
-    "length_m": 1034.7494076368,
-    "roads": [
-     "NJ-62",
-     "County Hwy-646"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T23:27:15Z",
-    "to": "Totowa Rd (Union Blvd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 1068,
+    "delay_s": 1265,
     "description": "Stopped traffic",
     "from": "Piaget Ave (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768132009000",
@@ -66,11 +39,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 318,
+    "delay_s": 144,
+    "description": "Stopped traffic",
+    "from": "exit [156]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768268017001",
+    "length_m": 484.9086798516,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T23:49:15Z",
+    "to": "US-46 E"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 328,
     "description": "Stopped traffic",
     "from": "Garden State Pkwy (Elmwood Park) (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768344033000",
-    "length_m": 1695.4379306843,
+    "length_m": 1638.7400816537,
     "roads": [
      "US-46 W"
     ],
@@ -80,26 +65,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 152,
+    "delay_s": 265,
     "description": "Backed up traffic",
-    "from": "NJ-10 (Tabor Rd/NJ-53)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
-    "length_m": 296.054957736,
-    "roads": [
-     "Alex DeCroce Memorial Hwy",
-     "NJ-53"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T23:29:45Z",
-    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 200,
-    "description": "Backed up traffic",
-    "from": "Crooks Ave (Lakeview Ave)",
+    "from": "I-80/Market St (Lakeview Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705882724028000",
-    "length_m": 847.4358500799,
+    "length_m": 1459.4509245364,
     "roads": [],
     "severity": 2,
     "start": "2026-12-02T23:07:47Z",
@@ -107,57 +77,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 62,
-    "description": "Backed up traffic",
+    "delay_s": 56,
+    "description": "Slow traffic",
     "from": "NJ-20 exit [157]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653840033000",
     "length_m": 427.8747597867,
     "roads": [],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-02T23:46:18Z",
     "to": "US Highway 46"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 111,
-    "description": "Slow traffic",
-    "from": "I-80/NJ-23 (US-46)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25682799064025000",
-    "length_m": 1694.5333766459,
-    "roads": [
-     "US-46 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-02T23:45:15Z",
-    "to": "Union Blvd (US-46)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 225,
-    "description": "Slow traffic",
-    "from": "Paramus Rd/Exit 160 (Garden State Pkwy)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768504081001",
-    "length_m": 3668.7524289091,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 1,
-    "start": "2026-12-02T19:52:45Z",
-    "to": "US-46/Exit 157 (Garden State Pkwy)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 63,
-    "description": "Slow traffic",
-    "from": "NJ-19/Exit 155 (Garden State Pkwy)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653244017000",
-    "length_m": 2789.6105658768,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 1,
-    "start": "2026-12-02T23:39:15Z",
-    "to": "NJ-3/Exit 153 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
@@ -178,56 +106,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 61,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T23:24:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 248,
+    "delay_s": 205,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
-    "length_m": 641.0302177162,
+    "length_m": 641.03,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 3,
     "start": "2026-12-02T20:11:45Z",
     "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 152,
-    "description": "Backed up traffic",
-    "from": "NJ-10 (Tabor Rd/NJ-53)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
-    "length_m": 296.054957736,
-    "roads": [
-     "Alex DeCroce Memorial Hwy",
-     "NJ-53"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T23:29:45Z",
-    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 171,
-    "description": "Backed up traffic",
-    "from": "Washington St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713688022000",
-    "length_m": 208.962,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T23:41:15Z",
-    "to": "Speedwell Ave"
    }
   ],
   "label": "Near home"
