@@ -8,7 +8,281 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Squirrelwood Rd exit [56B]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25691455640029000",
+    "length_m": 309.2803004376,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-07-20T13:15:32Z",
+    "to": "Squirrelwood Rd"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "New St (Squirrelwood Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25691455724021000",
+    "length_m": 220.1732184319,
+    "roads": [
+     "County Hwy-636"
+    ],
+    "severity": 4,
+    "start": "2026-07-20T13:15:32Z",
+    "to": "I-80 (Squirrelwood Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 179,
+    "description": "Stopped traffic",
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
+    "length_m": 296.054957736,
+    "roads": [
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
+    ],
+    "severity": 3,
+    "start": "2026-12-02T20:06:45Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 110,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016001",
+    "length_m": 538.1848020099,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T19:44:45Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 211,
+    "description": "Stopped traffic",
+    "from": "CR-681/Totowa Rd (Riverview Dr/CR-640)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913764020000",
+    "length_m": 713.9154761083,
+    "roads": [
+     "County Hwy-640"
+    ],
+    "severity": 3,
+    "start": "2026-12-02T19:31:45Z",
+    "to": "US-46 (Riverview Dr/CR-640)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 272,
+    "description": "Stopped traffic",
+    "from": "Union Blvd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685684584012000",
+    "length_m": 108.9528247276,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T20:13:15Z",
+    "to": "Lackawanna Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 74,
+    "description": "Stopped traffic",
+    "from": "Squirrelwood Rd exit [56]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570228021000",
+    "length_m": 197.754900859,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T19:03:45Z",
+    "to": "Squirrelwood Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 270,
+    "description": "Stopped traffic",
+    "from": "Paterson",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455836025000",
+    "length_m": 989.8798737334,
+    "roads": [
+     "NJ-19 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-02T19:52:45Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 93,
+    "description": "Backed up traffic",
+    "from": "US Highway 46",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600240008000",
+    "length_m": 755.5528175233,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-02T19:40:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 191,
+    "description": "Backed up traffic",
+    "from": "Browertown Rd (McBride Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570120036000",
+    "length_m": 598.5795353315,
+    "roads": [
+     "County Hwy-639"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T20:09:47Z",
+    "to": "Hillery St (McBride Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 644,
+    "description": "Backed up traffic",
+    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570208056000",
+    "length_m": 7370.9529283191,
+    "roads": [
+     "I-80 W",
+     "Bergen Passaic Expy W"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T19:13:45Z",
+    "to": "Squirrelwood Rd/Exit 56 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 32,
+    "description": "Backed up traffic",
+    "from": "Valley Rd (NJ-19)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455720009000",
+    "length_m": 274.7894566578,
+    "roads": [
+     "NJ-19 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T20:11:45Z",
+    "to": "I-80 (NJ-19)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 34,
+    "description": "Backed up traffic",
+    "from": "Paterson",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455860012000",
+    "length_m": 274.0065953926,
+    "roads": [
+     "NJ-19 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T20:09:47Z",
+    "to": "Oliver St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 293,
+    "description": "Backed up traffic",
+    "from": "Linwood Ave (NJ-17)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702998260011000",
+    "length_m": 3238.5226334363,
+    "roads": [
+     "NJ-17"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T19:17:45Z",
+    "to": "Garden State Pkwy (NJ-17)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 136,
+    "description": "Backed up traffic",
+    "from": "NJ-4/Broadway (Saddle River Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711654096036000",
+    "length_m": 659.7915976854,
+    "roads": [
+     "County Hwy-79"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T20:17:15Z",
+    "to": "I-80 (Saddle River Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 44,
+    "description": "Slow traffic",
+    "from": "NJ-24/Exit 37 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828924040001",
+    "length_m": 1147.4849027287,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T19:44:45Z",
+    "to": "Parsippany Rd/Exit 40 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 52,
+    "description": "Slow traffic",
+    "from": "I-280/Exit 47A (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308008000",
+    "length_m": 1617.5852204368,
+    "roads": [
+     "I-80 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T19:41:45Z",
+    "to": "I-287/Exit 43 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 31,
+    "description": "Slow traffic",
+    "from": "Squirrelwood Rd/Exit 56 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25694341096008001",
+    "length_m": 808.5835184763,
+    "roads": [
+     "Bergen Passaic Expy E",
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T20:17:15Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 160,
+    "description": "Slow traffic",
+    "from": "NJ-4 (NJ-17)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702998192011001",
+    "length_m": 2287.869068641,
+    "roads": [
+     "NJ-17"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T20:15:45Z",
+    "to": "Midland Ave (NJ-17)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 320,
+    "description": "Slow traffic",
+    "from": "NJ-17/Exit 163 (Garden State Pkwy)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768504081001",
+    "length_m": 5063.5586729132,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T19:52:45Z",
+    "to": "US-46/Exit 157 (Garden State Pkwy)"
+   }
+  ],
   "label": "Paramus commute"
  },
  "home": {
@@ -39,11 +313,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 169,
+    "delay_s": 179,
     "description": "Stopped traffic",
     "from": "NJ-10 (Tabor Rd/NJ-53)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
-    "length_m": 296.054957736,
+    "length_m": 296.055,
     "roads": [
      "Alex DeCroce Memorial Hwy",
      "NJ-53"
@@ -54,18 +328,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 145,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876018001",
-    "length_m": 346.897,
+    "delay_s": 242,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
+    "length_m": 624.552108033,
     "roads": [
-     "US-202 S",
-     "US-202 N"
+     "County Hwy-650"
     ],
-    "severity": 2,
-    "start": "2026-12-02T19:54:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "severity": 3,
+    "start": "2026-12-02T20:11:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
