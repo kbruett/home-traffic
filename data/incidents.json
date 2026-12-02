@@ -37,11 +37,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 81,
+    "delay_s": 244,
     "description": "Stopped traffic",
-    "from": "I-280 W",
+    "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024001",
-    "length_m": 346.2465565746,
+    "length_m": 755.5528175233,
     "roads": [],
     "severity": 3,
     "start": "2026-12-02T12:21:45Z",
@@ -49,7 +49,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 163,
+    "delay_s": 271,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
@@ -61,11 +61,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
+    "delay_s": 129,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008002",
-    "length_m": 1124.3708402846,
+    "length_m": 924.4839808827,
     "roads": [
      "I-280 E"
     ],
@@ -75,11 +75,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 249,
+    "delay_s": 415,
     "description": "Stopped traffic",
     "from": "CR-681/Totowa Rd (Riverview Dr/CR-640)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913764020002",
-    "length_m": 575.6016216437,
+    "length_m": 1115.087881685,
     "roads": [
      "County Hwy-640"
     ],
@@ -89,17 +89,87 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 115,
+    "delay_s": 126,
+    "description": "Stopped traffic",
+    "from": "New St / Reservoir Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455752021000",
+    "length_m": 322.5568355827,
+    "roads": [
+     "County Hwy-638"
+    ],
+    "severity": 3,
+    "start": "2026-12-02T12:36:45Z",
+    "to": "Spruce St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 150,
+    "description": "Stopped traffic",
+    "from": "Madison Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25694341168020000",
+    "length_m": 234.5131550853,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T12:35:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 442,
+    "description": "Backed up traffic",
+    "from": "Union Blvd/Exit 55 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455768024000",
+    "length_m": 5186.6320077238,
+    "roads": [
+     "Bergen Passaic Expy E",
+     "I-80 E"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T12:20:15Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 258,
+    "description": "Backed up traffic",
+    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700112112008001",
+    "length_m": 2831.5299604498,
+    "roads": [
+     "I-80 W",
+     "Bergen Passaic Expy W"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T12:17:45Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 165,
+    "description": "Slow traffic",
+    "from": "Parsippany Rd/Exit 40 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828700016000",
+    "length_m": 3723.7046853463,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T12:32:45Z",
+    "to": "NJ-24/Exit 37 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 129,
     "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308016001",
-    "length_m": 2109.9055907241,
+    "length_m": 2413.204969142,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-02T12:17:15Z",
-    "to": "Beverwyck Rd/Exit 45 (I-80)"
+    "to": "I-287/Exit 43 (I-80)"
    },
    {
     "category": "Traffic jam",
@@ -110,16 +180,16 @@
     "length_m": 702.3609650381,
     "roads": [],
     "severity": 1,
-    "start": "2026-12-02T12:26:45Z",
+    "start": "2026-12-02T12:35:15Z",
     "to": "Essex Fwy"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 159,
+    "delay_s": 175,
     "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25677028112032000",
-    "length_m": 3609.313694076,
+    "length_m": 3230.8112451888,
     "roads": [
      "I-80 E"
     ],
@@ -129,41 +199,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 104,
+    "delay_s": 148,
     "description": "Slow traffic",
-    "from": "Union Blvd/Exit 55 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455768024000",
-    "length_m": 3100.1383115381,
+    "from": "Market St/Park Ave (Straight St)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25694341272030000",
+    "length_m": 693.7892094737,
     "roads": [
-     "Bergen Passaic Expy E",
-     "I-80 E"
+     "County Hwy-647"
     ],
     "severity": 1,
-    "start": "2026-12-02T12:20:15Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
+    "start": "2026-12-02T12:36:45Z",
+    "to": "21st Ave (Straight St)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 140,
+    "delay_s": 70,
     "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 62 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700112112008001",
-    "length_m": 2585.7905953622,
-    "roads": [
-     "I-80 W",
-     "Bergen Passaic Expy W"
-    ],
-    "severity": 1,
-    "start": "2026-12-02T12:17:45Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 126,
-    "description": "Slow traffic",
-    "from": "Madison Ave/Exit 58 (I-80)",
+    "from": "NJ-20/Exit 60 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653924008000",
-    "length_m": 2278.562223216,
+    "length_m": 1678.3642180577,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
@@ -171,6 +225,21 @@
     "severity": 1,
     "start": "2026-12-02T12:18:45Z",
     "to": "Garden State Pkwy/Exit 62 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 35,
+    "description": "Slow traffic",
+    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25717424880048001",
+    "length_m": 1041.5474514908,
+    "roads": [
+     "Bergen Passaic Expy E",
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-02T12:35:15Z",
+    "to": "Saddle River Rd/Exit 62B (I-80)"
    }
   ],
   "label": "Paramus commute"
@@ -179,7 +248,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 187,
+    "delay_s": 206,
     "description": "Stopped traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
