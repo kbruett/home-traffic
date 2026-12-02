@@ -37,23 +37,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 179,
-    "description": "Stopped traffic",
-    "from": "US Highway 46",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024001",
-    "length_m": 509.0915953273,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T12:21:45Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 258,
+    "delay_s": 76,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
-    "length_m": 538.1848020099,
+    "length_m": 244.9780456551,
     "roads": [],
     "severity": 3,
     "start": "2026-12-02T13:25:45Z",
@@ -61,7 +49,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 323,
+    "delay_s": 428,
     "description": "Stopped traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
@@ -73,7 +61,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 449,
+    "delay_s": 522,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008002",
@@ -87,45 +75,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 89,
-    "description": "Stopped traffic",
-    "from": "exit [48]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25668371336020000",
-    "length_m": 234.2339918676,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T14:01:45Z",
-    "to": "exit [48]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 145,
-    "description": "Stopped traffic",
-    "from": "Minnisink Rd exit [54]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913740029000",
-    "length_m": 259.0294574185,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T13:56:15Z",
-    "to": "Minnisink Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 298,
-    "description": "Stopped traffic",
-    "from": "CR-681/Totowa Rd (Riverview Dr/CR-640)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913764028003",
-    "length_m": 979.671408063,
-    "roads": [
-     "County Hwy-640"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T13:26:15Z",
-    "to": "US-46 (Riverview Dr/CR-640)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 89,
+    "delay_s": 69,
     "description": "Stopped traffic",
     "from": "Squirrelwood Rd exit [56]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570228021000",
@@ -137,11 +87,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 82,
+    "delay_s": 175,
     "description": "Stopped traffic",
     "from": "Valley Rd (NJ-19)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455724033000",
-    "length_m": 369.1039153096,
+    "length_m": 486.8453881933,
     "roads": [
      "NJ-19 N"
     ],
@@ -163,7 +113,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 84,
+    "delay_s": 47,
     "description": "Stopped traffic",
     "from": "Paterson",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455856001002",
@@ -177,7 +127,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 496,
+    "delay_s": 703,
     "description": "Stopped traffic",
     "from": "Paterson",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455860012000",
@@ -191,120 +141,114 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 209,
-    "description": "Backed up traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308016001",
-    "length_m": 2777.252992177,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T12:17:15Z",
-    "to": "I-287/Exit 43 (I-80)"
+    "delay_s": 120,
+    "description": "Stopped traffic",
+    "from": "Paterson",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455860012001",
+    "length_m": 235.529642952,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-02T14:10:45Z",
+    "to": "Grand St / Jersey St"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 108,
-    "description": "Backed up traffic",
+    "delay_s": 123,
+    "description": "Stopped traffic",
     "from": "exit [163]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705883660035000",
     "length_m": 771.6017668683,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-02T12:57:45Z",
     "to": "State Route 17"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 204,
+    "delay_s": 54,
     "description": "Backed up traffic",
-    "from": "US-46/Exit 157 (Garden State Pkwy)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768712017000",
-    "length_m": 1926.4451362757,
-    "roads": [
-     "Garden State Pkwy N"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T13:08:45Z",
-    "to": "NJ-4/Exit 161 (Garden State Pkwy)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 105,
-    "description": "Backed up traffic",
-    "from": "exit [161]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711654220017000",
-    "length_m": 1063.4493516211,
+    "from": "US Highway 46",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024001",
+    "length_m": 484.9283343676,
     "roads": [],
     "severity": 2,
-    "start": "2026-12-02T13:59:15Z",
-    "to": "E State Route 4"
+    "start": "2026-12-02T12:21:45Z",
+    "to": "I-80 W"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 35,
-    "description": "Slow traffic",
-    "from": "Beverwyck Rd/Exit 45 (I-80 Exp)",
+    "delay_s": 112,
+    "description": "Backed up traffic",
+    "from": "I-80/Smith Rd (I-80 Exp)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485652008000",
-    "length_m": 615.2195727076,
+    "length_m": 1731.0907375693,
     "roads": [
      "I-80 E"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-02T14:04:45Z",
     "to": "I-280/US-46 (I-80 Exp)"
    },
    {
     "category": "Traffic jam",
+    "delay_s": 129,
+    "description": "Backed up traffic",
+    "from": "CR-681/Totowa Rd (Riverview Dr/CR-640)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913764028003",
+    "length_m": 719.2821661644,
+    "roads": [
+     "County Hwy-640"
+    ],
+    "severity": 2,
+    "start": "2026-12-02T13:26:15Z",
+    "to": "US-46 (Riverview Dr/CR-640)"
+   },
+   {
+    "category": "Traffic jam",
     "delay_s": 48,
     "description": "Slow traffic",
-    "from": "US-202 (NJ-23)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25677028284010000",
-    "length_m": 1128.9336786466,
+    "from": "US-46/Exit 47 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308016001",
+    "length_m": 1035.4034988003,
     "roads": [
-     "NJ-23 S",
-     "NJ-23"
+     "I-80 W"
     ],
     "severity": 1,
-    "start": "2026-12-02T12:17:45Z",
-    "to": "I-80 (NJ-23)"
+    "start": "2026-12-02T12:17:15Z",
+    "to": "Beverwyck Rd/Exit 45 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 92,
+    "delay_s": 59,
     "description": "Slow traffic",
-    "from": "Squirrelwood Rd/Exit 56 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455768024000",
-    "length_m": 2561.4742479747,
+    "from": "I-80/Exit 159 (Garden State Pkwy)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768712017000",
+    "length_m": 1346.7417731095,
     "roads": [
-     "Bergen Passaic Expy E",
-     "I-80 E"
+     "Garden State Pkwy N"
     ],
     "severity": 1,
-    "start": "2026-12-02T12:20:15Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 61,
-    "description": "Slow traffic",
-    "from": "Exit 61 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700112112008001",
-    "length_m": 1706.6850437971,
-    "roads": [
-     "I-80 W",
-     "Bergen Passaic Expy W"
-    ],
-    "severity": 1,
-    "start": "2026-12-02T12:17:45Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
+    "start": "2026-12-02T13:08:45Z",
+    "to": "Paramus Rd/Exit 160 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 96,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599488081000",
+    "length_m": 1117.31,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-02T14:11:45Z",
+    "to": "State Route 24"
+   }
+  ],
   "label": "Near home"
  }
 }
