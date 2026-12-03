@@ -24,20 +24,6 @@
     "severity": 4,
     "start": "2026-12-03T18:23:45Z",
     "to": "Apple Tree Ln"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 270,
-    "description": "Stopped traffic",
-    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860060000",
-    "length_m": 934.8592996185,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-03T19:02:15Z",
-    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
