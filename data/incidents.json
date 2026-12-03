@@ -15,41 +15,43 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 45,
+    "delay_s": 182,
     "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T17:39:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 155,
-    "description": "Stopped traffic",
-    "from": "S Jefferson Rd (Cedar Knolls Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714216014000",
-    "length_m": 386.6452590374,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T18:07:45Z",
-    "to": "Ridgedale Ave (Cedar Knolls Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 317,
-    "description": "Stopped traffic",
-    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860060000",
-    "length_m": 807.8771859792,
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713852068000",
+    "length_m": 701.8533344695,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 3,
-    "start": "2026-12-03T17:48:45Z",
-    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
+    "start": "2026-12-03T18:18:15Z",
+    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 199,
+    "description": "Stopped traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192035001",
+    "length_m": 554.505967019,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 3,
+    "start": "2026-12-03T18:11:15Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 178,
+    "description": "Stopped traffic",
+    "from": "Dumont Pl",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599224014000",
+    "length_m": 162.031,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-03T18:18:15Z",
+    "to": "South St"
    }
   ],
   "label": "Near home"
