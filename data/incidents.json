@@ -8,36 +8,7 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 611,
-    "description": "Stopped traffic",
-    "from": "Piaget Ave (US-46)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768132009000",
-    "length_m": 1451.9302141749,
-    "roads": [
-     "US-46 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T22:39:45Z",
-    "to": "NJ-20/McLean Blvd (US-46)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 49,
-    "description": "Backed up traffic",
-    "from": "NJ-20/McLean Blvd (US-46)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768344033000",
-    "length_m": 585.5577919854,
-    "roads": [
-     "US-46 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-02T20:21:45Z",
-    "to": "Randolph Ave (US-46)"
-   }
-  ],
+  "items": [],
   "label": "Paramus commute"
  },
  "home": {
