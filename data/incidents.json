@@ -12,46 +12,6 @@
     "severity": 4,
     "start": "2026-08-11T16:01:38Z",
     "to": "exit [4A]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 128,
-    "description": "Stopped traffic",
-    "from": "Prospect Ave exit [8B]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537632027000",
-    "length_m": 394.6945851037,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T23:15:15Z",
-    "to": "Prospect Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 156,
-    "description": "Backed up traffic",
-    "from": "NJ-10/Mount Pleasant Ave (Mount Pleasant Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537788051000",
-    "length_m": 667.0983579572,
-    "roads": [
-     "County Hwy-577"
-    ],
-    "severity": 2,
-    "start": "2026-12-03T21:43:45Z",
-    "to": "Bloomfield Ave (Prospect Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 37,
-    "description": "Slow traffic",
-    "from": "I-280/Exit 47A (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25653943840024000",
-    "length_m": 1617.5852204368,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-03T21:49:45Z",
-    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Montclair commute"
@@ -68,20 +28,8 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 127,
-    "description": "Stopped traffic",
-    "from": "Morris St (Spring St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713932012000",
-    "length_m": 287.5833313161,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T21:14:45Z",
-    "to": "US-202/Speedwell Ave (Spring St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 132,
-    "description": "Backed up traffic",
+    "delay_s": 106,
+    "description": "Slow traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876042000",
     "length_m": 432.089,
@@ -89,23 +37,9 @@
      "US-202 S",
      "US-202 N"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-03T23:17:15Z",
     "to": "Spring St (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 157,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264051001",
-    "length_m": 699.8163551319,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-03T21:42:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
