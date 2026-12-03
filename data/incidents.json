@@ -1,6 +1,31 @@
 {
  "commute-montclair": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "exit [4A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25685683424044000",
+    "length_m": 471.7280852362,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-08-11T16:01:38Z",
+    "to": "exit [4A]"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Valley Rd (Claremont Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25711652716013000",
+    "length_m": 113.3324262662,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-02T16:53:45Z",
+    "to": "NJ-23/Pompton Ave (Claremont Ave)"
+   }
+  ],
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
