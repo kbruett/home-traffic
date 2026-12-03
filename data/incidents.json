@@ -15,66 +15,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 303,
+    "delay_s": 140,
     "description": "Stopped traffic",
-    "from": "NJ-10 (Littleton Rd/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057912010000",
-    "length_m": 1174.1723030293,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-03T21:34:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 50,
-    "description": "Backed up traffic",
-    "from": "US Highway 46",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600244024001",
-    "length_m": 532.6818875581,
+    "from": "Prospect Ave exit [8B]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537632027000",
+    "length_m": 312.2126943374,
     "roads": [],
-    "severity": 2,
-    "start": "2026-12-03T20:51:15Z",
-    "to": "I-80 W"
+    "severity": 3,
+    "start": "2026-12-03T23:15:15Z",
+    "to": "Prospect Ave"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 166,
-    "description": "Backed up traffic",
+    "delay_s": 196,
+    "description": "Stopped traffic",
     "from": "NJ-10/Mount Pleasant Ave (Mount Pleasant Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537788051000",
-    "length_m": 754.3557791875,
+    "length_m": 696.9507490186,
     "roads": [
      "County Hwy-577"
     ],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-03T21:43:45Z",
     "to": "Bloomfield Ave (Prospect Ave)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 63,
+    "delay_s": 33,
     "description": "Slow traffic",
-    "from": "Parsippany Rd/Exit 40 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287736008001",
-    "length_m": 2139.5623444698,
-    "roads": [
-     "I-287 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-03T21:37:15Z",
-    "to": "Intervale Rd/Exit 43 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 84,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
+    "from": "I-280/Exit 47A (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25653943840024000",
-    "length_m": 2134.8177868691,
+    "length_m": 1613.1019722229,
     "roads": [
      "I-80 W"
     ],
@@ -84,31 +55,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 115,
+    "delay_s": 25,
     "description": "Slow traffic",
-    "from": "New Rd/Exit 1 (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540016000",
-    "length_m": 2459.2631985375,
-    "roads": [
-     "I-280 E"
-    ],
+    "from": "US Highway 46",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600244024001",
+    "length_m": 484.9283343676,
+    "roads": [],
     "severity": 1,
-    "start": "2026-12-03T20:25:45Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 96,
-    "description": "Slow traffic",
-    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700110604056000",
-    "length_m": 3855.8041232744,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-03T21:54:45Z",
-    "to": "Pleasant Valley Way/Exit 7 (I-280)"
+    "start": "2026-12-03T20:51:15Z",
+    "to": "I-80 W"
    }
   ],
   "label": "Montclair commute"
@@ -124,24 +79,12 @@
  "home": {
   "items": [
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Apple Tree Ln",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943340022000",
-    "length_m": 210.9320532714,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-03T20:22:15Z",
-    "to": "Countrywood Dr"
-   },
-   {
     "category": "Traffic jam",
-    "delay_s": 273,
+    "delay_s": 164,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796012002",
-    "length_m": 712.202131632,
+    "length_m": 482.53360516,
     "roads": [
      "County Hwy-650"
     ],
@@ -151,22 +94,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 303,
-    "description": "Stopped traffic",
-    "from": "NJ-10 (Littleton Rd/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057912010000",
-    "length_m": 1174.1723030293,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-03T21:34:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 163,
+    "delay_s": 162,
     "description": "Stopped traffic",
     "from": "Spring St / Center St",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713760014000",
@@ -178,19 +106,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 105,
-    "description": "Stopped traffic",
-    "from": "US-202/Speedwell Ave (Spring St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713868028000",
-    "length_m": 349.963726215,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T22:59:15Z",
-    "to": "Morris St (Spring St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 219,
+    "delay_s": 202,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713932012000",
@@ -202,25 +118,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 109,
+    "delay_s": 125,
     "description": "Backed up traffic",
-    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599152010003",
-    "length_m": 149.488,
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876042000",
+    "length_m": 473.843,
     "roads": [
+     "US-202 S",
      "US-202 N"
     ],
     "severity": 2,
-    "start": "2026-12-03T22:47:45Z",
-    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
+    "start": "2026-12-03T23:17:15Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 167,
+    "delay_s": 97,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264051001",
-    "length_m": 783.6246292428,
+    "length_m": 444.8928558609,
     "roads": [
      "NJ-124"
     ],
