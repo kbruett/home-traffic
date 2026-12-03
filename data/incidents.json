@@ -15,11 +15,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 305,
+    "delay_s": 239,
     "description": "Stopped traffic",
     "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192027002",
-    "length_m": 627.528,
+    "length_m": 561.45,
     "roads": [
      "NJ-124"
     ],
@@ -29,31 +29,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 181,
+    "delay_s": 109,
     "description": "Stopped traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019000",
-    "length_m": 604.0178179541,
+    "length_m": 385.0298414509,
     "roads": [
      "NJ-124"
     ],
     "severity": 3,
     "start": "2026-12-03T16:38:15Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 166,
-    "description": "Stopped traffic",
-    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860020001",
-    "length_m": 560.9013114008,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-03T17:27:45Z",
-    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
