@@ -27,17 +27,69 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 171,
-    "description": "Backed up traffic",
-    "from": "I-80 (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
-    "length_m": 1775.4791449915,
+    "delay_s": 68,
+    "description": "Stopped traffic",
+    "from": "NJ-10 exit [39]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714272035000",
+    "length_m": 377.0387245434,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-03T12:27:15Z",
+    "to": "State Route 10"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 128,
+    "description": "Stopped traffic",
+    "from": "exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008002",
+    "length_m": 1124.3708402846,
     "roads": [
      "I-280 E"
     ],
-    "severity": 2,
+    "severity": 3,
+    "start": "2026-12-03T12:20:45Z",
+    "to": "Edwards Rd exit [1]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 30,
+    "description": "Slow traffic",
+    "from": "I-280 exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
+    "length_m": 702.3609650381,
+    "roads": [],
+    "severity": 1,
+    "start": "2026-12-03T12:25:45Z",
+    "to": "Essex Fwy"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 108,
+    "description": "Slow traffic",
+    "from": "I-80 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
+    "length_m": 1793.2390165634,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
     "start": "2026-12-03T12:09:15Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 33,
+    "description": "Slow traffic",
+    "from": "Livingston Ave/Exit 5B (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766880016000",
+    "length_m": 931.6282035732,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-03T12:27:45Z",
+    "to": "Pleasant Valley Way/Exit 7 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -51,7 +103,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 190,
+    "description": "Stopped traffic",
+    "from": "exit [37]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033000",
+    "length_m": 1117.31,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-03T12:24:45Z",
+    "to": "State Route 24"
+   }
+  ],
   "label": "Near home"
  }
 }
