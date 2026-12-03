@@ -25,23 +25,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 106,
-    "description": "Slow traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876042000",
-    "length_m": 432.089,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-03T23:17:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
