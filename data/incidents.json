@@ -27,11 +27,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 293,
+    "delay_s": 188,
     "description": "Stopped traffic",
     "from": "exit [39A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714260027000",
-    "length_m": 662.1566494593,
+    "length_m": 619.4493397486,
     "roads": [],
     "severity": 3,
     "start": "2026-12-03T12:32:15Z",
@@ -39,23 +39,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 83,
+    "delay_s": 93,
     "description": "Stopped traffic",
-    "from": "NJ-10 exit [39]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714272035000",
-    "length_m": 377.0387245434,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T12:27:15Z",
-    "to": "State Route 10"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 47,
-    "description": "Stopped traffic",
-    "from": "I-280 W",
+    "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600240017000",
-    "length_m": 346.2465565746,
+    "length_m": 532.6818875581,
     "roads": [],
     "severity": 3,
     "start": "2026-12-03T12:34:15Z",
@@ -63,19 +51,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 109,
+    "delay_s": 112,
     "description": "Stopped traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
-    "length_m": 702.3609650381,
+    "from": "I-280 W",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
+    "length_m": 538.1848020099,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-03T12:25:45Z",
-    "to": "Essex Fwy"
+    "start": "2026-12-03T12:37:15Z",
+    "to": "I-80 W"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 157,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008002",
@@ -89,59 +77,59 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 164,
+    "delay_s": 136,
+    "description": "Stopped traffic",
+    "from": "Bloomfield Ave (Prospect Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25714537856011000",
+    "length_m": 308.9956707046,
+    "roads": [
+     "County Hwy-577"
+    ],
+    "severity": 3,
+    "start": "2026-12-03T12:45:15Z",
+    "to": "I-280 (Prospect Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 296,
     "description": "Backed up traffic",
     "from": "I-80 (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
-    "length_m": 2051.8876990282,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540016000",
+    "length_m": 4649.2927776153,
     "roads": [
      "I-280 E"
     ],
     "severity": 2,
-    "start": "2026-12-03T12:09:15Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 50,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308056000",
-    "length_m": 1138.9275363847,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-03T12:29:45Z",
-    "to": "Beverwyck Rd/Exit 45 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 55,
-    "description": "Slow traffic",
-    "from": "New Rd/Exit 1 (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540016000",
-    "length_m": 1353.4095610422,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 1,
     "start": "2026-12-03T12:34:45Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 77,
-    "description": "Slow traffic",
+    "delay_s": 142,
+    "description": "Backed up traffic",
     "from": "Livingston Ave/Exit 5B (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708766880016000",
-    "length_m": 1487.9121630998,
+    "length_m": 2053.2659107283,
     "roads": [
      "I-280 E"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-03T12:27:45Z",
     "to": "Pleasant Valley Way/Exit 7 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 126,
+    "description": "Slow traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308056000",
+    "length_m": 3337.9659481776,
+    "roads": [
+     "I-80 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-03T12:29:45Z",
+    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Montclair commute"
@@ -158,15 +146,29 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 146,
+    "delay_s": 308,
     "description": "Stopped traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033000",
-    "length_m": 1117.31,
+    "length_m": 1117.3077206131,
     "roads": [],
     "severity": 3,
     "start": "2026-12-03T12:24:45Z",
     "to": "State Route 24"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 204,
+    "description": "Backed up traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828236012001",
+    "length_m": 554.524,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-12-03T12:44:15Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
