@@ -15,7 +15,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 67,
+    "delay_s": 57,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
@@ -27,11 +27,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 236,
+    "delay_s": 163,
+    "description": "Stopped traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192027002",
+    "length_m": 330.288964058,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 3,
+    "start": "2026-12-03T17:11:45Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 135,
     "description": "Stopped traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019000",
-    "length_m": 604.0178179541,
+    "length_m": 404.0166829227,
     "roads": [
      "NJ-124"
     ],
