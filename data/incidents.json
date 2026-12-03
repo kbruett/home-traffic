@@ -25,20 +25,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 112,
-    "description": "Stopped traffic",
-    "from": "Western Ave / Ann St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828212006000",
-    "length_m": 158.007,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T15:25:45Z",
-    "to": "Washington St"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
