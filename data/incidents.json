@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943412022000",
-    "length_m": 210.9320532714,
+    "length_m": 210.932,
     "roads": [],
     "severity": 4,
     "start": "2026-12-03T18:23:45Z",
@@ -27,15 +27,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 53,
+    "delay_s": 270,
     "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816,
-    "roads": [],
+    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860060000",
+    "length_m": 934.8592996185,
+    "roads": [
+     "County Hwy-650"
+    ],
     "severity": 3,
-    "start": "2026-12-03T18:52:15Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-03T19:02:15Z",
+    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
