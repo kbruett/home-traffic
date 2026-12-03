@@ -1,19 +1,6 @@
 {
  "commute-montclair": {
-  "items": [
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "exit [4A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25685683424044000",
-    "length_m": 471.7280852362,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-08-11T16:01:38Z",
-    "to": "exit [4A]"
-   }
-  ],
+  "items": [],
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
@@ -28,11 +15,25 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 225,
+    "delay_s": 229,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484792012000",
+    "length_m": 685.355,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-03T16:07:15Z",
+    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 202,
     "description": "Stopped traffic",
     "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860012000",
-    "length_m": 427.331,
+    "length_m": 929.4407506057,
     "roads": [
      "County Hwy-650"
     ],
