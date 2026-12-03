@@ -24,6 +24,20 @@
     "severity": 4,
     "start": "2026-12-02T16:53:45Z",
     "to": "NJ-23/Pompton Ave (Claremont Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 171,
+    "description": "Backed up traffic",
+    "from": "I-80 (I-280)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540008001",
+    "length_m": 1775.4791449915,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 2,
+    "start": "2026-12-03T12:09:15Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
