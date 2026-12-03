@@ -11,21 +11,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
-    "length_m": 641.0302177162,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T20:11:45Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 1265,
+    "delay_s": 1392,
     "description": "Stopped traffic",
     "from": "Piaget Ave (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768132009000",
@@ -39,23 +25,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 144,
+    "delay_s": 173,
     "description": "Stopped traffic",
-    "from": "exit [156]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768268017001",
-    "length_m": 484.9086798516,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-02T23:49:15Z",
-    "to": "US-46 E"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 328,
-    "description": "Stopped traffic",
-    "from": "Garden State Pkwy (Elmwood Park) (US-46)",
+    "from": "River Dr (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768344033000",
-    "length_m": 1638.7400816537,
+    "length_m": 1049.790269275,
     "roads": [
      "US-46 W"
     ],
@@ -65,60 +39,21 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 265,
+    "delay_s": 213,
     "description": "Backed up traffic",
-    "from": "I-80/Market St (Lakeview Ave)",
+    "from": "Crooks Ave (Lakeview Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705882724028000",
-    "length_m": 1459.4509245364,
+    "length_m": 928.2643019277,
     "roads": [],
     "severity": 2,
     "start": "2026-12-02T23:07:47Z",
     "to": "Piaget Ave (Lakeview Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Slow traffic",
-    "from": "NJ-20 exit [157]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711653840033000",
-    "length_m": 427.8747597867,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-02T23:46:18Z",
-    "to": "US Highway 46"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Apple Tree Ln",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943340022000",
-    "length_m": 210.9320532714,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-02T19:48:15Z",
-    "to": "Countrywood Dr"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796020001",
-    "length_m": 641.03,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-02T20:11:45Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
