@@ -14,26 +14,50 @@
  "home": {
   "items": [
    {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Countrywood Dr",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943412022000",
+    "length_m": 210.9320532714,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-03T18:23:45Z",
+    "to": "Apple Tree Ln"
+   },
+   {
     "category": "Traffic jam",
-    "delay_s": 182,
+    "delay_s": 169,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713852068000",
-    "length_m": 701.8533344695,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713852060000",
+    "length_m": 665.8362821331,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 3,
-    "start": "2026-12-03T18:18:15Z",
+    "start": "2026-12-03T18:25:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 199,
+    "delay_s": 118,
+    "description": "Stopped traffic",
+    "from": "S Jefferson Rd (Cedar Knolls Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714216014000",
+    "length_m": 280.929722536,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-03T18:18:45Z",
+    "to": "Ridgedale Ave (Cedar Knolls Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 209,
     "description": "Stopped traffic",
     "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192035001",
-    "length_m": 554.505967019,
+    "length_m": 517.113,
     "roads": [
      "NJ-124"
     ],
@@ -43,15 +67,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 178,
+    "delay_s": 290,
     "description": "Stopped traffic",
-    "from": "Dumont Pl",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599224014000",
-    "length_m": 162.031,
-    "roads": [],
+    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860060000",
+    "length_m": 674.0181838455,
+    "roads": [
+     "County Hwy-650"
+    ],
     "severity": 3,
-    "start": "2026-12-03T18:18:15Z",
-    "to": "South St"
+    "start": "2026-12-03T18:21:45Z",
+    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
