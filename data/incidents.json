@@ -15,11 +15,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 195,
+    "delay_s": 216,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484792012000",
-    "length_m": 700.45,
+    "length_m": 713.021,
     "roads": [
      "County Hwy-650"
     ],
@@ -29,7 +29,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 155,
+    "delay_s": 115,
     "description": "Stopped traffic",
     "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860012000",
