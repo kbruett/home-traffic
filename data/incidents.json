@@ -15,39 +15,63 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 57,
+    "delay_s": 134,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016001",
+    "length_m": 538.1848020099,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-03T20:52:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 73,
+    "description": "Stopped traffic",
+    "from": "exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664016001",
+    "length_m": 511.679613083,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-03T20:55:45Z",
+    "to": "Edwards Rd exit [1]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 98,
+    "description": "Backed up traffic",
+    "from": "US Highway 46",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600244024001",
+    "length_m": 755.5528175233,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-03T20:51:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 43,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656829308024000",
-    "length_m": 1474.474362035,
+    "length_m": 1211.115254947,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-03T19:42:15Z",
-    "to": "I-287/Exit 43 (I-80)"
+    "to": "Beverwyck Rd/Exit 45 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 107,
+    "delay_s": 161,
     "description": "Slow traffic",
     "from": "Livingston Ave/Exit 5B (I-280)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141864024001",
-    "length_m": 1832.6124710096,
-    "roads": [
-     "I-280 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-03T20:36:45Z",
-    "to": "New Rd/Exit 1 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 25,
-    "description": "Slow traffic",
-    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674142008000001",
-    "length_m": 869.6014541588,
+    "length_m": 4344.9588952038,
     "roads": [
      "I-280 W"
     ],
@@ -57,11 +81,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 168,
+    "delay_s": 143,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25685683540016000",
-    "length_m": 4649.2927776153,
+    "length_m": 3379.6517539268,
     "roads": [
      "I-280 E"
     ],
@@ -108,11 +132,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 143,
+    "delay_s": 233,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796012002",
-    "length_m": 390.771,
+    "length_m": 712.202131632,
     "roads": [
      "County Hwy-650"
     ],
@@ -122,7 +146,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 239,
+    "delay_s": 196,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104012000",
@@ -134,17 +158,45 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 482,
+    "delay_s": 477,
     "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651058268016001",
-    "length_m": 7386.0593032935,
+    "length_m": 6742.3062562389,
     "roads": [
      "I-287 N"
     ],
     "severity": 2,
     "start": "2026-12-03T20:37:15Z",
     "to": "I-80/Exit 41 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 257,
+    "description": "Backed up traffic",
+    "from": "Lafayette Ave/Exit 36 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25668369884088000",
+    "length_m": 3378.2802264754,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 2,
+    "start": "2026-12-03T20:37:45Z",
+    "to": "Harter Rd/Exit 33 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 137,
+    "description": "Slow traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240036000",
+    "length_m": 408.652,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 1,
+    "start": "2026-12-03T20:54:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
