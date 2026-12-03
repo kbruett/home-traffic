@@ -15,53 +15,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 125,
+    "delay_s": 67,
     "description": "Stopped traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192027000",
-    "length_m": 275.336,
-    "roads": [
-     "NJ-124"
-    ],
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-03T16:38:15Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+    "start": "2026-12-03T16:56:15Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 183,
-    "description": "Stopped traffic",
-    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860020000",
-    "length_m": 721.3070426858,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-03T16:46:45Z",
-    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 135,
-    "description": "Backed up traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713852060000",
-    "length_m": 709.3781059857,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-12-03T16:41:45Z",
-    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 171,
+    "delay_s": 138,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019000",
-    "length_m": 629.6106981914,
+    "length_m": 594.6551447472,
     "roads": [
      "NJ-124"
     ],
