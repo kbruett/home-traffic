@@ -28,13 +28,13 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Stopped traffic",
+    "delay_s": 126,
+    "description": "Backed up traffic",
     "from": "exit [37]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033001",
-    "length_m": 1117.31,
+    "length_m": 1023.54,
     "roads": [],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-03T14:41:15Z",
     "to": "State Route 24"
    }
