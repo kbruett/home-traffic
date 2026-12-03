@@ -11,11 +11,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 1274,
+    "delay_s": 611,
     "description": "Stopped traffic",
     "from": "Piaget Ave (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768132009000",
-    "length_m": 1241.6230052321,
+    "length_m": 1451.9302141749,
     "roads": [
      "US-46 E"
     ],
@@ -25,35 +25,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Stopped traffic",
-    "from": "exit [156]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768268017001",
-    "length_m": 303.0079672925,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T00:16:15Z",
-    "to": "US-46 E"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 164,
+    "delay_s": 49,
     "description": "Backed up traffic",
-    "from": "Crooks Ave (Lakeview Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705882724028000",
-    "length_m": 692.9273092005,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-02T23:07:47Z",
-    "to": "Piaget Ave (Lakeview Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 109,
-    "description": "Backed up traffic",
-    "from": "River Dr (US-46)",
+    "from": "NJ-20/McLean Blvd (US-46)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768344033000",
-    "length_m": 818.5009973448,
+    "length_m": 585.5577919854,
     "roads": [
      "US-46 W"
     ],
