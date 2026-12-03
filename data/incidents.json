@@ -118,18 +118,6 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 148,
-    "description": "Stopped traffic",
-    "from": "exit [37]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033001",
-    "length_m": 1117.3077206131,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-03T13:54:45Z",
-    "to": "State Route 24"
-   },
-   {
-    "category": "Traffic jam",
     "delay_s": 102,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
@@ -142,6 +130,18 @@
     "severity": 2,
     "start": "2026-12-03T13:00:15Z",
     "to": "Spring St (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 130,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033001",
+    "length_m": 1117.3077206131,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-03T13:54:45Z",
+    "to": "State Route 24"
    }
   ],
   "label": "Near home"
