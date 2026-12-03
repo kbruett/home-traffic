@@ -19,11 +19,40 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943412022000",
-    "length_m": 210.932,
+    "length_m": 210.9320532714,
     "roads": [],
     "severity": 4,
     "start": "2026-12-03T18:23:45Z",
     "to": "Apple Tree Ln"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 155,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876010000",
+    "length_m": 473.8429625433,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-03T19:38:15Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 151,
+    "description": "Slow traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828236036000",
+    "length_m": 605.903,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 1,
+    "start": "2026-12-03T19:32:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
