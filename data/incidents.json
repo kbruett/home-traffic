@@ -25,7 +25,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 225,
+    "description": "Stopped traffic",
+    "from": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484860012000",
+    "length_m": 427.331,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-03T15:57:45Z",
+    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
+   }
+  ],
   "label": "Near home"
  }
 }
