@@ -115,7 +115,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 145,
+    "description": "Stopped traffic",
+    "from": "exit [37]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033001",
+    "length_m": 1117.31,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-03T14:31:15Z",
+    "to": "State Route 24"
+   }
+  ],
   "label": "Near home"
  }
 }
