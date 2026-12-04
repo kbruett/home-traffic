@@ -6,18 +6,32 @@
  "commute-old-bridge": {
   "items": [
    {
-    "category": "Crash",
+    "category": "Road closed",
     "delay_s": 0,
-    "description": "Incident",
-    "from": "US-9/Exit 11 (I-95)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25801097864000001",
-    "length_m": 21.7416672197,
+    "description": "Closed",
+    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
+    "length_m": 26.9712239462,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 4,
+    "start": "2026-12-04T15:16:45Z",
+    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 306,
+    "description": "Stopped traffic",
+    "from": "Roosevelt Ave/Exit 12 (I-95)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25803983336016002",
+    "length_m": 2407.2771053896,
     "roads": [
      "New Jersey Tpke S",
      "I-95 S"
     ],
-    "severity": 0,
-    "start": "2026-12-04T14:43:45Z",
+    "severity": 3,
+    "start": "2026-12-04T14:33:45Z",
     "to": "Garden State Pkwy/Exit 11 (I-95)"
    }
   ],
@@ -30,30 +44,18 @@
  "home": {
   "items": [
    {
-    "category": "Traffic jam",
-    "delay_s": 113,
-    "description": "Stopped traffic",
-    "from": "Western Ave / Ann St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828212006000",
-    "length_m": 158.007,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T14:18:15Z",
-    "to": "Washington St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 171,
-    "description": "Backed up traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 408.6517912094,
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
+    "length_m": 26.9712,
     "roads": [
-     "County Hwy-510"
+     "County Hwy-650"
     ],
-    "severity": 2,
-    "start": "2026-12-04T13:57:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "severity": 4,
+    "start": "2026-12-04T15:16:45Z",
+    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    }
   ],
   "label": "Near home"
