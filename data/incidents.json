@@ -7,11 +7,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 108,
+    "delay_s": 170,
     "description": "Backed up traffic",
-    "from": "Union Ave/Exit 142 (Garden State Pkwy)",
+    "from": "Lyons Ave/Exit 143 (Garden State Pkwy)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25752047280057000",
-    "length_m": 1367.2452017888,
+    "length_m": 2492.6237957409,
     "roads": [
      "Garden State Pkwy S"
     ],
@@ -21,23 +21,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 169,
-    "description": "Backed up traffic",
-    "from": "Old Water Works Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25844378156014000",
-    "length_m": 871.9317412702,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-04T13:00:15Z",
-    "to": "US Highway 9"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 108,
+    "delay_s": 64,
     "description": "Slow traffic",
-    "from": "I-287 (NJ-24)",
+    "from": "Whippany Rd/Exit 1A (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141080377000",
-    "length_m": 3328.092035864,
+    "length_m": 1563.3677747025,
     "roads": [
      "NJ-24 E"
     ],
@@ -47,39 +35,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 32,
-    "description": "Heavy traffic",
-    "from": "NJ-124/Exit 7 (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688568088073000",
-    "length_m": 1476.8233461043,
-    "roads": [
-     "NJ-24 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T13:00:45Z",
-    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 43,
-    "description": "Slow traffic",
-    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
-    "length_m": 1408.2685829479,
-    "roads": [
-     "NJ-24 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:17:45Z",
-    "to": "NJ-124/Exit 7 (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 76,
+    "delay_s": 64,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 1726.8358461705,
+    "length_m": 1743.4387768798,
     "roads": [
      "NJ-24 W"
     ],
@@ -89,11 +49,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 84,
     "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 52 (I-78)",
+    "from": "Vauxhall Rd/Exit 50 (I-78)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 3007.7213839492,
+    "length_m": 1778.0016431259,
     "roads": [
      "I-78 W"
     ],
@@ -112,19 +72,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 64,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011002",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T13:00:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 113,
     "description": "Stopped traffic",
     "from": "Harrison St",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828444014000",
@@ -133,35 +81,6 @@
     "severity": 3,
     "start": "2026-12-04T12:59:16Z",
     "to": "Mills St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 258,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876050000",
-    "length_m": 799.80478212,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T12:48:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 47,
-    "description": "Backed up traffic",
-    "from": "NJ-24/Exit 37 (I-287)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484684008000",
-    "length_m": 565.8304592767,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T13:00:15Z",
-    "to": "NJ-124/Madison Ave/Exit 35 (I-287)"
    }
   ],
   "label": "Near home"
