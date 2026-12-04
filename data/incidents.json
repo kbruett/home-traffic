@@ -7,83 +7,45 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 156,
-    "description": "Stopped traffic",
-    "from": "NJ-124/Springfield Ave (Main St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25731849172036000",
-    "length_m": 480.3498838039,
-    "roads": [
-     "County Hwy-577"
-    ],
-    "severity": 3,
-    "start": "2026-12-04T13:59:15Z",
-    "to": "Main St/Millburn Ave (Main St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 54,
-    "description": "Stopped traffic",
-    "from": "County Hwy-520 exit [29]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25879002564020001",
-    "length_m": 160.661638762,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T13:55:15Z",
-    "to": "Tennent Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 117,
+    "delay_s": 190,
     "description": "Backed up traffic",
-    "from": "I-287/Lafayette Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713820036000",
-    "length_m": 337.9167724303,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-04T13:58:45Z",
-    "to": "E Hanover Ave (Ridgedale Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 43,
-    "description": "Slow traffic",
-    "from": "NJ-124/Exit 7 (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 1214.5591818324,
-    "roads": [
-     "NJ-24 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:18:45Z",
-    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 43,
-    "description": "Slow traffic",
-    "from": "Vauxhall Rd/Exit 50 (I-78)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 1105.427108747,
-    "roads": [
-     "I-78 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T13:32:45Z",
-    "to": "NJ-24/Exit 48 (I-78)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 131,
-    "description": "Slow traffic",
     "from": "Stuyvesant Ave (Vauxhall Rd)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25743391196012000",
     "length_m": 625.7915540676,
     "roads": [
      "County Hwy-630"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-04T13:45:15Z",
     "to": "NJ-124/Springfield Ave (Vauxhall Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 155,
+    "description": "Backed up traffic",
+    "from": "Westfield Ave (Brant Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25766473532028000",
+    "length_m": 624.1906112851,
+    "roads": [
+     "County Hwy-613"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T14:04:45Z",
+    "to": "Garden State Pkwy/Valley Rd (Brant Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 28,
+    "description": "Heavy traffic",
+    "from": "NJ-124/Exit 7 (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25682797424025000",
+    "length_m": 1476.8233461043,
+    "roads": [
+     "NJ-24 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T14:07:15Z",
+    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    }
   ],
   "label": "Old Bridge commute"
@@ -96,29 +58,29 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 211,
+    "delay_s": 51,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T14:05:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 201,
     "description": "Backed up traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 554.524,
+    "length_m": 461.569,
     "roads": [
      "County Hwy-510"
     ],
     "severity": 2,
     "start": "2026-12-04T13:57:45Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 117,
-    "description": "Backed up traffic",
-    "from": "I-287/Lafayette Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713820036000",
-    "length_m": 337.9167724303,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-04T13:58:45Z",
-    "to": "E Hanover Ave (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
