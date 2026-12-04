@@ -7,7 +7,33 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 127,
+    "delay_s": 231,
+    "description": "Stopped traffic",
+    "from": "NJ-24/Summit Ave (Morris Tpke/NJ-124)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711651388011000",
+    "length_m": 450.3731059325,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 3,
+    "start": "2026-12-04T13:35:45Z",
+    "to": "Fairmount Ave (Main St/NJ-124)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 126,
+    "description": "Stopped traffic",
+    "from": "exit [50B]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25743391168028000",
+    "length_m": 268.0885871546,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T13:32:15Z",
+    "to": "exit [50B]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 130,
     "description": "Stopped traffic",
     "from": "Inman Ave",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25775129516022000",
@@ -19,11 +45,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 122,
+    "delay_s": 56,
+    "description": "Stopped traffic",
+    "from": "County Hwy-520 exit [29]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25879002564020000",
+    "length_m": 160.661638762,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T13:35:15Z",
+    "to": "Tennent Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 230,
+    "description": "Backed up traffic",
+    "from": "Garden State Pkwy/Exit 52 (I-78)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
+    "length_m": 2296.4612393802,
+    "roads": [
+     "I-78 W"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T13:32:45Z",
+    "to": "NJ-24/Exit 48 (I-78)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 102,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 2175.1621072409,
+    "length_m": 1926.0203812889,
     "roads": [
      "NJ-24 W"
     ],
@@ -39,22 +91,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 168,
-    "description": "Slow traffic",
-    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484648020000",
-    "length_m": 887.399,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T13:27:15Z",
-    "to": "I-287 (Lafayette Ave/Morris St)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
