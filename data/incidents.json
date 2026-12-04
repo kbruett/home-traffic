@@ -18,6 +18,20 @@
     "severity": 4,
     "start": "2026-12-04T15:16:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25665484788036000",
+    "length_m": 604.5940302229,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 4,
+    "start": "2026-12-04T15:31:15Z",
+    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    }
   ],
   "label": "Old Bridge commute"
@@ -43,16 +57,30 @@
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    },
    {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25665484788036000",
+    "length_m": 604.5940302229,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 4,
+    "start": "2026-12-04T15:31:15Z",
+    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
     "category": "Traffic jam",
-    "delay_s": 244,
-    "description": "Backed up traffic",
+    "delay_s": 301,
+    "description": "Stopped traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 654.92,
+    "length_m": 461.569,
     "roads": [
      "County Hwy-510"
     ],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-04T15:23:15Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
