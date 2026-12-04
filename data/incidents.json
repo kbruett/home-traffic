@@ -17,6 +17,18 @@
     "category": "Road closed",
     "delay_s": 0,
     "description": "Closed",
+    "from": "Countrywood Dr",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943412022000",
+    "length_m": 210.932,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-04T17:54:45Z",
+    "to": "Apple Tree Ln"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
     "length_m": 892.6558439067,
@@ -29,19 +41,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 174,
-    "description": "Stopped traffic",
-    "from": "CR-650/E Hanover Ave (Horse Hill Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828520030000",
-    "length_m": 336.5580646071,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T17:41:15Z",
-    "to": "Ridgedale Ave (Horse Hill Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 208,
+    "delay_s": 176,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104020000",
@@ -53,15 +53,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 196,
+    "delay_s": 109,
     "description": "Backed up traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599368012001",
-    "length_m": 929.57,
+    "from": "CR-650/E Hanover Ave (Horse Hill Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828520030000",
+    "length_m": 336.5580646071,
     "roads": [],
     "severity": 2,
-    "start": "2026-12-04T17:37:45Z",
-    "to": "Morris St (Ridgedale Ave)"
+    "start": "2026-12-04T17:41:15Z",
+    "to": "Ridgedale Ave (Horse Hill Rd)"
    }
   ],
   "label": "Near home"
