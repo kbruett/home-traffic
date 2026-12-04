@@ -7,7 +7,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 130,
+    "delay_s": 127,
     "description": "Stopped traffic",
     "from": "Inman Ave",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25775129516022000",
@@ -19,45 +19,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 62,
+    "delay_s": 122,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 1892.9285427448,
+    "length_m": 2175.1621072409,
     "roads": [
      "NJ-24 W"
     ],
     "severity": 1,
     "start": "2026-12-04T12:18:45Z",
     "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Slow traffic",
-    "from": "Vauxhall Rd/Exit 50 (I-78)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 1449.0548399261,
-    "roads": [
-     "I-78 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:28:45Z",
-    "to": "NJ-24/Exit 48 (I-78)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Slow traffic",
-    "from": "I-78/Mill Rd/Exit 142 (Garden State Pkwy)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25752047280057000",
-    "length_m": 1193.8891126351,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:59:45Z",
-    "to": "Vauxhall Rd/Exit 141 (Garden State Pkwy)"
    }
   ],
   "label": "Old Bridge commute"
@@ -70,27 +42,17 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 79,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T13:16:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 117,
-    "description": "Stopped traffic",
-    "from": "Harrison St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828444014000",
-    "length_m": 142.524,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T12:59:16Z",
-    "to": "Mills St"
+    "delay_s": 168,
+    "description": "Slow traffic",
+    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484648020000",
+    "length_m": 887.399,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T13:27:15Z",
+    "to": "I-287 (Lafayette Ave/Morris St)"
    }
   ],
   "label": "Near home"
