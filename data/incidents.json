@@ -15,7 +15,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 167,
+    "delay_s": 195,
     "description": "Stopped traffic",
     "from": "Western Ave / Ann St",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828212006000",
@@ -27,23 +27,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 161,
-    "description": "Stopped traffic",
-    "from": "Hanover",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599544015000",
-    "length_m": 80.1073164057,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T14:18:45Z",
-    "to": "Ridgedale Ave / Frederick Pl"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 173,
+    "delay_s": 191,
     "description": "Backed up traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 461.5689148609,
+    "length_m": 408.6517912094,
     "roads": [
      "County Hwy-510"
     ],
