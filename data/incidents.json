@@ -31,19 +31,19 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 105,
-    "description": "Backed up traffic",
+    "delay_s": 113,
+    "description": "Stopped traffic",
     "from": "Western Ave / Ann St",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828212006000",
     "length_m": 158.007,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-04T14:18:15Z",
     "to": "Washington St"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 223,
+    "delay_s": 171,
     "description": "Backed up traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
