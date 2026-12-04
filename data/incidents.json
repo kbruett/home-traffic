@@ -4,7 +4,22 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 1391,
+    "description": "Stopped traffic",
+    "from": "Garden State Pkwy (US-22)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25763589112009000",
+    "length_m": 4009.4752729112,
+    "roads": [
+     "US-22 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-04T09:39:45Z",
+    "to": "Empire St (US-22)"
+   }
+  ],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
