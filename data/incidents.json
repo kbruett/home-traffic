@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25653943412022000",
-    "length_m": 210.932,
+    "length_m": 210.9320532714,
     "roads": [],
     "severity": 4,
     "start": "2026-12-04T17:54:45Z",
@@ -31,7 +31,7 @@
     "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 996.6985619182,
+    "length_m": 1296.7910083234,
     "roads": [
      "County Hwy-650"
     ],
@@ -41,15 +41,27 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 180,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104020000",
-    "length_m": 347.9061479135,
+    "length_m": 622.2512053462,
     "roads": [],
     "severity": 3,
     "start": "2026-12-04T18:19:15Z",
     "to": "NJ-10 (Ridgedale Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 339,
+    "description": "Stopped traffic",
+    "from": "E Hanover Ave (Ridgedale Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599220052000",
+    "length_m": 879.676,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T18:22:45Z",
+    "to": "Morris St (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
