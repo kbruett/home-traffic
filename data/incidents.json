@@ -7,11 +7,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 171,
+    "delay_s": 446,
     "description": "Backed up traffic",
-    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
+    "from": "I-287 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
-    "length_m": 2301.9121529361,
+    "length_m": 7022.029772585,
     "roads": [
      "NJ-24 E"
     ],
@@ -21,53 +21,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 158,
-    "description": "Slow traffic",
-    "from": "I-287 (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141080057000",
-    "length_m": 3403.3184480687,
-    "roads": [
-     "NJ-24 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:16:15Z",
-    "to": "NJ-124/Exit 7 (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 33,
-    "description": "Heavy traffic",
-    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25697224272049000",
-    "length_m": 1934.696873775,
-    "roads": [
-     "NJ-24 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:29:15Z",
-    "to": "NJ-124/Exit 7 (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 134,
-    "description": "Slow traffic",
+    "delay_s": 143,
+    "description": "Backed up traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 2175.2498558592,
+    "length_m": 2175.1621072409,
     "roads": [
      "NJ-24 W"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-04T12:18:45Z",
     "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 61,
+    "delay_s": 139,
     "description": "Slow traffic",
-    "from": "Vauxhall Rd/Exit 50 (I-78)",
+    "from": "Garden State Pkwy/Exit 52 (I-78)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 1336.3952448579,
+    "length_m": 2296.4612393802,
     "roads": [
      "I-78 W"
     ],
