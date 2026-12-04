@@ -7,41 +7,57 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 231,
+    "delay_s": 198,
     "description": "Stopped traffic",
     "from": "NJ-24/Summit Ave (Morris Tpke/NJ-124)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711651388011000",
-    "length_m": 450.3731059325,
+    "length_m": 433.0769355995,
     "roads": [
      "NJ-124"
     ],
     "severity": 3,
-    "start": "2026-12-04T13:35:45Z",
+    "start": "2026-12-04T13:46:45Z",
     "to": "Fairmount Ave (Main St/NJ-124)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 126,
+    "delay_s": 136,
     "description": "Stopped traffic",
-    "from": "exit [50B]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25743391168028000",
-    "length_m": 268.0885871546,
-    "roads": [],
+    "from": "Phillipsburg-Newark Expy",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25740505692025000",
+    "length_m": 423.2512508447,
+    "roads": [
+     "I-78 W"
+    ],
     "severity": 3,
-    "start": "2026-12-04T13:32:15Z",
-    "to": "exit [50B]"
+    "start": "2026-12-04T13:42:45Z",
+    "to": "I-287 exit [48]"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 130,
+    "delay_s": 178,
     "description": "Stopped traffic",
-    "from": "Inman Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25775129516022000",
-    "length_m": 281.6618693946,
+    "from": "Garden State Pkwy (US-22)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25757818160009000",
+    "length_m": 1251.9321047029,
+    "roads": [
+     "US-22 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-04T13:47:15Z",
+    "to": "Hillside Ave (US-22)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 105,
+    "description": "Stopped traffic",
+    "from": "US Highway 9",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25844378136014000",
+    "length_m": 117.3146098402,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-04T13:11:45Z",
-    "to": "Cedar St / Maple St"
+    "start": "2026-12-04T13:46:45Z",
+    "to": "Perrine Rd"
    },
    {
     "category": "Traffic jam",
@@ -52,36 +68,50 @@
     "length_m": 160.661638762,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-04T13:35:15Z",
+    "start": "2026-12-04T13:49:15Z",
     "to": "Tennent Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 230,
-    "description": "Backed up traffic",
-    "from": "Garden State Pkwy/Exit 52 (I-78)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 2296.4612393802,
-    "roads": [
-     "I-78 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T13:32:45Z",
-    "to": "NJ-24/Exit 48 (I-78)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 102,
+    "delay_s": 75,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 1926.0203812889,
+    "length_m": 1726.8358461705,
     "roads": [
      "NJ-24 W"
     ],
     "severity": 1,
     "start": "2026-12-04T12:18:45Z",
     "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 103,
+    "description": "Slow traffic",
+    "from": "Vauxhall Rd/Exit 50 (I-78)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
+    "length_m": 2349.496560761,
+    "roads": [
+     "I-78 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T13:32:45Z",
+    "to": "NJ-24/Exit 48 (I-78)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 139,
+    "description": "Slow traffic",
+    "from": "Stuyvesant Ave (Vauxhall Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25743391196012000",
+    "length_m": 625.7915540676,
+    "roads": [
+     "County Hwy-630"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T13:45:15Z",
+    "to": "NJ-124/Springfield Ave (Vauxhall Rd)"
    }
   ],
   "label": "Old Bridge commute"
