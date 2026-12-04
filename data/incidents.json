@@ -7,11 +7,53 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 446,
+    "delay_s": 362,
+    "description": "Stopped traffic",
+    "from": "Garden State Pkwy (US-22)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25746276200018001",
+    "length_m": 2488.7784567544,
+    "roads": [
+     "US-22 W"
+    ],
+    "severity": 3,
+    "start": "2026-12-04T12:36:45Z",
+    "to": "Michigan Ave (US-22)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 204,
+    "description": "Stopped traffic",
+    "from": "Westfield Ave (Madison Hill Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25772244312044000",
+    "length_m": 454.7233248044,
+    "roads": [
+     "County Hwy-604"
+    ],
+    "severity": 3,
+    "start": "2026-12-04T12:47:45Z",
+    "to": "Raritan Rd (Madison Hill Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 150,
+    "description": "Backed up traffic",
+    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724044000",
+    "length_m": 796.3288437065,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T12:50:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 261,
     "description": "Backed up traffic",
     "from": "I-287 (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
-    "length_m": 7022.029772585,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141080377000",
+    "length_m": 3878.753032554,
     "roads": [
      "NJ-24 E"
     ],
@@ -21,31 +63,45 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 143,
+    "delay_s": 241,
     "description": "Backed up traffic",
-    "from": "Summit Ave/Exit 8 (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 2175.1621072409,
-    "roads": [
-     "NJ-24 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T12:18:45Z",
-    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 139,
-    "description": "Slow traffic",
     "from": "Garden State Pkwy/Exit 52 (I-78)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 2296.4612393802,
+    "length_m": 3030.7330292186,
     "roads": [
      "I-78 W"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-04T12:28:45Z",
     "to": "NJ-24/Exit 48 (I-78)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 70,
+    "description": "Slow traffic",
+    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
+    "length_m": 1652.0157985125,
+    "roads": [
+     "NJ-24 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:17:45Z",
+    "to": "NJ-124/Exit 7 (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 125,
+    "description": "Slow traffic",
+    "from": "Summit Ave/Exit 8 (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
+    "length_m": 2341.3193213783,
+    "roads": [
+     "NJ-24 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:18:45Z",
+    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    }
   ],
   "label": "Old Bridge commute"
@@ -55,7 +111,49 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 195,
+    "description": "Stopped traffic",
+    "from": "Deborah Dr",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25653942928030000",
+    "length_m": 282.638,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T12:50:15Z",
+    "to": "Mendham Ave / Burnham Pkwy"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 150,
+    "description": "Backed up traffic",
+    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724044000",
+    "length_m": 796.3288437065,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T12:50:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 147,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876050000",
+    "length_m": 620.9894906941,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T12:48:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
+   }
+  ],
   "label": "Near home"
  }
 }
