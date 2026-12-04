@@ -348,11 +348,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 295,
+    "delay_s": 272,
     "description": "Stopped traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172212026001",
-    "length_m": 815.2691584094,
+    "length_m": 836.4667296393,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -363,11 +363,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 197,
+    "delay_s": 191,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444010002",
-    "length_m": 616.1578552396,
+    "length_m": 718.0028472225,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -378,7 +378,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 424,
+    "delay_s": 416,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796028000",
@@ -416,7 +416,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 941,
+    "delay_s": 999,
     "description": "Stopped traffic",
     "from": "CR-650/E Hanover Ave (Horse Hill Rd)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828520030000",
@@ -428,19 +428,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 286,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828596030000",
-    "length_m": 770.0912218857,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T21:40:15Z",
-    "to": "Speedwell Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 198,
+    "delay_s": 194,
     "description": "Stopped traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713872018000",
@@ -467,7 +455,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 620,
+    "delay_s": 650,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104020000",
@@ -479,7 +467,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 437,
+    "delay_s": 477,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599220052000",
@@ -491,7 +479,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 104,
+    "delay_s": 100,
     "description": "Backed up traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172508010000",
@@ -506,21 +494,33 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 334,
-    "description": "Slow traffic",
+    "delay_s": 258,
+    "description": "Backed up traffic",
+    "from": "Martin Luther King Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828596030000",
+    "length_m": 770.0912218857,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-04T21:40:15Z",
+    "to": "Speedwell Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 366,
+    "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828924064000",
     "length_m": 5888.2172666087,
     "roads": [
      "I-287 N"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-04T21:59:45Z",
     "to": "I-80/Exit 41 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 190,
+    "delay_s": 195,
     "description": "Slow traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25668369884088002",
