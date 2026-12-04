@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 77.9090880992,
+    "length_m": 77.9091,
     "roads": [
      "County Hwy-650"
     ],
@@ -54,20 +54,6 @@
     "severity": 4,
     "start": "2026-12-04T15:31:15Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 143,
-    "description": "Slow traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 408.652,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T15:23:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
