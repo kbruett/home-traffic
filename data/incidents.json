@@ -12,20 +12,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 161,
-    "description": "Backed up traffic",
-    "from": "Washington St",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713692014000",
-    "length_m": 170.586,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-04T04:42:15Z",
-    "to": "Speedwell Ave"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
