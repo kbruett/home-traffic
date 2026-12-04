@@ -7,17 +7,59 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 1943,
+    "delay_s": 902,
     "description": "Stopped traffic",
     "from": "Garden State Pkwy (US-22)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25763589112009000",
-    "length_m": 4372.8217187413,
+    "length_m": 3216.316051471,
     "roads": [
      "US-22 E"
     ],
     "severity": 3,
     "start": "2026-12-04T09:39:45Z",
-    "to": "Empire St (US-22)"
+    "to": "Hillside Ave (US-22)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 108,
+    "description": "Slow traffic",
+    "from": "I-287 (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141080057000",
+    "length_m": 3328.2367628299,
+    "roads": [
+     "NJ-24 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:16:15Z",
+    "to": "NJ-124/Exit 7 (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 37,
+    "description": "Slow traffic",
+    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
+    "length_m": 1408.2685829479,
+    "roads": [
+     "NJ-24 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:17:45Z",
+    "to": "NJ-124/Exit 7 (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 63,
+    "description": "Slow traffic",
+    "from": "NJ-124/Exit 7 (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
+    "length_m": 1815.4896284474,
+    "roads": [
+     "NJ-24 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:18:45Z",
+    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    }
   ],
   "label": "Old Bridge commute"
