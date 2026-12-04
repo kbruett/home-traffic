@@ -4,50 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 190,
-    "description": "Backed up traffic",
-    "from": "Stuyvesant Ave (Vauxhall Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25743391196012000",
-    "length_m": 625.7915540676,
-    "roads": [
-     "County Hwy-630"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T13:45:15Z",
-    "to": "NJ-124/Springfield Ave (Vauxhall Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 155,
-    "description": "Backed up traffic",
-    "from": "Westfield Ave (Brant Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25766473532028000",
-    "length_m": 624.1906112851,
-    "roads": [
-     "County Hwy-613"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T14:04:45Z",
-    "to": "Garden State Pkwy/Valley Rd (Brant Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 28,
-    "description": "Heavy traffic",
-    "from": "NJ-124/Exit 7 (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25682797424025000",
-    "length_m": 1476.8233461043,
-    "roads": [
-     "NJ-24 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T14:07:15Z",
-    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
@@ -58,23 +15,35 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 51,
+    "delay_s": 167,
     "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816098938,
+    "from": "Western Ave / Ann St",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828212006000",
+    "length_m": 158.007,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-04T14:05:45Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-04T14:18:15Z",
+    "to": "Washington St"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 201,
+    "delay_s": 161,
+    "description": "Stopped traffic",
+    "from": "Hanover",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599544015000",
+    "length_m": 80.1073164057,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T14:18:45Z",
+    "to": "Ridgedale Ave / Frederick Pl"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 173,
     "description": "Backed up traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 461.569,
+    "length_m": 461.5689148609,
     "roads": [
      "County Hwy-510"
     ],
