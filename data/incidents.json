@@ -7,39 +7,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 170,
-    "description": "Backed up traffic",
-    "from": "Lyons Ave/Exit 143 (Garden State Pkwy)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25752047280057000",
-    "length_m": 2492.6237957409,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 2,
-    "start": "2026-12-04T12:59:45Z",
-    "to": "US-22/NJ-82/Exit 140 (Garden State Pkwy)"
+    "delay_s": 130,
+    "description": "Stopped traffic",
+    "from": "Inman Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25775129516022000",
+    "length_m": 281.6618693946,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T13:11:45Z",
+    "to": "Cedar St / Maple St"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 64,
-    "description": "Slow traffic",
-    "from": "Whippany Rd/Exit 1A (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141080377000",
-    "length_m": 1563.3677747025,
-    "roads": [
-     "NJ-24 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-04T12:17:45Z",
-    "to": "NJ-124/Exit 7 (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 64,
+    "delay_s": 62,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 1743.4387768798,
+    "length_m": 1892.9285427448,
     "roads": [
      "NJ-24 W"
     ],
@@ -49,17 +33,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 84,
+    "delay_s": 56,
     "description": "Slow traffic",
     "from": "Vauxhall Rd/Exit 50 (I-78)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
-    "length_m": 1778.0016431259,
+    "length_m": 1449.0548399261,
     "roads": [
      "I-78 W"
     ],
     "severity": 1,
     "start": "2026-12-04T12:28:45Z",
     "to": "NJ-24/Exit 48 (I-78)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 56,
+    "description": "Slow traffic",
+    "from": "I-78/Mill Rd/Exit 142 (Garden State Pkwy)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25752047280057000",
+    "length_m": 1193.8891126351,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:59:45Z",
+    "to": "Vauxhall Rd/Exit 141 (Garden State Pkwy)"
    }
   ],
   "label": "Old Bridge commute"
@@ -72,7 +70,19 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 113,
+    "delay_s": 79,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T13:16:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 117,
     "description": "Stopped traffic",
     "from": "Harrison St",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828444014000",
