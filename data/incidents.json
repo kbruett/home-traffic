@@ -7,25 +7,25 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 902,
-    "description": "Stopped traffic",
-    "from": "Garden State Pkwy (US-22)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25763589112009000",
-    "length_m": 3216.316051471,
+    "delay_s": 171,
+    "description": "Backed up traffic",
+    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
+    "length_m": 2301.9121529361,
     "roads": [
-     "US-22 E"
+     "NJ-24 E"
     ],
-    "severity": 3,
-    "start": "2026-12-04T09:39:45Z",
-    "to": "Hillside Ave (US-22)"
+    "severity": 2,
+    "start": "2026-12-04T12:17:45Z",
+    "to": "NJ-124/Exit 7 (NJ-24)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 108,
+    "delay_s": 158,
     "description": "Slow traffic",
     "from": "I-287 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674141080057000",
-    "length_m": 3328.2367628299,
+    "length_m": 3403.3184480687,
     "roads": [
      "NJ-24 E"
     ],
@@ -35,31 +35,45 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 37,
-    "description": "Slow traffic",
+    "delay_s": 33,
+    "description": "Heavy traffic",
     "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691453480073000",
-    "length_m": 1408.2685829479,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25697224272049000",
+    "length_m": 1934.696873775,
     "roads": [
      "NJ-24 E"
     ],
     "severity": 1,
-    "start": "2026-12-04T12:17:45Z",
+    "start": "2026-12-04T12:29:15Z",
     "to": "NJ-124/Exit 7 (NJ-24)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 63,
+    "delay_s": 134,
     "description": "Slow traffic",
-    "from": "NJ-124/Exit 7 (NJ-24)",
+    "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25700109816017000",
-    "length_m": 1815.4896284474,
+    "length_m": 2175.2498558592,
     "roads": [
      "NJ-24 W"
     ],
     "severity": 1,
     "start": "2026-12-04T12:18:45Z",
     "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 61,
+    "description": "Slow traffic",
+    "from": "Vauxhall Rd/Exit 50 (I-78)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25737620216049000",
+    "length_m": 1336.3952448579,
+    "roads": [
+     "I-78 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T12:28:45Z",
+    "to": "NJ-24/Exit 48 (I-78)"
    }
   ],
   "label": "Old Bridge commute"
