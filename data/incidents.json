@@ -41,11 +41,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 157,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796028001",
-    "length_m": 390.771,
+    "length_m": 454.707,
     "roads": [
      "County Hwy-650"
     ],
@@ -55,7 +55,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 154,
+    "delay_s": 188,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104020000",
@@ -67,15 +67,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 125,
-    "description": "Backed up traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599224052001",
-    "length_m": 328.6593446528,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-04T18:58:15Z",
-    "to": "Morris St (Ridgedale Ave)"
+    "delay_s": 126,
+    "description": "Slow traffic",
+    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713708012000",
+    "length_m": 650.4708043328,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T19:07:45Z",
+    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
    }
   ],
   "label": "Near home"
