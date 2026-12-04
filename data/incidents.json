@@ -4,7 +4,37 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 110,
+    "description": "Backed up traffic",
+    "from": "CR-516 (US-9)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25844378116010000",
+    "length_m": 820.4874924792,
+    "roads": [
+     "US-9 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T14:46:45Z",
+    "to": "Perrine Rd (US-9)"
+   },
+   {
+    "category": "Crash",
+    "delay_s": 0,
+    "description": "Incident",
+    "from": "US-9/Exit 11 (I-95)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25801097864000001",
+    "length_m": 21.7416672197,
+    "roads": [
+     "New Jersey Tpke S",
+     "I-95 S"
+    ],
+    "severity": 0,
+    "start": "2026-12-04T14:43:45Z",
+    "to": "Garden State Pkwy/Exit 11 (I-95)"
+   }
+  ],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
@@ -15,7 +45,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 110,
+    "delay_s": 105,
     "description": "Backed up traffic",
     "from": "Western Ave / Ann St",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828212006000",
@@ -27,15 +57,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 152,
-    "description": "Backed up traffic",
+    "delay_s": 122,
+    "description": "Slow traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
     "length_m": 408.6517912094,
     "roads": [
      "County Hwy-510"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-04T13:57:45Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
