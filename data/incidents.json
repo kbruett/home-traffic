@@ -9,9 +9,9 @@
     "category": "Road closed",
     "delay_s": 0,
     "description": "Closed",
-    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 26.9712239462,
+    "length_m": 77.9090880992,
     "roads": [
      "County Hwy-650"
     ],
@@ -46,9 +46,9 @@
     "category": "Road closed",
     "delay_s": 0,
     "description": "Closed",
-    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 26.9712239462,
+    "length_m": 77.9090880992,
     "roads": [
      "County Hwy-650"
     ],
@@ -72,17 +72,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 301,
+    "delay_s": 313,
     "description": "Stopped traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828240012001",
-    "length_m": 461.569,
+    "length_m": 511.277,
     "roads": [
      "County Hwy-510"
     ],
     "severity": 3,
     "start": "2026-12-04T15:23:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
