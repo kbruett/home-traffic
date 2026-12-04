@@ -38,6 +38,18 @@
     "severity": 4,
     "start": "2026-12-04T15:16:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 137,
+    "description": "Stopped traffic",
+    "from": "E Hanover Ave (Ridgedale Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104020000",
+    "length_m": 347.9061479135,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-04T18:19:15Z",
+    "to": "NJ-10 (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
