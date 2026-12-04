@@ -7,33 +7,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 129,
-    "description": "Stopped traffic",
-    "from": "NJ-18/Huntington St (George St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25778013520021000",
-    "length_m": 437.8349435209,
-    "roads": [
-     "County Hwy-672"
-    ],
-    "severity": 3,
-    "start": "2026-12-04T23:36:15Z",
-    "to": "Landing Ln (George St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 74,
-    "description": "Stopped traffic",
-    "from": "State Highway 18",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25824179884021000",
-    "length_m": 161.4409285084,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T23:35:45Z",
-    "to": "State Highway 18"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 61,
+    "delay_s": 139,
     "description": "Stopped traffic",
     "from": "State Highway 18",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25829950464013000",
@@ -45,43 +19,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 198,
+    "delay_s": 128,
     "description": "Backed up traffic",
     "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599152034001",
-    "length_m": 417.2703961033,
+    "length_m": 207.9378114918,
     "roads": [
      "US-202 N"
     ],
     "severity": 2,
     "start": "2026-12-04T23:13:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 240,
-    "description": "Backed up traffic",
-    "from": "US-202/US-206/Exit 17 (I-287)",
+    "delay_s": 50,
+    "description": "Slow traffic",
+    "from": "US-22/Exit 14 (I-287)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25728961448336000",
-    "length_m": 3805.8861928449,
+    "length_m": 2106.1167476602,
     "roads": [
      "I-287 S"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-04T23:01:45Z",
     "to": "Weston Canal Rd/Exit 12 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 61,
-    "description": "Backed up traffic",
-    "from": "Easton Ave (County Hwy-527) exit [10]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25749159304052000",
-    "length_m": 585.0483237853,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-04T22:31:15Z",
-    "to": "Easton Ave (County Hwy-527) exit [10]"
    }
   ],
   "label": "Old Bridge commute"
@@ -108,17 +70,45 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 198,
+    "delay_s": 128,
     "description": "Backed up traffic",
     "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599152034001",
-    "length_m": 417.27,
+    "length_m": 207.938,
     "roads": [
      "US-202 N"
     ],
     "severity": 2,
     "start": "2026-12-04T23:13:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 177,
+    "description": "Backed up traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019002",
+    "length_m": 742.1322680388,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
+    "start": "2026-12-04T23:44:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 120,
+    "description": "Slow traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599188011000",
+    "length_m": 766.2936548761,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 1,
+    "start": "2026-12-04T23:50:15Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
