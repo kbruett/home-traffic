@@ -12,6 +12,18 @@
     "severity": 4,
     "start": "2026-08-11T16:01:38Z",
     "to": "exit [4A]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 32,
+    "description": "Slow traffic",
+    "from": "exit [41B]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651058408008001",
+    "length_m": 668.0782206311,
+    "roads": [],
+    "severity": 1,
+    "start": "2026-12-04T00:26:15Z",
+    "to": "I-80 W"
    }
   ],
   "label": "Montclair commute"
@@ -28,15 +40,15 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 131,
-    "description": "Backed up traffic",
+    "delay_s": 108,
+    "description": "Slow traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019001",
-    "length_m": 559.404,
+    "length_m": 589.174,
     "roads": [
      "NJ-124"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-04T00:01:15Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
