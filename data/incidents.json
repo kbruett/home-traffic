@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 77.9090880992,
+    "length_m": 892.656,
     "roads": [
      "County Hwy-650"
     ],
@@ -28,42 +28,16 @@
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    },
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25665484788036000",
-    "length_m": 805.276681732,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 4,
-    "start": "2026-12-04T15:31:15Z",
-    "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
-   },
-   {
     "category": "Traffic jam",
-    "delay_s": 45,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T16:51:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 187,
+    "delay_s": 181,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599368012000",
-    "length_m": 502.7168638741,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714104020000",
+    "length_m": 494.4638813454,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-04T16:46:15Z",
-    "to": "I-287/Lafayette Ave (Ridgedale Ave)"
+    "start": "2026-12-04T17:06:15Z",
+    "to": "NJ-10 (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
