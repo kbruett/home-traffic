@@ -9693,3 +9693,9 @@ timestamp,dow,hour,current_mph,freeflow_mph,congestion_pct,place,direction,trave
 2026-12-04T05:41:38-05:00,4,5,15.1,14.7,0,east-hanover,Southbound,270,277
 2026-12-04T05:41:38-05:00,4,5,13.6,13.5,0,east-hanover,Northbound,133,134
 2026-12-04T05:41:38-05:00,4,5,57.0,56.8,0,commute-old-bridge,To office,2961,2972
+2026-12-04T05:51:38-05:00,4,5,18.2,17.9,0,speedwell,Northbound,103,105
+2026-12-04T05:51:38-05:00,4,5,16.9,16.6,0,speedwell,Southbound,111,113
+2026-12-04T05:51:38-05:00,4,5,15.0,14.7,0,east-hanover,Southbound,271,277
+2026-12-04T05:51:38-05:00,4,5,13.6,13.5,0,east-hanover,Northbound,133,134
+2026-12-04T05:51:38-05:00,4,5,56.8,56.8,0.0,commute-old-bridge,To office,2973,2972
+2026-12-04T05:51:38-05:00,4,5,55.6,55.1,0,commute-old-bridge,To home,2825,2848
