@@ -65,32 +65,18 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 283,
-    "description": "Stopped traffic",
+    "delay_s": 111,
+    "description": "Backed up traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 682.1739811459,
+    "length_m": 506.426,
     "roads": [
      "US-202 S",
      "US-202 N"
     ],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-05T19:53:45Z",
     "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 161,
-    "description": "Slow traffic",
-    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599276018000",
-    "length_m": 417.27,
-    "roads": [
-     "US-202 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-05T19:56:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
