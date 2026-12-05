@@ -28,24 +28,36 @@
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    },
    {
-    "category": "Traffic jam",
-    "delay_s": 54,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816,
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Ridgedale Ave (Cedar Knolls Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659714148014000",
+    "length_m": 128.6722446707,
     "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T18:03:45Z",
-    "to": "Littleton Rd"
+    "severity": 4,
+    "start": "2026-12-05T18:12:45Z",
+    "to": "S Jefferson Rd (Cedar Knolls Rd)"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "S Jefferson Rd (Cedar Knolls Rd)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659714220014000",
+    "length_m": 128.6722446707,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-05T18:12:15Z",
+    "to": "Ridgedale Ave (Cedar Knolls Rd)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 363,
+    "delay_s": 422,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 682.1739811459,
+    "length_m": 806.988,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -56,43 +68,27 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 277,
+    "delay_s": 192,
     "description": "Stopped traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484692028000",
-    "length_m": 688.7531731476,
+    "from": "Boulevard Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714220022000",
+    "length_m": 239.1002185847,
     "roads": [],
     "severity": 3,
+    "start": "2026-12-05T18:11:45Z",
+    "to": "Ridgedale Ave / Summit Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 227,
+    "description": "Backed up traffic",
+    "from": "E Hanover Ave (Ridgedale Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484692028000",
+    "length_m": 605.2991742812,
+    "roads": [],
+    "severity": 2,
     "start": "2026-12-05T18:01:45Z",
     "to": "Morris St (Ridgedale Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 179,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264067000",
-    "length_m": 742.1322680388,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-05T18:05:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 129,
-    "description": "Slow traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599188011000",
-    "length_m": 766.2936548761,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 1,
-    "start": "2026-12-05T18:09:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
