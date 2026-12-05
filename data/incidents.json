@@ -29,17 +29,30 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 192,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019002",
-    "length_m": 708.447,
+    "delay_s": 76,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-05T00:18:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 146,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444018001",
+    "length_m": 304.9472420139,
     "roads": [
-     "NJ-124"
+     "US-202 S",
+     "US-202 N"
     ],
-    "severity": 2,
-    "start": "2026-12-04T23:44:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "severity": 3,
+    "start": "2026-12-05T00:20:15Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
