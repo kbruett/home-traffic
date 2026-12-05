@@ -29,11 +29,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 206,
+    "delay_s": 196,
+    "description": "Stopped traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
+    "length_m": 723.961,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-05T16:20:15Z",
+    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 221,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 506.425897583,
+    "length_m": 526.0610971187,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -44,77 +59,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 196,
-    "description": "Stopped traffic",
-    "from": "Mountain Way",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057720014000",
-    "length_m": 193.1973617679,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T15:43:45Z",
-    "to": "Speedwell Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 150,
-    "description": "Stopped traffic",
-    "from": "CR-650/E Hanover Ave (Horse Hill Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828520030000",
-    "length_m": 336.5580646071,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T16:08:45Z",
-    "to": "Ridgedale Ave (Horse Hill Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 203,
-    "description": "Stopped traffic",
-    "from": "Atno Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713840022001",
-    "length_m": 202.123,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T15:51:45Z",
-    "to": "Speedwell Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 135,
-    "description": "Stopped traffic",
-    "from": "Boulevard Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714220006000",
-    "length_m": 239.1002185847,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T15:46:45Z",
-    "to": "Ridgedale Ave / Summit Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 194,
+    "delay_s": 319,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
-    "length_m": 328.6593446528,
+    "length_m": 643.4367855245,
     "roads": [],
     "severity": 3,
     "start": "2026-12-05T15:04:15Z",
     "to": "Morris St (Ridgedale Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 146,
-    "description": "Backed up traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713716020001",
-    "length_m": 256.0720660892,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 2,
-    "start": "2026-12-05T16:02:15Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
