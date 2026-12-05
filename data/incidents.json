@@ -41,25 +41,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 148,
-    "description": "Stopped traffic",
-    "from": "Mills St (Sussex/CR-617)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25656828392020000",
-    "length_m": 227.5438049403,
-    "roads": [
-     "County Hwy-617"
-    ],
-    "severity": 3,
-    "start": "2026-12-05T23:14:45Z",
-    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 138,
+    "delay_s": 119,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713876034000",
-    "length_m": 473.8429625433,
+    "length_m": 407.9292672782,
     "roads": [
      "US-202 S",
      "US-202 N"
