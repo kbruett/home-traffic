@@ -29,7 +29,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 196,
+    "delay_s": 244,
     "description": "Stopped traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
@@ -44,11 +44,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 221,
+    "delay_s": 428,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 526.0610971187,
+    "length_m": 682.1739811459,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -59,11 +59,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 319,
+    "delay_s": 141,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796028001",
+    "length_m": 344.2250973834,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-05T16:22:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 288,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
-    "length_m": 643.4367855245,
+    "length_m": 605.2991742812,
     "roads": [],
     "severity": 3,
     "start": "2026-12-05T15:04:15Z",
