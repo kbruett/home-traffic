@@ -65,28 +65,13 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 136,
-    "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 351.744,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-05T20:28:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 243,
-    "description": "Stopped traffic",
+    "delay_s": 138,
+    "description": "Backed up traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599220028001",
-    "length_m": 580.1505632599,
+    "length_m": 328.659,
     "roads": [],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-05T20:42:15Z",
     "to": "Morris St (Ridgedale Ave)"
    }
