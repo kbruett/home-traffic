@@ -33,7 +33,7 @@
     "description": "Closed",
     "from": "Ridgedale Ave (Cedar Knolls Rd)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659714148014000",
-    "length_m": 128.6722446707,
+    "length_m": 194.8181226383,
     "roads": [],
     "severity": 4,
     "start": "2026-12-05T18:12:45Z",
@@ -45,7 +45,7 @@
     "description": "Closed",
     "from": "S Jefferson Rd (Cedar Knolls Rd)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659714220014000",
-    "length_m": 128.6722446707,
+    "length_m": 194.8181226383,
     "roads": [],
     "severity": 4,
     "start": "2026-12-05T18:12:15Z",
@@ -53,11 +53,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 280,
+    "delay_s": 174,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 826.623,
+    "length_m": 506.426,
     "roads": [
      "US-202 S",
      "US-202 N"
