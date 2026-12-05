@@ -29,23 +29,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 78,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T16:35:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 375,
+    "delay_s": 136,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 682.1739811459,
+    "length_m": 333.0446557087,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -56,11 +44,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 191,
+    "delay_s": 304,
     "description": "Stopped traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
-    "length_m": 328.6593446528,
+    "length_m": 510.5599401365,
     "roads": [],
     "severity": 3,
     "start": "2026-12-05T15:04:15Z",
@@ -68,11 +56,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 251,
+    "delay_s": 225,
     "description": "Backed up traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
-    "length_m": 896.364,
+    "length_m": 887.893,
     "roads": [
      "US-202 S",
      "US-202 N"
