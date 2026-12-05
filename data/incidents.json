@@ -28,38 +28,12 @@
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    },
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Ridgedale Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25665484676020000",
-    "length_m": 257.7117555886,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-05T17:07:45Z",
-    "to": "I-287 S"
-   },
-   {
     "category": "Traffic jam",
-    "delay_s": 186,
-    "description": "Stopped traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192019001",
-    "length_m": 523.4957547423,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 3,
-    "start": "2026-12-05T17:25:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 161,
+    "delay_s": 129,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
-    "length_m": 679.646,
+    "length_m": 567.032,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -70,15 +44,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 119,
+    "delay_s": 176,
     "description": "Backed up traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
-    "length_m": 328.6593446528,
-    "roads": [],
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192019001",
+    "length_m": 766.2936548761,
+    "roads": [
+     "NJ-124"
+    ],
     "severity": 2,
-    "start": "2026-12-05T15:04:15Z",
-    "to": "Morris St (Ridgedale Ave)"
+    "start": "2026-12-05T17:25:45Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
