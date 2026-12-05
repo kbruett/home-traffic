@@ -62,18 +62,6 @@
     "severity": 4,
     "start": "2026-12-05T18:12:15Z",
     "to": "Ridgedale Ave (Cedar Knolls Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 138,
-    "description": "Backed up traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599220028001",
-    "length_m": 328.659,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-05T20:42:15Z",
-    "to": "Morris St (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
