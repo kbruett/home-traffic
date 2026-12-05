@@ -65,11 +65,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 159,
+    "delay_s": 220,
     "description": "Stopped traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356010000",
-    "length_m": 599.5140532449,
+    "length_m": 682.683,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -80,17 +80,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 150,
-    "description": "Backed up traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713716012000",
-    "length_m": 380.358,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 2,
-    "start": "2026-12-05T21:20:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+    "delay_s": 133,
+    "description": "Slow traffic",
+    "from": "E Hanover Ave (Ridgedale Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599220028001",
+    "length_m": 590.6319449055,
+    "roads": [],
+    "severity": 1,
+    "start": "2026-12-05T21:26:45Z",
+    "to": "Morris St (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
