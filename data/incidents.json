@@ -4,22 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 141,
-    "description": "Stopped traffic",
-    "from": "Centennial Ave (River Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25772242648036001",
-    "length_m": 803.6963527015,
-    "roads": [
-     "County Hwy-622"
-    ],
-    "severity": 3,
-    "start": "2026-12-04T23:51:45Z",
-    "to": "Sutphen Rd (River Rd)"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
@@ -44,23 +29,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 58,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287280003000",
-    "length_m": 43.6063153467,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-04T23:56:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 190,
+    "delay_s": 192,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019002",
-    "length_m": 742.132,
+    "length_m": 708.447,
     "roads": [
      "NJ-124"
     ],
