@@ -53,11 +53,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 174,
+    "delay_s": 137,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 506.426,
+    "length_m": 506.425897583,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -65,6 +65,20 @@
     "severity": 3,
     "start": "2026-12-05T18:04:45Z",
     "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 139,
+    "description": "Backed up traffic",
+    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599152010000",
+    "length_m": 207.938,
+    "roads": [
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-05T18:59:15Z",
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
    }
   ],
   "label": "Near home"
