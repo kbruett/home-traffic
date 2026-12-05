@@ -53,26 +53,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 134,
-    "description": "Stopped traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
-    "length_m": 479.1064841527,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-05T19:08:15Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 204,
+    "delay_s": 184,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 608.2708895659,
+    "length_m": 506.425897583,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -83,7 +68,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 250,
+    "delay_s": 261,
     "description": "Stopped traffic",
     "from": "Boulevard Rd",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714220022000",
@@ -95,39 +80,68 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 179,
+    "delay_s": 166,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
+    "length_m": 723.9612744785,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-05T19:08:15Z",
+    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 120,
     "description": "Backed up traffic",
     "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599152010000",
-    "length_m": 391.235,
+    "length_m": 156.391,
     "roads": [
      "US-202 N"
     ],
     "severity": 2,
     "start": "2026-12-05T18:59:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 168,
-    "description": "Slow traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264059000",
-    "length_m": 891.8945569251,
+    "delay_s": 136,
+    "description": "Backed up traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192027000",
+    "length_m": 554.505967019,
     "roads": [
      "NJ-124"
     ],
-    "severity": 1,
+    "severity": 2,
+    "start": "2026-12-05T19:16:45Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 195,
+    "description": "Backed up traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264059000",
+    "length_m": 779.178155388,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
     "start": "2026-12-05T19:05:15Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 132,
     "description": "Slow traffic",
     "from": "E Hanover Ave (Ridgedale Ave)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484692028001",
-    "length_m": 510.5599401365,
+    "length_m": 554.9937820269,
     "roads": [],
     "severity": 1,
     "start": "2026-12-05T19:07:45Z",
