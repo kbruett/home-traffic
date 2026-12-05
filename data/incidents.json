@@ -53,23 +53,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 68,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011002",
-    "length_m": 52.4816,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T18:24:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 310,
+    "delay_s": 280,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 506.425897583,
+    "length_m": 826.623,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -77,44 +65,6 @@
     "severity": 3,
     "start": "2026-12-05T18:04:45Z",
     "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 139,
-    "description": "Stopped traffic",
-    "from": "Boulevard Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714220022000",
-    "length_m": 239.1002185847,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T18:11:45Z",
-    "to": "Ridgedale Ave / Summit Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 126,
-    "description": "Backed up traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796036001",
-    "length_m": 344.2250973834,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-12-05T18:23:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 255,
-    "description": "Backed up traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484692028000",
-    "length_m": 871.1419097619,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-05T18:01:45Z",
-    "to": "Morris St (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
