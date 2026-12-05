@@ -28,48 +28,12 @@
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
    },
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Ridgedale Ave",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659714144006000",
-    "length_m": 37.57411756,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-05T19:32:15Z",
-    "to": "Boulevard Rd"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "S Jefferson Rd (Cedar Knolls Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659714220014000",
-    "length_m": 37.57411756,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-05T18:12:15Z",
-    "to": "Ridgedale Ave (Cedar Knolls Rd)"
-   },
-   {
     "category": "Traffic jam",
-    "delay_s": 54,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011002",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T22:30:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 207,
+    "delay_s": 213,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444026000",
-    "length_m": 767.0401028358,
+    "length_m": 506.425897583,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -80,25 +44,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 107,
+    "delay_s": 128,
     "description": "Backed up traffic",
-    "from": "Mills St (Sussex/CR-617)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713864020002",
-    "length_m": 227.544,
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172416027000",
+    "length_m": 296.054957736,
     "roads": [
-     "County Hwy-617"
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
     ],
     "severity": 2,
-    "start": "2026-12-05T22:34:45Z",
-    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
+    "start": "2026-12-05T22:50:45Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 145,
+    "delay_s": 118,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713880018000",
-    "length_m": 432.0894806735,
+    "length_m": 346.897,
     "roads": [
      "US-202 S",
      "US-202 N"
