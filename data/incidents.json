@@ -19,13 +19,27 @@
     "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 1296.79,
+    "length_m": 1296.7910083234,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 4,
     "start": "2026-12-04T15:16:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 171,
+    "description": "Backed up traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264011001",
+    "length_m": 522.833,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
+    "start": "2026-12-05T02:42:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
