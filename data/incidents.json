@@ -19,13 +19,25 @@
     "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 1296.79,
+    "length_m": 1296.7910083234,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 4,
     "start": "2026-12-04T15:16:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 257,
+    "description": "Stopped traffic",
+    "from": "E Hanover Ave (Ridgedale Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
+    "length_m": 554.994,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-05T15:04:15Z",
+    "to": "Morris St (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
