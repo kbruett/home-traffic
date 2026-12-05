@@ -19,13 +19,27 @@
     "description": "Closed",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25659713856004000",
-    "length_m": 1296.79,
+    "length_m": 1296.7910083234,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 4,
     "start": "2026-12-04T15:16:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 34,
+    "description": "Heavy traffic",
+    "from": "Harter Rd/Exit 33 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484608008000",
+    "length_m": 2810.2,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-05T08:29:15Z",
+    "to": "NJ-124/Madison Ave/Exit 35 (I-287)"
    }
   ],
   "label": "Near home"
