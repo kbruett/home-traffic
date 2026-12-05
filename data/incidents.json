@@ -33,7 +33,7 @@
     "description": "Closed",
     "from": "Ridgedale Ave",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25665484676020000",
-    "length_m": 498.3047687148,
+    "length_m": 257.7117555886,
     "roads": [],
     "severity": 4,
     "start": "2026-12-05T17:07:45Z",
@@ -41,40 +41,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 207,
-    "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172444066000",
-    "length_m": 506.425897583,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-05T16:06:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 157,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057796036001",
-    "length_m": 430.967839576,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-05T17:24:45Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 301,
+    "delay_s": 186,
     "description": "Stopped traffic",
     "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192019001",
-    "length_m": 766.2936548761,
+    "length_m": 523.4957547423,
     "roads": [
      "NJ-124"
     ],
@@ -84,23 +55,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 285,
-    "description": "Stopped traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
-    "length_m": 590.6319449055,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-05T15:04:15Z",
-    "to": "Morris St (Ridgedale Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 238,
+    "delay_s": 161,
     "description": "Backed up traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172356018000",
-    "length_m": 941.8350562969,
+    "length_m": 679.646,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -111,45 +70,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 209,
+    "delay_s": 119,
     "description": "Backed up traffic",
-    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713708012001",
-    "length_m": 938.1016347812,
-    "roads": [
-     "County Hwy-510"
-    ],
+    "from": "E Hanover Ave (Ridgedale Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484688012000",
+    "length_m": 328.6593446528,
+    "roads": [],
     "severity": 2,
-    "start": "2026-12-05T17:34:45Z",
-    "to": "I-287 (Lafayette Ave/Morris St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 138,
-    "description": "Slow traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713716012000",
-    "length_m": 511.277,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-05T17:24:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 124,
-    "description": "Slow traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264019002",
-    "length_m": 716.9864666867,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 1,
-    "start": "2026-12-05T17:31:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "start": "2026-12-05T15:04:15Z",
+    "to": "Morris St (Ridgedale Ave)"
    }
   ],
   "label": "Near home"
