@@ -29,31 +29,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 247,
+    "delay_s": 105,
     "description": "Backed up traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599192011003",
-    "length_m": 895.3779668752,
-    "roads": [
-     "NJ-124"
-    ],
+    "from": "Maple Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599156014000",
+    "length_m": 151.161,
+    "roads": [],
     "severity": 2,
-    "start": "2026-12-06T03:15:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 116,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264011001",
-    "length_m": 411.022,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-06T03:10:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "start": "2026-12-06T03:22:45Z",
+    "to": "South St"
    }
   ],
   "label": "Near home"
