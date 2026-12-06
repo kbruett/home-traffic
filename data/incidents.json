@@ -29,11 +29,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 323,
+    "delay_s": 206,
     "description": "Stopped traffic",
-    "from": "Lafayette Ave / Morris St",
+    "from": "King Pl",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599224014002",
-    "length_m": 212.407,
+    "length_m": 135.709,
     "roads": [],
     "severity": 3,
     "start": "2026-12-06T00:33:15Z",
@@ -41,11 +41,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 266,
+    "delay_s": 323,
     "description": "Stopped traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599264051000",
-    "length_m": 662.2972198452,
+    "length_m": 716.9864666867,
     "roads": [
      "NJ-124"
     ],
