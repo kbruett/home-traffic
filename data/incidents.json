@@ -26,6 +26,18 @@
     "severity": 4,
     "start": "2026-12-04T15:16:45Z",
     "to": "NJ-24/CR-511/Whippany Rd (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 132,
+    "description": "Backed up traffic",
+    "from": "Spring St (Martin Luther King Ave)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659713828013000",
+    "length_m": 424.344,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-06T17:21:15Z",
+    "to": "Abbett Ave (Martin Luther King Ave)"
    }
   ],
   "label": "Near home"
