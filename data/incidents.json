@@ -37,7 +37,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 162,
+    "delay_s": 60,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T12:30:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 328,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024000",
@@ -49,7 +61,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 225,
+    "delay_s": 366,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
@@ -61,11 +73,49 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 109,
+    "delay_s": 97,
+    "description": "Stopped traffic",
+    "from": "exit [47A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008003",
+    "length_m": 656.4901149727,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-07T12:20:45Z",
+    "to": "Edwards Rd exit [1]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 152,
+    "description": "Stopped traffic",
+    "from": "Lincoln Tunnel (NJ-3) exit [53]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25679913600009000",
+    "length_m": 531.3510057858,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T12:32:45Z",
+    "to": "US Highway 46"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 64,
+    "description": "Stopped traffic",
+    "from": "Madison Ave",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25694341180012000",
+    "length_m": 73.2280956682,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T12:24:45Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 128,
     "description": "Backed up traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714784016000",
-    "length_m": 1507.3968556072,
+    "length_m": 1590.4644370267,
     "roads": [
      "I-80 W"
     ],
@@ -75,7 +125,34 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 27,
+    "delay_s": 56,
+    "description": "Backed up traffic",
+    "from": "Squirrelwood Rd exit [56]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570228021000",
+    "length_m": 197.754900859,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-07T12:27:45Z",
+    "to": "Squirrelwood Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 213,
+    "description": "Backed up traffic",
+    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702997580088000",
+    "length_m": 2955.4560675394,
+    "roads": [
+     "I-80 W",
+     "Bergen Passaic Expy W"
+    ],
+    "severity": 2,
+    "start": "2026-12-07T12:19:45Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 33,
     "description": "Slow traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485648056000",
@@ -87,25 +164,39 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 30,
-    "description": "Slow traffic",
-    "from": "exit [47A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665485664008003",
-    "length_m": 511.679613083,
+    "delay_s": 33,
+    "description": "Heavy traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665486068048000",
+    "length_m": 2821.0212610268,
     "roads": [
-     "I-280 E"
+     "I-80 E"
     ],
     "severity": 1,
-    "start": "2026-12-07T12:20:45Z",
-    "to": "Edwards Rd exit [1]"
+    "start": "2026-12-07T12:30:45Z",
+    "to": "Two Bridges Rd/Exit 52 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 312,
+    "delay_s": 32,
+    "description": "Slow traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25668371380016001",
+    "length_m": 1475.3614787286,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-07T12:04:15Z",
+    "to": "Two Bridges Rd/Exit 52 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 163,
     "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674142644016000",
-    "length_m": 5967.09014,
+    "length_m": 3434.693337661,
     "roads": [
      "I-80 E"
     ],
@@ -115,11 +206,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 59,
+    "delay_s": 90,
     "description": "Slow traffic",
-    "from": "Squirrelwood Rd/Exit 56 (I-80)",
+    "from": "Union Blvd/Exit 55 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25694341244000000",
-    "length_m": 1962.3727722076,
+    "length_m": 2796.2218828055,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
@@ -130,26 +221,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 81,
-    "description": "Slow traffic",
-    "from": "Exit 61 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702997580088000",
-    "length_m": 1920.0371476031,
-    "roads": [
-     "I-80 W",
-     "Bergen Passaic Expy W"
-    ],
-    "severity": 1,
-    "start": "2026-12-07T12:19:45Z",
-    "to": "Madison Ave/Exit 58 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 168,
+    "delay_s": 159,
     "description": "Slow traffic",
     "from": "Madison Ave/Exit 58 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768452016001",
-    "length_m": 3536.0351295501,
+    "length_m": 3414.7316840769,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
@@ -165,15 +241,29 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 114,
-    "description": "Backed up traffic",
-    "from": "exit [37]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662599484033000",
-    "length_m": 1117.31,
+    "delay_s": 60,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25648172424011000",
+    "length_m": 52.4816,
     "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T12:30:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 212,
+    "description": "Backed up traffic",
+    "from": "Miller Rd/Cooper Rd (NJ-10)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25645287220019000",
+    "length_m": 2229.6126207598,
+    "roads": [
+     "NJ-10"
+    ],
     "severity": 2,
-    "start": "2026-12-07T12:21:45Z",
-    "to": "State Route 24"
+    "start": "2026-12-07T12:28:15Z",
+    "to": "US-202/Littleton Rd (NJ-10)"
    }
   ],
   "label": "Near home"
