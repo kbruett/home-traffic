@@ -184,7 +184,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 50,
+    "description": "Slow traffic",
+    "from": "NJ-124/Madison Ave/Exit 35 (I-287)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25665484608040000",
+    "length_m": 802.803,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-07T14:33:15Z",
+    "to": "Morris Ave/Exit 36 (I-287)"
+   }
+  ],
   "label": "Near home"
  }
 }
