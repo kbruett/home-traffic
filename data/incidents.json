@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 210.9320532714,
+    "length_m": 210.932,
     "roads": [],
     "severity": 4,
     "start": "2026-12-07T19:11:15Z",
@@ -60,35 +60,6 @@
     "severity": 4,
     "start": "2026-12-07T15:59:45Z",
     "to": "Ridgedale Ave (Cedar Knolls Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 142,
-    "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444018000",
-    "length_m": 333.045,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T19:02:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 333,
-    "description": "Stopped traffic",
-    "from": "NJ-10/Exit 39 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599508032000",
-    "length_m": 1217.6408812306,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T19:09:15Z",
-    "to": "Lafayette Ave/Exit 36 (I-287)"
    }
   ],
   "label": "Near home"
