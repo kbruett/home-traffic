@@ -37,11 +37,35 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 45,
+    "delay_s": 111,
+    "description": "Stopped traffic",
+    "from": "US Highway 46",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714776024000",
+    "length_m": 532.6818875581,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T12:03:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 87,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016000",
+    "length_m": 538.1848020099,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T12:09:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 49,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714784016000",
-    "length_m": 1138.9275363847,
+    "length_m": 884.8405846549,
     "roads": [
      "I-80 W"
     ],
@@ -51,25 +75,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 36,
+    "delay_s": 98,
     "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25677028112024000",
-    "length_m": 989.6219525014,
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25674142644016000",
+    "length_m": 2474.193083322,
     "roads": [
      "I-80 E"
     ],
     "severity": 1,
-    "start": "2026-12-07T12:01:45Z",
+    "start": "2026-12-07T12:04:15Z",
     "to": "US-46/NJ-23/Exit 53 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 172,
+    "delay_s": 159,
     "description": "Slow traffic",
-    "from": "Madison Ave/Exit 58 (I-80)",
+    "from": "NJ-19/Main St/Exit 57 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768452016001",
-    "length_m": 3463.4111920645,
+    "length_m": 3868.2848759501,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
