@@ -8,26 +8,24 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 378,
-    "description": "Stopped traffic",
-    "from": "US-46/Exit 156 (Garden State Pkwy)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25711653760001002",
-    "length_m": 1115.4672247453,
-    "roads": [
-     "Garden State Pkwy N"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T15:50:15Z",
-    "to": "I-80/Exit 159 (Garden State Pkwy)"
-   }
-  ],
+  "items": [],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "S Jefferson Rd (Cedar Knolls Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714220014000",
+    "length_m": 128.672,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-07T15:59:45Z",
+    "to": "Ridgedale Ave (Cedar Knolls Rd)"
+   }
+  ],
   "label": "Near home"
  }
 }
