@@ -37,11 +37,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 557,
+    "delay_s": 389,
     "description": "Stopped traffic",
     "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
-    "length_m": 737.71,
+    "length_m": 836.776,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -52,25 +52,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 465,
-    "description": "Backed up traffic",
-    "from": "NJ-17/Exit 163 (Garden State Pkwy)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25711653976017000",
-    "length_m": 5063.5586729132,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 2,
-    "start": "2026-12-07T19:48:45Z",
-    "to": "US-46/Exit 157 (Garden State Pkwy)"
+    "delay_s": 209,
+    "description": "Stopped traffic",
+    "from": "County Hwy-507 exit [61]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708768520036000",
+    "length_m": 350.7378418018,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T23:41:45Z",
+    "to": "River Dr"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 132,
+    "delay_s": 37,
     "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "from": "Exit 61 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25700112120016001",
-    "length_m": 2657.1375845726,
+    "length_m": 1211.0063610251,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -78,6 +76,20 @@
     "severity": 1,
     "start": "2026-12-07T23:05:45Z",
     "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 200,
+    "description": "Slow traffic",
+    "from": "NJ-17/Exit 163 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25711653976017000",
+    "length_m": 4624.3756185481,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-07T19:48:45Z",
+    "to": "US-46/Exit 157 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
@@ -85,36 +97,12 @@
  "home": {
   "items": [
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Apple Tree Ln",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943340022000",
-    "length_m": 33.718603025,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-07T21:59:45Z",
-    "to": "Countrywood Dr"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Countrywood Dr",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 210.9320532714,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-07T19:11:15Z",
-    "to": "Apple Tree Ln"
-   },
-   {
     "category": "Traffic jam",
-    "delay_s": 557,
+    "delay_s": 389,
     "description": "Stopped traffic",
     "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
-    "length_m": 737.71,
+    "length_m": 836.776,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -125,7 +113,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 431,
+    "delay_s": 326,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796020001",
@@ -139,7 +127,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 224,
+    "delay_s": 245,
     "description": "Stopped traffic",
     "from": "Morris Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370104012000",
