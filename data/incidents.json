@@ -11,80 +11,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 196,
-    "description": "Stopped traffic",
-    "from": "Van Houten Ave (US-46)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705882544041001",
-    "length_m": 1021.8161199958,
-    "roads": [
-     "US-46 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T14:29:15Z",
-    "to": "Piaget Ave (US-46)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 303,
-    "description": "Stopped traffic",
-    "from": "Paramus Rd/Exit 160 (Garden State Pkwy)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25711653976041001",
-    "length_m": 2262.1708762721,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T13:32:15Z",
-    "to": "US-46/Exit 157 (Garden State Pkwy)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 267,
+    "delay_s": 132,
     "description": "Backed up traffic",
-    "from": "I-80/NJ-23 (US-46)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685684544017001",
-    "length_m": 2978.6091603005,
+    "from": "US-46/Colfax Ave (Broad St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705882444028001",
+    "length_m": 512.9327477916,
     "roads": [
-     "US-46 E"
+     "County Hwy-509"
     ],
     "severity": 2,
-    "start": "2026-12-07T14:07:15Z",
-    "to": "Browertown Rd (US-46)"
-   },
-   {
-    "category": "Crash",
-    "delay_s": 0,
-    "description": "Accident",
-    "from": "I-80/Exit 159 (Garden State Pkwy)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25708768504017002",
-    "length_m": 164.3888046525,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 0,
-    "start": "2026-12-07T13:48:45Z",
-    "to": "US-46/Exit 157 (Garden State Pkwy)"
+    "start": "2026-12-07T14:47:45Z",
+    "to": "NJ-3 (Broad St)"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 45,
-    "description": "Slow traffic",
-    "from": "James St (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484608040000",
-    "length_m": 1251.73,
-    "roads": [
-     "I-287 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-07T14:33:15Z",
-    "to": "Morris Ave/Exit 36 (I-287)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
