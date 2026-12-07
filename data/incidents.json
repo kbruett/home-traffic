@@ -37,35 +37,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 188,
-    "description": "Stopped traffic",
-    "from": "exit [39A]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714260027000",
-    "length_m": 619.4493397486,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-07T13:12:15Z",
-    "to": "State Route 10"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 122,
-    "description": "Stopped traffic",
-    "from": "NJ-10 exit [39]",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714276027000",
-    "length_m": 377.0387245434,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-07T13:51:45Z",
-    "to": "State Route 10"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 191,
+    "delay_s": 110,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600240008000",
-    "length_m": 755.5528175233,
+    "length_m": 509.0915953273,
     "roads": [],
     "severity": 3,
     "start": "2026-12-07T13:30:45Z",
@@ -73,7 +49,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 249,
+    "delay_s": 259,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25662600252016001",
@@ -85,11 +61,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 935,
+    "delay_s": 124,
     "description": "Stopped traffic",
-    "from": "Union Blvd/Exit 55 (I-80)",
+    "from": "Squirrelwood Rd exit [56A]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25688570132029000",
+    "length_m": 305.2403274167,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-07T13:59:45Z",
+    "to": "Squirrelwood Rd exit [56A]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 918,
+    "description": "Stopped traffic",
+    "from": "Minnisink Rd/Exit 54 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25694341096008002",
-    "length_m": 3815.0593565149,
+    "length_m": 5299.6262962387,
     "roads": [
      "Bergen Passaic Expy E",
      "I-80 E"
@@ -100,11 +88,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 1066,
+    "delay_s": 1181,
     "description": "Stopped traffic",
-    "from": "Paramus Rd/Exit 160 (Garden State Pkwy)",
+    "from": "NJ-4/Exit 161 (Garden State Pkwy)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25708768504081000",
-    "length_m": 3549.6263136286,
+    "length_m": 3786.0834950828,
     "roads": [
      "Garden State Pkwy S"
     ],
@@ -114,39 +102,68 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 199,
-    "description": "Stopped traffic",
-    "from": "NJ-4/Broadway (Saddle River Rd)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25711654100052000",
-    "length_m": 699.6873723385,
-    "roads": [
-     "County Hwy-79"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T13:42:45Z",
-    "to": "Pehle Ave (Saddle River Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 119,
     "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
-    "length_m": 747.229,
+    "from": "Spring St (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057684042000",
+    "length_m": 487.853,
     "roads": [
-     "County Hwy-650"
+     "US-202 S",
+     "US-202 N"
     ],
     "severity": 2,
-    "start": "2026-12-07T13:30:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+    "start": "2026-12-07T13:58:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 106,
+    "delay_s": 313,
+    "description": "Backed up traffic",
+    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455840008000",
+    "length_m": 4189.528359811,
+    "roads": [
+     "I-80 W",
+     "Bergen Passaic Expy W"
+    ],
+    "severity": 2,
+    "start": "2026-12-07T13:48:15Z",
+    "to": "NJ-19/Main St/Exit 57 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 59,
+    "description": "Backed up traffic",
+    "from": "Madison Ave/Exit 58 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25702997504040000",
+    "length_m": 879.3910692179,
+    "roads": [
+     "Bergen Passaic Expy E",
+     "I-80 E"
+    ],
+    "severity": 2,
+    "start": "2026-12-07T14:02:45Z",
+    "to": "Market St/Exit 59 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 138,
+    "description": "Backed up traffic",
+    "from": "County Hwy-507 exit [61]",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25705883048036000",
+    "length_m": 350.7378418018,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-07T13:58:45Z",
+    "to": "River Dr"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 121,
     "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25659714784016000",
-    "length_m": 2413.204969142,
+    "length_m": 2338.3629389212,
     "roads": [
      "I-80 W"
     ],
@@ -155,19 +172,31 @@
     "to": "I-287/Exit 43 (I-80)"
    },
    {
-    "category": "Traffic jam",
-    "delay_s": 258,
-    "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 62 (I-80)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25691455840008000",
-    "length_m": 4353.9291401465,
+    "category": "Crash",
+    "delay_s": 0,
+    "description": "Accident",
+    "from": "Main St",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25691455756013001",
+    "length_m": 87.4778788064,
+    "roads": [],
+    "severity": 0,
+    "start": "2026-12-07T14:00:45Z",
+    "to": "Jackson St"
+   },
+   {
+    "category": "Lane closed",
+    "delay_s": 0,
+    "description": "Left lane closed",
+    "from": "Exit 61 (I-80)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTR25711653924080000",
+    "length_m": 995.5171621142,
     "roads": [
-     "I-80 W",
-     "Bergen Passaic Expy W"
+     "Bergen Passaic Expy E",
+     "I-80 E"
     ],
-    "severity": 1,
-    "start": "2026-12-07T13:48:15Z",
-    "to": "NJ-19/Main St/Exit 57 (I-80)"
+    "severity": 0,
+    "start": "2026-12-07T14:00:15Z",
+    "to": "Garden State Pkwy/Exit 62 (I-80)"
    }
   ],
   "label": "Paramus commute"
@@ -176,17 +205,18 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 119,
     "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057724020000",
-    "length_m": 747.229,
+    "from": "Spring St (Speedwell Ave/US-202)",
+    "id": "TTI-79e4769e-79cf-4943-b625-7c8cca716a77-TTL25651057684042000",
+    "length_m": 487.853,
     "roads": [
-     "County Hwy-650"
+     "US-202 S",
+     "US-202 N"
     ],
     "severity": 2,
-    "start": "2026-12-07T13:30:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+    "start": "2026-12-07T13:58:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
