@@ -8,22 +8,7 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 132,
-    "description": "Backed up traffic",
-    "from": "US-46/Colfax Ave (Broad St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705882444028001",
-    "length_m": 512.9327477916,
-    "roads": [
-     "County Hwy-509"
-    ],
-    "severity": 2,
-    "start": "2026-12-07T14:47:45Z",
-    "to": "NJ-3 (Broad St)"
-   }
-  ],
+  "items": [],
   "label": "Paramus commute"
  },
  "home": {
