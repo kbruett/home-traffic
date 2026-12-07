@@ -17,6 +17,18 @@
     "category": "Road closed",
     "delay_s": 0,
     "description": "Closed",
+    "from": "Countrywood Dr",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
+    "length_m": 210.9320532714,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-07T19:11:15Z",
+    "to": "Apple Tree Ln"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
     "from": "Ridgedale Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714144006000",
     "length_m": 37.57411756,
@@ -51,11 +63,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 203,
+    "delay_s": 142,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444018000",
-    "length_m": 506.426,
+    "length_m": 333.045,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -66,15 +78,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 139,
+    "delay_s": 333,
     "description": "Stopped traffic",
-    "from": "I-287/Lafayette Ave (Ridgedale Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713824020000",
-    "length_m": 356.1289662588,
-    "roads": [],
+    "from": "NJ-10/Exit 39 (I-287)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599508032000",
+    "length_m": 1217.6408812306,
+    "roads": [
+     "I-287 S"
+    ],
     "severity": 3,
-    "start": "2026-12-07T18:48:45Z",
-    "to": "E Hanover Ave (Ridgedale Ave)"
+    "start": "2026-12-07T19:09:15Z",
+    "to": "Lafayette Ave/Exit 36 (I-287)"
    }
   ],
   "label": "Near home"
