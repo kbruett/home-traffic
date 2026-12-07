@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Ridgedale Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714144006000",
-    "length_m": 37.5741,
+    "length_m": 37.57411756,
     "roads": [],
     "severity": 4,
     "start": "2026-12-07T16:34:45Z",
@@ -48,6 +48,21 @@
     "severity": 4,
     "start": "2026-12-07T15:59:45Z",
     "to": "Ridgedale Ave (Cedar Knolls Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 168,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
+    "length_m": 608.271,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-07T17:40:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
