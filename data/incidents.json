@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Ridgedale Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714144006000",
-    "length_m": 37.57411756,
+    "length_m": 37.5741,
     "roads": [],
     "severity": 4,
     "start": "2026-12-08T15:18:45Z",
@@ -43,25 +43,11 @@
     "description": "Closed",
     "from": "S Jefferson Rd (Cedar Knolls Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714220014000",
-    "length_m": 314.260961646,
+    "length_m": 441.0370029165,
     "roads": [],
     "severity": 4,
     "start": "2026-12-08T15:32:45Z",
     "to": "Ridgedale Ave (Cedar Knolls Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 143,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019003",
-    "length_m": 559.404,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-08T17:21:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
