@@ -39,7 +39,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 459,
+    "description": "Stopped traffic",
+    "from": "Revere Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484648022000",
+    "length_m": 254.972,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-08T11:48:45Z",
+    "to": "De Kalb Pl"
+   }
+  ],
   "label": "Near home"
  }
 }
