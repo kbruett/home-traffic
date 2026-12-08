@@ -29,7 +29,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 115,
+    "delay_s": 129,
     "description": "Backed up traffic",
     "from": "Smith Road (US-46) exit [41A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943772032000",
@@ -41,11 +41,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 205,
+    "delay_s": 91,
+    "description": "Backed up traffic",
+    "from": "exit [47A]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
+    "length_m": 924.4839808827,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T12:11:45Z",
+    "to": "Edwards Rd exit [1]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 151,
     "description": "Backed up traffic",
     "from": "I-280 (Prospect Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767148011001",
-    "length_m": 871.109730152,
+    "length_m": 790.9776626179,
     "roads": [
      "County Hwy-577"
     ],
@@ -55,39 +69,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 81,
+    "delay_s": 340,
     "description": "Slow traffic",
-    "from": "US-202/Exit 42 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287496016000",
-    "length_m": 1869.544281497,
-    "roads": [
-     "I-80 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T12:00:45Z",
-    "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 28,
-    "description": "Heavy traffic",
-    "from": "I-80/Smith Rd (I-80 Exp)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236008000",
-    "length_m": 1235.2775142623,
-    "roads": [
-     "I-80 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T11:59:45Z",
-    "to": "Beverwyck Rd/Exit 45 (I-80 Exp)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 71,
-    "description": "Slow traffic",
-    "from": "I-287/Exit 43 (I-80)",
+    "from": "NJ-53/Main St/Exit 39 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236016000",
-    "length_m": 1496.9757275318,
+    "length_m": 8133.454989535,
     "roads": [
      "I-80 E"
     ],
@@ -97,11 +83,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 198,
+    "delay_s": 186,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540008000",
-    "length_m": 4121.1485390501,
+    "length_m": 4498.6764078969,
     "roads": [
      "I-280 E"
     ],
@@ -124,15 +110,15 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 459,
-    "description": "Stopped traffic",
-    "from": "Revere Rd",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484648022000",
-    "length_m": 254.9723272805,
+    "delay_s": 115,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599488081000",
+    "length_m": 1117.3077206131,
     "roads": [],
-    "severity": 3,
-    "start": "2026-12-08T11:48:45Z",
-    "to": "De Kalb Pl"
+    "severity": 2,
+    "start": "2026-12-08T12:08:45Z",
+    "to": "State Route 24"
    }
   ],
   "label": "Near home"
