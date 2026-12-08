@@ -2,18 +2,6 @@
  "commute-montclair": {
   "items": [
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "exit [4A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25685683424044000",
-    "length_m": 471.7280852362,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-08-11T16:01:30Z",
-    "to": "exit [4A]"
-   },
-   {
     "category": "Traffic jam",
     "delay_s": 158,
     "description": "Stopped traffic",
@@ -42,6 +30,20 @@
    },
    {
     "category": "Traffic jam",
+    "delay_s": 237,
+    "description": "Stopped traffic",
+    "from": "Okner Pkwy/Mount Pleasant Ave (W Mt Pleasant Ave/NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694339368027000",
+    "length_m": 799.0785011557,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 3,
+    "start": "2026-12-08T20:10:15Z",
+    "to": "Eisenhower Pkwy (W Mt Pleasant Ave/NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
     "delay_s": 328,
     "description": "Stopped traffic",
     "from": "Main St/Harrison Ave (Eagle Rock Ave)",
@@ -67,46 +69,6 @@
     "severity": 2,
     "start": "2026-12-08T20:03:45Z",
     "to": "NJ-10/Exit 39 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 66,
-    "description": "Slow traffic",
-    "from": "NJ-10/Exit 39 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943740072000",
-    "length_m": 2129.3576328897,
-    "roads": [
-     "I-287 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T20:03:45Z",
-    "to": "I-80/Exit 41 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 44,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829308000000",
-    "length_m": 1452.4408853425,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T20:19:15Z",
-    "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 62,
-    "description": "Slow traffic",
-    "from": "I-280 W",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
-    "length_m": 884.4313585845,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-08T20:15:15Z",
-    "to": "I-80 W"
    }
   ],
   "label": "Montclair commute"
