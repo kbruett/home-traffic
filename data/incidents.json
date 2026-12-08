@@ -29,11 +29,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 149,
+    "delay_s": 356,
+    "description": "Stopped traffic",
+    "from": "I-287/Exit 43 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236104000",
+    "length_m": 3145.2054318046,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-08T14:23:15Z",
+    "to": "US-46/Exit 47 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 134,
     "description": "Stopped traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
-    "length_m": 948.8023765619,
+    "length_m": 702.3609650381,
     "roads": [],
     "severity": 3,
     "start": "2026-12-08T12:25:45Z",
@@ -41,11 +55,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 103,
+    "delay_s": 126,
+    "description": "Stopped traffic",
+    "from": "Beverwyck Rd/Exit 45 (I-80 Exp)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485652008001",
+    "length_m": 688.9582696215,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-08T14:27:45Z",
+    "to": "I-280/US-46 (I-80 Exp)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 96,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
-    "length_m": 656.4901149727,
+    "length_m": 735.704950661,
     "roads": [
      "I-280 E"
     ],
@@ -55,59 +83,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 268,
-    "description": "Backed up traffic",
+    "delay_s": 205,
+    "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540016002",
     "length_m": 4498.6764078969,
     "roads": [
      "I-280 E"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-08T12:40:15Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 27,
-    "description": "Slow traffic",
-    "from": "I-80/Exit 41 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943808160000",
-    "length_m": 1003.201079763,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T13:26:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 50,
-    "description": "Slow traffic",
-    "from": "Beverwyck Rd/Exit 45 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236104000",
-    "length_m": 1057.350182934,
-    "roads": [
-     "I-80 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T14:23:15Z",
-    "to": "US-46/Exit 47 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 33,
-    "description": "Slow traffic",
-    "from": "I-280/Exit 47A (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829308016000",
-    "length_m": 1206.4866957914,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T12:15:15Z",
-    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Montclair commute"
@@ -121,7 +107,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 103,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599488081000",
+    "length_m": 1117.31,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-08T14:30:15Z",
+    "to": "State Route 24"
+   }
+  ],
   "label": "Near home"
  }
 }
