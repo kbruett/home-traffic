@@ -37,7 +37,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 562,
+    "delay_s": 309,
     "description": "Stopped traffic",
     "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
@@ -52,11 +52,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 153,
+    "delay_s": 64,
+    "description": "Stopped traffic",
+    "from": "Crooks Ave (Lakeview Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25702997612001000",
+    "length_m": 37.1225795614,
+    "roads": [
+     "County Hwy-648"
+    ],
+    "severity": 3,
+    "start": "2026-12-08T00:01:45Z",
+    "to": "I-80/Market St (Lakeview Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 119,
     "description": "Backed up traffic",
-    "from": "Main St (Madison Ave)",
+    "from": "I-80/23rd Ave/Beckwith Ave (Madison Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694341060012000",
-    "length_m": 432.5296958154,
+    "length_m": 401.0653717872,
     "roads": [
      "County Hwy-649"
     ],
@@ -71,7 +85,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 562,
+    "delay_s": 309,
     "description": "Stopped traffic",
     "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
@@ -86,11 +100,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 298,
+    "delay_s": 265,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796020001",
-    "length_m": 641.0302177162,
+    "length_m": 440.5294551031,
     "roads": [
      "County Hwy-650"
     ],
