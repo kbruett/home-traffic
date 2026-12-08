@@ -63,29 +63,42 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
+    "delay_s": 78,
     "description": "Stopped traffic",
-    "from": "I-287 (James St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599152012000",
-    "length_m": 309.7664613629,
-    "roads": [
-     "County Hwy-663"
-    ],
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003001",
+    "length_m": 43.6063153467,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-08T19:33:45Z",
-    "to": "NJ-24/South St (James St)"
+    "start": "2026-12-08T19:40:45Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 154,
-    "description": "Backed up traffic",
-    "from": "Mills St",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828372022000",
-    "length_m": 489.896,
+    "delay_s": 160,
+    "description": "Stopped traffic",
+    "from": "Morris St (Spring St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713932012000",
+    "length_m": 287.5833313161,
     "roads": [],
+    "severity": 3,
+    "start": "2026-12-08T19:36:15Z",
+    "to": "US-202/Speedwell Ave (Spring St)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 149,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713876042000",
+    "length_m": 473.843,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
     "severity": 2,
-    "start": "2026-12-08T19:28:45Z",
-    "to": "Speedwell Ave"
+    "start": "2026-12-08T19:39:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
