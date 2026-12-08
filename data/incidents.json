@@ -29,65 +29,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 356,
-    "description": "Stopped traffic",
-    "from": "I-287/Exit 43 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236104000",
-    "length_m": 3145.2054318046,
-    "roads": [
-     "I-80 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T14:23:15Z",
-    "to": "US-46/Exit 47 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 134,
-    "description": "Stopped traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
-    "length_m": 702.3609650381,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-08T12:25:45Z",
-    "to": "Essex Fwy"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 126,
-    "description": "Stopped traffic",
-    "from": "Beverwyck Rd/Exit 45 (I-80 Exp)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485652008001",
-    "length_m": 688.9582696215,
-    "roads": [
-     "I-80 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T14:27:45Z",
-    "to": "I-280/US-46 (I-80 Exp)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 96,
-    "description": "Stopped traffic",
-    "from": "exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
-    "length_m": 735.704950661,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:11:45Z",
-    "to": "Edwards Rd exit [1]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 205,
+    "delay_s": 159,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540016002",
-    "length_m": 4498.6764078969,
+    "length_m": 4198.6468891545,
     "roads": [
      "I-280 E"
     ],
@@ -109,16 +55,16 @@
  "home": {
   "items": [
    {
-    "category": "Traffic jam",
-    "delay_s": 103,
-    "description": "Backed up traffic",
-    "from": "exit [37]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599488081000",
-    "length_m": 1117.31,
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Ridgedale Ave (Cedar Knolls Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714148014000",
+    "length_m": 194.818,
     "roads": [],
-    "severity": 2,
-    "start": "2026-12-08T14:30:15Z",
-    "to": "State Route 24"
+    "severity": 4,
+    "start": "2026-12-08T14:41:15Z",
+    "to": "S Jefferson Rd (Cedar Knolls Rd)"
    }
   ],
   "label": "Near home"
