@@ -19,13 +19,95 @@
     "description": "Closed",
     "from": "Bloomfield Ave (Prospect Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25711652676035000",
-    "length_m": 1805.6717238306,
+    "length_m": 2116.8462451674,
     "roads": [
      "County Hwy-577"
     ],
     "severity": 4,
     "start": "2026-12-07T18:27:15Z",
     "to": "I-280 (Prospect Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 115,
+    "description": "Backed up traffic",
+    "from": "Smith Road (US-46) exit [41A]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943772032000",
+    "length_m": 1624.6742562217,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-08T11:54:15Z",
+    "to": "I-80 E"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 205,
+    "description": "Backed up traffic",
+    "from": "I-280 (Prospect Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767148011001",
+    "length_m": 871.109730152,
+    "roads": [
+     "County Hwy-577"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T11:59:45Z",
+    "to": "Bloomfield Ave (Prospect Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 81,
+    "description": "Slow traffic",
+    "from": "US-202/Exit 42 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287496016000",
+    "length_m": 1869.544281497,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-08T12:00:45Z",
+    "to": "I-287/Exit 43 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 28,
+    "description": "Heavy traffic",
+    "from": "I-80/Smith Rd (I-80 Exp)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236008000",
+    "length_m": 1235.2775142623,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-08T11:59:45Z",
+    "to": "Beverwyck Rd/Exit 45 (I-80 Exp)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 71,
+    "description": "Slow traffic",
+    "from": "I-287/Exit 43 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236016000",
+    "length_m": 1496.9757275318,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-08T11:49:45Z",
+    "to": "I-280/Exit 47A (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 198,
+    "description": "Slow traffic",
+    "from": "I-80 (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540008000",
+    "length_m": 4121.1485390501,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-08T11:49:45Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -46,7 +128,7 @@
     "description": "Stopped traffic",
     "from": "Revere Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484648022000",
-    "length_m": 254.972,
+    "length_m": 254.9723272805,
     "roads": [],
     "severity": 3,
     "start": "2026-12-08T11:48:45Z",
