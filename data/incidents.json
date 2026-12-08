@@ -34,85 +34,12 @@
     "severity": 4,
     "start": "2026-07-20T13:15:32Z",
     "to": "I-80 (Squirrelwood Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 309,
-    "description": "Stopped traffic",
-    "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
-    "length_m": 571.141,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T22:32:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 64,
-    "description": "Stopped traffic",
-    "from": "Crooks Ave (Lakeview Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25702997612001000",
-    "length_m": 37.1225795614,
-    "roads": [
-     "County Hwy-648"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T00:01:45Z",
-    "to": "I-80/Market St (Lakeview Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 119,
-    "description": "Backed up traffic",
-    "from": "I-80/23rd Ave/Beckwith Ave (Madison Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694341060012000",
-    "length_m": 401.0653717872,
-    "roads": [
-     "County Hwy-649"
-    ],
-    "severity": 2,
-    "start": "2026-12-07T23:47:15Z",
-    "to": "Market St/18th Ave (Madison Ave)"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 309,
-    "description": "Stopped traffic",
-    "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
-    "length_m": 571.141,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T22:32:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 265,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796020001",
-    "length_m": 440.5294551031,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-07T19:41:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
