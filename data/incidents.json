@@ -63,29 +63,29 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 60,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003000",
-    "length_m": 43.6063153467,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-08T19:13:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 135,
     "description": "Stopped traffic",
     "from": "I-287 (James St)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599152012000",
-    "length_m": 309.766,
+    "length_m": 309.7664613629,
     "roads": [
      "County Hwy-663"
     ],
     "severity": 3,
-    "start": "2026-12-08T19:22:15Z",
+    "start": "2026-12-08T19:33:45Z",
     "to": "NJ-24/South St (James St)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 154,
+    "description": "Backed up traffic",
+    "from": "Mills St",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828372022000",
+    "length_m": 489.896,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-08T19:28:45Z",
+    "to": "Speedwell Ave"
    }
   ],
   "label": "Near home"
