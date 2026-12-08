@@ -63,68 +63,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 65,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003001",
-    "length_m": 43.6063153467,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-08T19:52:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 158,
-    "description": "Stopped traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599368028000",
-    "length_m": 343.947851347,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-08T19:50:45Z",
-    "to": "I-287/Lafayette Ave (Ridgedale Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 178,
-    "description": "Backed up traffic",
+    "delay_s": 118,
+    "description": "Slow traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828240052000",
-    "length_m": 511.2768782592,
+    "length_m": 461.569,
     "roads": [
      "County Hwy-510"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-08T19:46:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 153,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713876042000",
-    "length_m": 473.843,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-08T19:39:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 121,
-    "description": "Backed up traffic",
-    "from": "Morris St (Spring St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713932012000",
-    "length_m": 496.4882665246,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-08T19:36:15Z",
-    "to": "US-202/Speedwell Ave (Spring St)"
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
