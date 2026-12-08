@@ -29,36 +29,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 761,
-    "description": "Stopped traffic",
-    "from": "Franklin Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287224011001",
-    "length_m": 5546.5187019534,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:07:15Z",
-    "to": "Dryden Way (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 173,
-    "description": "Stopped traffic",
-    "from": "NJ-10 (Tabor Rd/NJ-53)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172416027000",
-    "length_m": 296.054957736,
-    "roads": [
-     "Alex DeCroce Memorial Hwy",
-     "NJ-53"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:51:15Z",
-    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 105,
+    "delay_s": 99,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
@@ -70,22 +41,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 200,
+    "delay_s": 385,
     "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444018001",
-    "length_m": 506.425897583,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
+    "from": "Park Way",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172428012001",
+    "length_m": 483.8169186427,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-08T12:41:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
+    "start": "2026-12-08T12:56:15Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 331,
+    "delay_s": 186,
     "description": "Stopped traffic",
     "from": "Mountain Way",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057720014000",
@@ -97,11 +65,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 395,
+    "delay_s": 551,
     "description": "Stopped traffic",
     "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012003",
-    "length_m": 1042.6064554375,
+    "length_m": 1212.5043610079,
     "roads": [
      "County Hwy-650"
     ],
@@ -111,11 +79,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 182,
+    "delay_s": 535,
     "description": "Stopped traffic",
-    "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
-    "length_m": 532.7304911042,
+    "length_m": 1304.848579733,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -126,7 +94,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 424,
+    "delay_s": 447,
     "description": "Stopped traffic",
     "from": "exit [39A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714260027000",
@@ -138,7 +106,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 162,
+    "delay_s": 164,
     "description": "Stopped traffic",
     "from": "NJ-10 exit [39]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714276027000",
@@ -150,7 +118,21 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 247,
+    "delay_s": 202,
+    "description": "Stopped traffic",
+    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714288011001",
+    "length_m": 679.8914817986,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 3,
+    "start": "2026-12-08T12:58:15Z",
+    "to": "Jefferson Rd (NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 262,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024001",
@@ -162,11 +144,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 195,
+    "delay_s": 170,
     "description": "Stopped traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
-    "length_m": 948.8023765619,
+    "length_m": 728.3202243712,
     "roads": [],
     "severity": 3,
     "start": "2026-12-08T12:25:45Z",
@@ -174,7 +156,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 230,
+    "delay_s": 241,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
@@ -188,11 +170,53 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 305,
+    "delay_s": 181,
+    "description": "Stopped traffic",
+    "from": "Van Vleck St",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714538148022002",
+    "length_m": 391.4024281221,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-08T12:58:45Z",
+    "to": "Bloomfield Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 142,
+    "description": "Backed up traffic",
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172416027000",
+    "length_m": 296.054957736,
+    "roads": [
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T12:51:15Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 149,
+    "description": "Backed up traffic",
+    "from": "Spring St (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684026000",
+    "length_m": 514.9249056789,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T13:02:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 399,
     "description": "Backed up traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540016002",
-    "length_m": 4353.8718136189,
+    "length_m": 4498.6764078969,
     "roads": [
      "I-280 E"
     ],
@@ -202,11 +226,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 234,
+    "delay_s": 283,
     "description": "Backed up traffic",
     "from": "I-280 (Prospect Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25711652604043000",
-    "length_m": 1143.8950673485,
+    "length_m": 1602.7743379719,
     "roads": [
      "County Hwy-577"
     ],
@@ -216,23 +240,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 73,
+    "delay_s": 47,
     "description": "Slow traffic",
-    "from": "Smith Road (US-46) exit [41A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943772032000",
-    "length_m": 1345.1569432076,
-    "roads": [],
+    "from": "US-46 (I-287)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651058340000001",
+    "length_m": 1291.1825275403,
+    "roads": [
+     "I-287 S"
+    ],
     "severity": 1,
-    "start": "2026-12-08T11:54:15Z",
-    "to": "I-80 E"
+    "start": "2026-12-08T12:56:45Z",
+    "to": "Parsippany Rd/Exit 40 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 108,
+    "delay_s": 47,
     "description": "Slow traffic",
-    "from": "US-202/Exit 42 (I-80)",
+    "from": "I-287/Exit 43 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829236016000",
-    "length_m": 3139.1024752825,
+    "length_m": 1431.9283630456,
     "roads": [
      "I-80 E"
     ],
@@ -242,11 +268,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 118,
+    "delay_s": 100,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829308016000",
-    "length_m": 2338.3629389212,
+    "length_m": 2140.2910867179,
     "roads": [
      "I-80 W"
     ],
@@ -256,11 +282,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 41,
+    "delay_s": 69,
     "description": "Slow traffic",
     "from": "Parsippany Rd/Exit 40 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714176016000",
-    "length_m": 2042.832200158,
+    "length_m": 2343.4238083076,
     "roads": [
      "I-287 S"
     ],
@@ -270,11 +296,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 117,
+    "delay_s": 39,
     "description": "Slow traffic",
     "from": "I-80/Smith Rd (I-80 Exp)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714712072000",
-    "length_m": 2703.7641937052,
+    "length_m": 1089.9822995777,
     "roads": [
      "I-80 E"
     ],
@@ -284,11 +310,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 156,
+    "delay_s": 75,
     "description": "Slow traffic",
     "from": "Livingston Ave/Exit 5B (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708766880008001",
-    "length_m": 2514.553226053,
+    "length_m": 1696.0886745827,
     "roads": [
      "I-280 E"
     ],
@@ -311,50 +337,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 761,
-    "description": "Stopped traffic",
-    "from": "Franklin Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287224011001",
-    "length_m": 5546.5187019534,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:07:15Z",
-    "to": "Dryden Way (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 252,
-    "description": "Stopped traffic",
-    "from": "Lake Rd (Sussex/CR-617)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172104036000",
-    "length_m": 1077.2024187695,
-    "roads": [
-     "County Hwy-617"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:49:15Z",
-    "to": "Kahdena Rd (Sussex/CR-617)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 173,
-    "description": "Stopped traffic",
-    "from": "NJ-10 (Tabor Rd/NJ-53)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172416027000",
-    "length_m": 296.054957736,
-    "roads": [
-     "Alex DeCroce Memorial Hwy",
-     "NJ-53"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:51:15Z",
-    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 105,
+    "delay_s": 99,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
@@ -366,22 +349,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 200,
+    "delay_s": 385,
     "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444018001",
-    "length_m": 506.425897583,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
+    "from": "Park Way",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172428012001",
+    "length_m": 483.8169186427,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-08T12:41:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
+    "start": "2026-12-08T12:56:15Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 331,
+    "delay_s": 186,
     "description": "Stopped traffic",
     "from": "Mountain Way",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057720014000",
@@ -393,11 +373,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 395,
+    "delay_s": 551,
     "description": "Stopped traffic",
     "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012003",
-    "length_m": 1042.6064554375,
+    "length_m": 1212.5043610079,
     "roads": [
      "County Hwy-650"
     ],
@@ -407,11 +387,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 182,
+    "delay_s": 535,
     "description": "Stopped traffic",
-    "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010000",
-    "length_m": 532.7304911042,
+    "length_m": 1304.848579733,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -422,11 +402,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 260,
+    "delay_s": 238,
     "description": "Stopped traffic",
     "from": "Deborah Dr",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653942928030000",
-    "length_m": 282.638308371,
+    "length_m": 426.991,
     "roads": [],
     "severity": 3,
     "start": "2026-12-08T12:50:15Z",
@@ -434,33 +414,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 136,
-    "description": "Stopped traffic",
-    "from": "Western Ave",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828192046000",
-    "length_m": 536.773,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-08T12:46:45Z",
-    "to": "Mendham Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 180,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713856020001",
-    "length_m": 639.1877366648,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-08T12:50:45Z",
-    "to": "Ridgedale Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 695,
+    "delay_s": 312,
     "description": "Stopped traffic",
     "from": "exit [37]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599488081000",
@@ -472,31 +426,102 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
+    "delay_s": 142,
     "description": "Backed up traffic",
-    "from": "Mills St (Sussex/CR-617)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828392020000",
-    "length_m": 269.0163738853,
+    "from": "NJ-10 (Tabor Rd/NJ-53)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172416027000",
+    "length_m": 296.054957736,
     "roads": [
-     "County Hwy-617"
+     "Alex DeCroce Memorial Hwy",
+     "NJ-53"
     ],
     "severity": 2,
-    "start": "2026-12-08T12:53:15Z",
-    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
+    "start": "2026-12-08T12:51:15Z",
+    "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 35,
-    "description": "Slow traffic",
+    "delay_s": 149,
+    "description": "Backed up traffic",
+    "from": "Spring St (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684026000",
+    "length_m": 514.9249056789,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T13:02:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 232,
+    "description": "Backed up traffic",
+    "from": "Mills St",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713840022000",
+    "length_m": 588.0368987822,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-08T13:02:15Z",
+    "to": "Speedwell Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 258,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713876018000",
+    "length_m": 799.80478212,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T12:58:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 187,
+    "description": "Backed up traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484520027000",
+    "length_m": 590.5275942796,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 2,
+    "start": "2026-12-08T12:55:45Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 265,
+    "description": "Backed up traffic",
     "from": "NJ-24/Exit 37 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484684008000",
-    "length_m": 1189.8284100702,
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668369752024000",
+    "length_m": 4397.0816085534,
     "roads": [
      "I-287 S"
     ],
+    "severity": 2,
+    "start": "2026-12-08T12:44:15Z",
+    "to": "Harter Rd/Exit 33 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 145,
+    "description": "Slow traffic",
+    "from": "Kahdena Rd (Sussex/CR-617)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828392020000",
+    "length_m": 634.2676139006,
+    "roads": [
+     "County Hwy-617"
+    ],
     "severity": 1,
-    "start": "2026-12-08T12:52:15Z",
-    "to": "NJ-124/Madison Ave/Exit 35 (I-287)"
+    "start": "2026-12-08T12:53:15Z",
+    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
    }
   ],
   "label": "Near home"
