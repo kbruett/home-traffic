@@ -26,20 +26,6 @@
     "severity": 4,
     "start": "2026-12-07T18:27:15Z",
     "to": "I-280 (Prospect Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 159,
-    "description": "Slow traffic",
-    "from": "I-80 (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540016002",
-    "length_m": 4198.6468891545,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T12:40:15Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
