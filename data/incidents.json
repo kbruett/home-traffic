@@ -19,11 +19,23 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 210.932,
+    "length_m": 210.9320532714,
     "roads": [],
     "severity": 4,
     "start": "2026-12-09T17:13:45Z",
     "to": "Apple Tree Ln"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 48,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003000",
+    "length_m": 43.6063,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-09T17:42:15Z",
+    "to": "Littleton Rd"
    }
   ],
   "label": "Near home"
