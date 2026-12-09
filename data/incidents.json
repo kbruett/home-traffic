@@ -34,6 +34,32 @@
     "severity": 4,
     "start": "2026-07-20T13:15:32Z",
     "to": "I-80 (Squirrelwood Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 62,
+    "description": "Stopped traffic",
+    "from": "exit [48]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668371336020000",
+    "length_m": 234.2339918676,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-09T11:43:15Z",
+    "to": "exit [48]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 51,
+    "description": "Slow traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25677028112008000",
+    "length_m": 1390.6489105073,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-09T11:39:15Z",
+    "to": "US-46/NJ-23/Exit 53 (I-80)"
    }
   ],
   "label": "Paramus commute"
