@@ -37,49 +37,60 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 35,
+    "delay_s": 66,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-09T11:58:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 96,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600240008000",
+    "length_m": 591.6977727493,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-09T11:50:45Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 47,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714784072000",
-    "length_m": 1211.115254947,
+    "length_m": 935.0210280414,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-09T11:46:45Z",
     "to": "Beverwyck Rd/Exit 45 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 39,
-    "description": "Slow traffic",
-    "from": "I-280 W",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600240008000",
-    "length_m": 591.6977727493,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-09T11:50:45Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 26,
-    "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25677028112008000",
-    "length_m": 1018.7127576826,
-    "roads": [
-     "I-80 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-09T11:39:15Z",
-    "to": "US-46/NJ-23/Exit 53 (I-80)"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 66,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-09T11:58:15Z",
+    "to": "Littleton Rd"
+   }
+  ],
   "label": "Near home"
  }
 }
