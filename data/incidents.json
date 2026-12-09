@@ -11,41 +11,15 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 438,
-    "description": "Backed up traffic",
-    "from": "NJ-208/Saddle River Rd (NJ-4)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25702997944011000",
-    "length_m": 4685.0614182964,
-    "roads": [
-     "NJ-4"
-    ],
-    "severity": 2,
-    "start": "2026-12-09T14:21:15Z",
-    "to": "Hackensack Ave (NJ-4)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 171,
-    "description": "Backed up traffic",
-    "from": "exit [161]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25711654220017000",
-    "length_m": 1218.3747249645,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-09T14:38:45Z",
-    "to": "E State Route 4"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 44,
-    "description": "Slow traffic",
+    "delay_s": 287,
+    "description": "Stopped traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485800016000",
-    "length_m": 826.2367956808,
+    "length_m": 1519.8327699168,
     "roads": [
      "I-80 E"
     ],
-    "severity": 1,
+    "severity": 3,
     "start": "2026-12-09T14:52:45Z",
     "to": "Hook Mountain Rd/Exit 48 (I-80)"
    }
