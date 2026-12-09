@@ -12,20 +12,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 93,
-    "description": "Stopped traffic",
-    "from": "Morris St",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599200014000",
-    "length_m": 78.6901,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-09T16:24:15Z",
-    "to": "Hill St"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
