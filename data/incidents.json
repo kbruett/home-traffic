@@ -11,11 +11,25 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 615,
+    "delay_s": 100,
+    "description": "Stopped traffic",
+    "from": "Beverwyck Rd/Exit 45 (I-80 Exp)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485652008001",
+    "length_m": 688.9582696215,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 3,
+    "start": "2026-12-09T15:21:15Z",
+    "to": "I-280/US-46 (I-80 Exp)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 614,
     "description": "Stopped traffic",
     "from": "Beverwyck Rd/Exit 45 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485800016000",
-    "length_m": 2730.2629621695,
+    "length_m": 2898.1531383114,
     "roads": [
      "I-80 E"
     ],
@@ -27,7 +41,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 111,
+    "description": "Backed up traffic",
+    "from": "Mills St (Sussex/CR-617)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713864012000",
+    "length_m": 227.544,
+    "roads": [
+     "County Hwy-617"
+    ],
+    "severity": 2,
+    "start": "2026-12-09T15:15:15Z",
+    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
+   }
+  ],
   "label": "Near home"
  }
 }
