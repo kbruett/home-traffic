@@ -37,11 +37,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 81,
+    "delay_s": 198,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600248048000",
+    "length_m": 884.4313585845,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-09T12:16:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 118,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008001",
-    "length_m": 656.4901149727,
+    "length_m": 924.4839808827,
     "roads": [
      "I-280 E"
     ],
@@ -51,31 +63,75 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 31,
+    "delay_s": 139,
+    "description": "Backed up traffic",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668371380016000",
+    "length_m": 1651.499948195,
+    "roads": [
+     "I-80 E"
+    ],
+    "severity": 2,
+    "start": "2026-12-09T12:10:15Z",
+    "to": "Two Bridges Rd/Exit 52 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 70,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714784072000",
-    "length_m": 935.0210280414,
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829308016001",
+    "length_m": 2338.3629389212,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
-    "start": "2026-12-09T11:46:45Z",
-    "to": "Beverwyck Rd/Exit 45 (I-80)"
+    "start": "2026-12-09T12:19:45Z",
+    "to": "I-287/Exit 43 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
+    "delay_s": 127,
     "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25677028112032003",
-    "length_m": 3551.0428153181,
+    "length_m": 3871.2390533824,
     "roads": [
      "I-80 E"
     ],
     "severity": 1,
     "start": "2026-12-09T12:10:15Z",
     "to": "US-46/NJ-23/Exit 53 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 91,
+    "description": "Slow traffic",
+    "from": "Union Blvd/Exit 55 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694341244008000",
+    "length_m": 2475.1138873258,
+    "roads": [
+     "Bergen Passaic Expy E",
+     "I-80 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-09T12:18:45Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 98,
+    "description": "Slow traffic",
+    "from": "Exit 61 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25702997584032001",
+    "length_m": 1738.6152267876,
+    "roads": [
+     "I-80 W",
+     "Bergen Passaic Expy W"
+    ],
+    "severity": 1,
+    "start": "2026-12-09T12:19:15Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
    }
   ],
   "label": "Paramus commute"
@@ -84,7 +140,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 106,
+    "delay_s": 134,
     "description": "Backed up traffic",
     "from": "exit [37]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599484033000",
