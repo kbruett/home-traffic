@@ -37,23 +37,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 62,
-    "description": "Stopped traffic",
-    "from": "exit [48]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668371336020000",
-    "length_m": 234.2339918676,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-09T11:43:15Z",
-    "to": "exit [48]"
+    "delay_s": 35,
+    "description": "Slow traffic",
+    "from": "US-46/Exit 47 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714784072000",
+    "length_m": 1211.115254947,
+    "roads": [
+     "I-80 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-09T11:46:45Z",
+    "to": "Beverwyck Rd/Exit 45 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 51,
+    "delay_s": 39,
+    "description": "Slow traffic",
+    "from": "I-280 W",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600240008000",
+    "length_m": 591.6977727493,
+    "roads": [],
+    "severity": 1,
+    "start": "2026-12-09T11:50:45Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 26,
     "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25677028112008000",
-    "length_m": 1390.6489105073,
+    "length_m": 1018.7127576826,
     "roads": [
      "I-80 E"
     ],
