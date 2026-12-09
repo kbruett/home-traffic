@@ -14,93 +14,16 @@
  "home": {
   "items": [
    {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Countrywood Dr",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 210.9320532714,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-08T18:20:15Z",
-    "to": "Apple Tree Ln"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Ridgedale Ave",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714144006000",
-    "length_m": 37.57411756,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-08T15:18:45Z",
-    "to": "Boulevard Rd"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Ridgedale Ave (Cedar Knolls Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714148014000",
-    "length_m": 194.8181226383,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-08T14:41:15Z",
-    "to": "S Jefferson Rd (Cedar Knolls Rd)"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Ridgedale Ave (Cedar Knolls Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714148014001",
-    "length_m": 84.6378239739,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-08T14:41:15Z",
-    "to": "S Jefferson Rd (Cedar Knolls Rd)"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "S Jefferson Rd (Cedar Knolls Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25659714220014000",
-    "length_m": 232.3922401982,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-08T15:32:45Z",
-    "to": "Ridgedale Ave (Cedar Knolls Rd)"
-   },
-   {
     "category": "Traffic jam",
-    "delay_s": 158,
+    "delay_s": 104,
     "description": "Stopped traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172356010000",
-    "length_m": 582.256,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-08T20:18:15Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 133,
-    "description": "Slow traffic",
-    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484652012001",
-    "length_m": 650.4708043328,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-08T20:09:45Z",
-    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
+    "start": "2026-12-09T03:02:45Z",
+    "to": "Littleton Rd"
    }
   ],
   "label": "Near home"
