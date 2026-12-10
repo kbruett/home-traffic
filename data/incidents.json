@@ -15,7 +15,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 832,
+    "delay_s": 685,
     "description": "Stopped traffic",
     "from": "exit [39A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714260027000",
@@ -27,7 +27,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 361,
+    "delay_s": 284,
     "description": "Stopped traffic",
     "from": "NJ-10 exit [39]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714276027000",
@@ -39,11 +39,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 570,
+    "delay_s": 729,
     "description": "Stopped traffic",
-    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
+    "from": "Dryden Way (NJ-10)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714288019003",
-    "length_m": 963.6348435165,
+    "length_m": 1394.1608944253,
     "roads": [
      "NJ-10"
     ],
@@ -53,7 +53,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 346,
+    "delay_s": 360,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
@@ -65,25 +65,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 185,
-    "description": "Backed up traffic",
-    "from": "Miller Rd/Cooper Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25642401748011000",
-    "length_m": 2120.18,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T13:47:45Z",
-    "to": "Dryden Way (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 169,
+    "delay_s": 128,
     "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600256008000",
-    "length_m": 2705.5501932016,
+    "length_m": 2400.8082082683,
     "roads": [
      "I-80 W"
     ],
@@ -93,16 +79,30 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 132,
+    "delay_s": 116,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25679912600064000",
-    "length_m": 2517.5413169302,
+    "length_m": 3122.9240631569,
     "roads": [
      "I-280 E"
     ],
     "severity": 1,
     "start": "2026-12-10T12:29:45Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Lane closed",
+    "delay_s": 0,
+    "description": "Right lane closed",
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25685683540056000",
+    "length_m": 1270.5679582468,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 0,
+    "start": "2026-12-10T12:30:15Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
@@ -117,22 +117,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 185,
-    "description": "Backed up traffic",
-    "from": "Miller Rd/Cooper Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25642401748011000",
-    "length_m": 2120.18,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T13:47:45Z",
-    "to": "Dryden Way (NJ-10)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }

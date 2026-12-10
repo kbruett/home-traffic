@@ -13795,3 +13795,9 @@ timestamp,dow,hour,current_mph,freeflow_mph,congestion_pct,place,direction,trave
 2026-12-10T08:57:22-05:00,3,8,13.4,14.7,8.9,east-hanover,Southbound,304,277
 2026-12-10T08:57:22-05:00,3,8,12.8,13.6,5.7,east-hanover,Northbound,141,133
 2026-12-10T08:57:22-05:00,3,8,32.7,41.1,20.3,commute-montclair,To office,2138,1703
+2026-12-10T09:07:22-05:00,3,9,15.2,18.0,15.4,speedwell,Northbound,123,104
+2026-12-10T09:07:22-05:00,3,9,14.6,16.7,12.5,speedwell,Southbound,128,112
+2026-12-10T09:07:22-05:00,3,9,13.4,14.7,8.6,east-hanover,Southbound,303,277
+2026-12-10T09:07:22-05:00,3,9,12.9,13.6,5.0,east-hanover,Northbound,140,133
+2026-12-10T09:07:22-05:00,3,9,33.6,41.1,18.2,commute-montclair,To office,2083,1704
+2026-12-10T09:07:22-05:00,3,9,35.3,41.9,15.6,commute-montclair,To home,1975,1666
