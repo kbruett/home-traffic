@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Apple Tree Ln",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943340022000",
-    "length_m": 210.9320532714,
+    "length_m": 210.932,
     "roads": [],
     "severity": 4,
     "start": "2026-12-10T17:19:15Z",
@@ -36,18 +36,6 @@
     "severity": 4,
     "start": "2026-12-10T16:48:15Z",
     "to": "Apple Tree Ln"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 77,
-    "description": "Backed up traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287024027000",
-    "length_m": 299.67,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-10T17:19:45Z",
-    "to": "Littleton Rd"
    }
   ],
   "label": "Near home"
