@@ -34,32 +34,6 @@
     "severity": 4,
     "start": "2026-07-20T13:15:32Z",
     "to": "I-80 (Squirrelwood Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003002",
-    "length_m": 43.6063153467,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T00:01:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 83,
-    "description": "Stopped traffic",
-    "from": "Crooks Ave (Lakeview Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25702997612001000",
-    "length_m": 37.1225795614,
-    "roads": [
-     "County Hwy-648"
-    ],
-    "severity": 3,
-    "start": "2026-12-09T23:43:45Z",
-    "to": "I-80/Market St (Lakeview Ave)"
    }
   ],
   "label": "Paramus commute"
@@ -84,53 +58,11 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 210.9320532714,
+    "length_m": 210.932,
     "roads": [],
     "severity": 4,
     "start": "2026-12-09T17:13:45Z",
     "to": "Apple Tree Ln"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003002",
-    "length_m": 43.6063153467,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T00:01:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 181,
-    "description": "Stopped traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684010000",
-    "length_m": 514.925,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T00:01:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 133,
-    "description": "Stopped traffic",
-    "from": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057756010001",
-    "length_m": 460.1355402894,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T00:01:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
