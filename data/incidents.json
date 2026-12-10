@@ -15,11 +15,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 365,
+    "delay_s": 47,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-10T22:26:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 515,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
-    "length_m": 1530.7456926304,
+    "length_m": 1392.161194068,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -30,33 +42,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 295,
+    "delay_s": 160,
     "description": "Stopped traffic",
-    "from": "Jim Fear Dr",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172600022000",
-    "length_m": 336.9907983046,
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252019000",
+    "length_m": 636.8702561539,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-10T22:15:45Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-10T21:16:15Z",
+    "to": "I-287 N"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Stopped traffic",
-    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651058088107001",
-    "length_m": 1125.0837569612,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:10:15Z",
-    "to": "NJ-53/Tabor Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 229,
+    "delay_s": 210,
     "description": "Stopped traffic",
     "from": "Cedar Knolls Rd (S Jefferson Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252021003",
@@ -68,25 +66,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 381,
-    "description": "Stopped traffic",
-    "from": "Ridgedale Ave (East Hanover) (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370628027002",
-    "length_m": 1818.672389484,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T20:57:45Z",
-    "to": "Whippany Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 270,
+    "delay_s": 248,
     "description": "Stopped traffic",
     "from": "Hanover Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25682797708021000",
-    "length_m": 372.5548627455,
+    "length_m": 535.730074266,
     "roads": [
      "County Hwy-610"
     ],
@@ -96,11 +80,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 600,
+    "delay_s": 403,
+    "description": "Stopped traffic",
+    "from": "River Rd (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694339368075000",
+    "length_m": 1797.8633073966,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T21:58:15Z",
+    "to": "Hillside Ave (Livingston) (W Mount Pleasant Ave/NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 110,
+    "description": "Stopped traffic",
+    "from": "Grove St (Claremont Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714538188021000",
+    "length_m": 332.1288754897,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-10T22:29:45Z",
+    "to": "Valley Rd (Claremont Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 580,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave/Exit 35 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 7676.7786923868,
+    "length_m": 7608.1941869207,
     "roads": [
      "I-287 N"
     ],
@@ -110,23 +120,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 110,
+    "delay_s": 246,
     "description": "Backed up traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252019000",
-    "length_m": 636.8702561539,
-    "roads": [],
+    "from": "Ridgedale Ave (East Hanover) (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370628027002",
+    "length_m": 1612.4100254369,
+    "roads": [
+     "NJ-10"
+    ],
     "severity": 2,
-    "start": "2026-12-10T21:16:15Z",
-    "to": "I-287 N"
+    "start": "2026-12-10T20:57:45Z",
+    "to": "Whippany Rd (NJ-10)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 171,
+    "delay_s": 303,
     "description": "Backed up traffic",
-    "from": "River Rd (Eagle Rock Ave)",
+    "from": "Ridgedale Ave (Eagle Rock Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25688568872012000",
-    "length_m": 937.7471554353,
+    "length_m": 1341.845715266,
     "roads": [
      "County Hwy-611"
     ],
@@ -136,73 +148,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 331,
-    "description": "Backed up traffic",
-    "from": "River Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694339368075000",
-    "length_m": 1645.549673809,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:58:15Z",
-    "to": "Eisenhower Pkwy (W Mt Pleasant Ave/NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 118,
-    "description": "Backed up traffic",
-    "from": "NJ-10/Mount Pleasant Ave (Mount Pleasant Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714537792027003",
-    "length_m": 567.3998249265,
-    "roads": [
-     "County Hwy-577"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:41:15Z",
-    "to": "Bloomfield Ave (Prospect Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 45,
+    "delay_s": 93,
     "description": "Slow traffic",
-    "from": "Livingston Ave/Exit 5B (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683612016001",
-    "length_m": 1297.6041133154,
-    "roads": [
-     "I-280 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T22:12:15Z",
-    "to": "New Rd/Exit 1 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 49,
-    "description": "Heavy traffic",
-    "from": "Livingston Ave/Exit 5B (I-280)",
+    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708766876096000",
-    "length_m": 2957.7400736387,
+    "length_m": 3604.273953763,
     "roads": [
      "I-280 E"
     ],
     "severity": 1,
     "start": "2026-12-10T22:10:15Z",
     "to": "Pleasant Valley Way/Exit 7 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 72,
-    "description": "Slow traffic",
-    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708766880024001",
-    "length_m": 2459.6701986425,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T22:10:15Z",
-    "to": "Laurel Ave/Exit 6 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -243,37 +199,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 346,
+    "delay_s": 47,
     "description": "Stopped traffic",
-    "from": "US-202/Littleton Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25636631020011001",
-    "length_m": 2291.3003668947,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:10:15Z",
-    "to": "Miller Rd/Cooper Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 213,
-    "description": "Stopped traffic",
-    "from": "Littleton Rd / Campus Dr",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287264014000",
-    "length_m": 258.1957099662,
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816098938,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-10T22:16:15Z",
-    "to": "State Route 10"
+    "start": "2026-12-10T22:26:15Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 365,
+    "delay_s": 515,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
-    "length_m": 1530.7456926304,
+    "length_m": 1392.161194068,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -284,23 +226,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 295,
-    "description": "Stopped traffic",
-    "from": "Jim Fear Dr",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172600022000",
-    "length_m": 336.9907983046,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T22:15:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 490,
+    "delay_s": 523,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796044000",
-    "length_m": 979.2545013289,
+    "length_m": 933.7388087209,
     "roads": [
      "County Hwy-650"
     ],
@@ -310,25 +240,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 205,
-    "description": "Stopped traffic",
-    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651058088107001",
-    "length_m": 1125.0837569612,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:10:15Z",
-    "to": "NJ-53/Tabor Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 188,
+    "delay_s": 275,
     "description": "Stopped traffic",
     "from": "Spring St / Center St",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713752022000",
-    "length_m": 195.561,
+    "length_m": 219.8320268524,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T22:23:45Z",
@@ -336,7 +252,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 268,
+    "delay_s": 292,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713796028000",
@@ -348,31 +264,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 128,
+    "delay_s": 127,
     "description": "Stopped traffic",
-    "from": "E Hanover Ave (Ridgedale Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714104012005",
-    "length_m": 328.0888903415,
+    "from": "Atno Ave",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713840022000",
+    "length_m": 165.969,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-10T22:25:15Z",
-    "to": "NJ-10 (Ridgedale Ave)"
+    "start": "2026-12-10T22:29:45Z",
+    "to": "Speedwell Ave"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 125,
+    "delay_s": 88,
     "description": "Stopped traffic",
-    "from": "S Jefferson Rd (Cedar Knolls Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714216014000",
-    "length_m": 213.5599217061,
+    "from": "Martin Luther King Ave",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713928013001",
+    "length_m": 60.5409678161,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-10T22:11:45Z",
-    "to": "Ridgedale Ave (Cedar Knolls Rd)"
+    "start": "2026-12-10T22:29:15Z",
+    "to": "Spring St"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 192,
+    "delay_s": 219,
     "description": "Stopped traffic",
     "from": "South St / Pine St",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599260014000",
@@ -384,11 +300,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 600,
+    "delay_s": 580,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave/Exit 35 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 7676.7786923868,
+    "length_m": 7608.1941869207,
     "roads": [
      "I-287 N"
     ],
@@ -398,11 +314,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 228,
+    "delay_s": 175,
     "description": "Backed up traffic",
-    "from": "Martin Luther King Ave",
+    "from": "Cottage Pl / Emmett Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828596030000",
-    "length_m": 770.0912218857,
+    "length_m": 595.691922187,
     "roads": [],
     "severity": 2,
     "start": "2026-12-10T21:56:45Z",
@@ -410,43 +326,46 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 120,
+    "delay_s": 220,
     "description": "Backed up traffic",
-    "from": "I-287/Lafayette Ave (Ridgedale Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713824028000",
-    "length_m": 286.7298974233,
-    "roads": [],
+    "from": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713764020001",
+    "length_m": 581.6613190198,
+    "roads": [
+     "County Hwy-510"
+    ],
     "severity": 2,
-    "start": "2026-12-10T22:15:45Z",
-    "to": "E Hanover Ave (Ridgedale Ave)"
+    "start": "2026-12-10T22:06:15Z",
+    "to": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 151,
+    "delay_s": 117,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713876010000",
+    "length_m": 432.0894806735,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T22:30:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 261,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264027001",
-    "length_m": 702.1711761909,
+    "length_m": 1007.3298718485,
     "roads": [
      "NJ-124"
     ],
     "severity": 2,
     "start": "2026-12-10T22:14:45Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 139,
-    "description": "Slow traffic",
-    "from": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713764020001",
-    "length_m": 660.289829577,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T22:06:15Z",
-    "to": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)"
    }
   ],
   "label": "Near home"
