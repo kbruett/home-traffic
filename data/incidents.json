@@ -15,23 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 47,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011001",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T13:20:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 230,
+    "delay_s": 136,
     "description": "Stopped traffic",
     "from": "Spring St (Speedwell Ave/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684010000",
-    "length_m": 487.8527929724,
+    "length_m": 232.5492596774,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -42,7 +30,21 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 140,
+    "delay_s": 250,
+    "description": "Stopped traffic",
+    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012002",
+    "length_m": 898.7026051703,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T13:24:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 370,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
@@ -54,65 +56,65 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 112,
+    "delay_s": 198,
     "description": "Stopped traffic",
+    "from": "Bloomfield Ave (Prospect Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714537852019000",
+    "length_m": 356.0928889022,
+    "roads": [
+     "County Hwy-577"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T13:27:45Z",
+    "to": "I-280 (Prospect Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 211,
+    "description": "Backed up traffic",
+    "from": "Miller Rd/Cooper Rd (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25642401748011000",
+    "length_m": 2492.6928008897,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T13:30:45Z",
+    "to": "Dryden Way (NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 76,
+    "description": "Backed up traffic",
     "from": "I-280 exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
     "length_m": 702.3609650381,
     "roads": [],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-10T13:10:45Z",
     "to": "Essex Fwy"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 76,
-    "description": "Stopped traffic",
+    "delay_s": 35,
+    "description": "Backed up traffic",
     "from": "exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
-    "length_m": 656.4901149727,
+    "length_m": 357.909089717,
     "roads": [
      "I-280 E"
     ],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-10T12:36:45Z",
     "to": "Edwards Rd exit [1]"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 180,
-    "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012002",
-    "length_m": 997.4234865026,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T13:24:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 32,
-    "description": "Slow traffic",
-    "from": "I-80/Exit 41 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651058196008001",
-    "length_m": 1003.201079763,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T13:23:45Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 119,
+    "delay_s": 125,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600256008000",
-    "length_m": 2201.7238345144,
+    "length_m": 2375.858817252,
     "roads": [
      "I-80 W"
     ],
@@ -122,17 +124,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 240,
+    "delay_s": 231,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25679912600064000",
-    "length_m": 4353.8718136189,
+    "length_m": 4705.761638646,
     "roads": [
      "I-280 E"
     ],
     "severity": 1,
     "start": "2026-12-10T12:29:45Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 37,
+    "description": "Slow traffic",
+    "from": "Mount Pleasant Ave/Exit 9 (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708766952016000",
+    "length_m": 1196.6969000545,
+    "roads": [
+     "I-280 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-10T13:32:45Z",
+    "to": "Laurel Ave/Exit 6 (I-280)"
    }
   ],
   "label": "Montclair commute"
@@ -149,23 +165,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 47,
-    "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011001",
-    "length_m": 52.4816098938,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T13:20:45Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 230,
+    "delay_s": 136,
     "description": "Stopped traffic",
     "from": "Spring St (Speedwell Ave/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684010000",
-    "length_m": 487.8527929724,
+    "length_m": 232.5492596774,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -176,26 +180,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 185,
+    "delay_s": 250,
     "description": "Stopped traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653942936018001",
-    "length_m": 432.0894806735,
+    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012002",
+    "length_m": 898.7026051703,
     "roads": [
-     "US-202 S",
-     "US-202 N"
+     "County Hwy-650"
     ],
     "severity": 3,
-    "start": "2026-12-10T12:54:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "start": "2026-12-10T13:24:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 168,
+    "delay_s": 278,
     "description": "Stopped traffic",
     "from": "Speedwell Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713852030000",
-    "length_m": 280.2000189956,
+    "length_m": 396.1780986106,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T13:24:45Z",
@@ -203,43 +206,44 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 151,
-    "description": "Stopped traffic",
-    "from": "Morris",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599332015000",
-    "length_m": 147.741292578,
+    "delay_s": 211,
+    "description": "Backed up traffic",
+    "from": "Miller Rd/Cooper Rd (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25642401748011000",
+    "length_m": 2492.6928008897,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T13:30:45Z",
+    "to": "Dryden Way (NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 123,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653942936018001",
+    "length_m": 432.089,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T12:54:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 133,
+    "description": "Backed up traffic",
+    "from": "exit [37]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599480025000",
+    "length_m": 1023.5404775822,
     "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T13:03:15Z",
-    "to": "Ridgedale Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 180,
-    "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012002",
-    "length_m": 997.4234865026,
-    "roads": [
-     "County Hwy-650"
-    ],
     "severity": 2,
-    "start": "2026-12-10T13:24:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 139,
-    "description": "Backed up traffic",
-    "from": "Mills St (Sussex/CR-617)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828392020000",
-    "length_m": 278.302,
-    "roads": [
-     "County Hwy-617"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T12:59:15Z",
-    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
+    "start": "2026-12-10T13:35:45Z",
+    "to": "State Route 24"
    }
   ],
   "label": "Near home"
