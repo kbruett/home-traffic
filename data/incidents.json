@@ -39,17 +39,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 171,
+    "delay_s": 189,
     "description": "Backed up traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716020001",
-    "length_m": 461.569,
+    "length_m": 511.277,
     "roads": [
      "County Hwy-510"
     ],
     "severity": 2,
     "start": "2026-12-10T18:40:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
