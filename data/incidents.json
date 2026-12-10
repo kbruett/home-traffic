@@ -15,40 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 317,
-    "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
-    "length_m": 806.9880765746,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:42:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 113,
-    "description": "Stopped traffic",
-    "from": "Parsippany Rd (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714360011003",
-    "length_m": 624.4531388965,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T22:41:15Z",
-    "to": "Jefferson Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 300,
+    "delay_s": 336,
     "description": "Stopped traffic",
     "from": "Pleasant Valley Way/Exit 7 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25723193964080000",
-    "length_m": 2197.5184989969,
+    "length_m": 2073.5635782789,
     "roads": [
      "I-280 E"
     ],
@@ -58,43 +29,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 259,
+    "delay_s": 162,
     "description": "Backed up traffic",
-    "from": "Lafayette Ave/Exit 36 (I-287)",
+    "from": "NJ-24/Exit 37 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 3570.77560212,
+    "length_m": 2585.3807006517,
     "roads": [
      "I-287 N"
     ],
     "severity": 2,
     "start": "2026-12-10T21:19:15Z",
     "to": "Parsippany Rd/Exit 40 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 106,
-    "description": "Backed up traffic",
-    "from": "Cedar Knolls Rd (S Jefferson Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252021003",
-    "length_m": 396.8052776029,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-10T20:42:15Z",
-    "to": "NJ-10 (Jefferson Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 148,
-    "description": "Slow traffic",
-    "from": "NJ-23/Pompton Ave (Bloomfield Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25720308920028000",
-    "length_m": 812.5670659428,
-    "roads": [
-     "County Hwy-506"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T23:09:45Z",
-    "to": "CR-623/Elm St (Bloomfield Ave)"
    }
   ],
   "label": "Montclair commute"
@@ -135,46 +80,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 317,
-    "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
-    "length_m": 806.9880765746,
+    "delay_s": 138,
+    "description": "Slow traffic",
+    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599152010002",
+    "length_m": 384.3315938965,
     "roads": [
-     "US-202 S",
      "US-202 N"
     ],
-    "severity": 3,
-    "start": "2026-12-10T21:42:15Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 143,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796044000",
-    "length_m": 390.7707452635,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T20:40:45Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 259,
-    "description": "Backed up traffic",
-    "from": "Lafayette Ave/Exit 36 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 3570.77560212,
-    "roads": [
-     "I-287 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:19:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
+    "severity": 1,
+    "start": "2026-12-10T23:36:15Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
