@@ -3,7 +3,21 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 83,
+    "delay_s": 285,
+    "description": "Stopped traffic",
+    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287144011000",
+    "length_m": 1571.0297190273,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T20:26:45Z",
+    "to": "NJ-53/Tabor Rd (NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 44,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
@@ -15,7 +29,22 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 165,
+    "delay_s": 179,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172580034000",
+    "length_m": 720.9921839357,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T20:28:15Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 173,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600240009000",
@@ -27,7 +56,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 216,
+    "delay_s": 319,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485732040000",
@@ -51,68 +80,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 185,
-    "description": "Stopped traffic",
-    "from": "Beverly Rd (Central Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25691454664020000",
-    "length_m": 226.5969053147,
-    "roads": [
-     "County Hwy-631"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T20:08:15Z",
-    "to": "Bloomfield Ave (Central Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 461,
-    "description": "Stopped traffic",
-    "from": "Gould Pl",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694340080021000",
-    "length_m": 399.6637493952,
-    "roads": [
-     "County Hwy-632"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T19:13:45Z",
-    "to": "Roseland Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 151,
-    "description": "Stopped traffic",
-    "from": "NJ-23/Pompton Ave (Bloomfield Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705881912027001",
-    "length_m": 553.399315666,
-    "roads": [
-     "County Hwy-506"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T20:08:15Z",
-    "to": "CR-637/Fairview Ave (Bloomfield Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 163,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172356042000",
-    "length_m": 700.4137576061,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T20:16:15Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 282,
+    "delay_s": 294,
     "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828780032000",
-    "length_m": 4376.8745905088,
+    "length_m": 4647.4795672021,
     "roads": [
      "I-287 N"
     ],
@@ -122,23 +94,39 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 79,
+    "delay_s": 171,
     "description": "Backed up traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252019000",
-    "length_m": 636.8702561539,
-    "roads": [],
+    "from": "Reynolds Ave (S Beverwyck Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656829204020000",
+    "length_m": 482.8193044121,
+    "roads": [
+     "County Hwy-637"
+    ],
     "severity": 2,
-    "start": "2026-12-10T20:24:45Z",
-    "to": "I-287 N"
+    "start": "2026-12-10T20:35:15Z",
+    "to": "US-46 (S Beverwyck Rd)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 173,
+    "delay_s": 258,
+    "description": "Backed up traffic",
+    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485736016000",
+    "length_m": 3833.0421352539,
+    "roads": [
+     "I-280 W"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T20:20:45Z",
+    "to": "I-80 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 176,
     "description": "Backed up traffic",
     "from": "Beverly Rd (Passaic Ave/CR-613)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25682798392020011",
-    "length_m": 527.0710832519,
+    "length_m": 381.0579091859,
     "roads": [
      "County Hwy-613"
     ],
@@ -148,7 +136,63 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 105,
+    "delay_s": 109,
+    "description": "Backed up traffic",
+    "from": "Beverly Rd (Central Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25691454664020000",
+    "length_m": 203.6618087145,
+    "roads": [
+     "County Hwy-631"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T20:08:15Z",
+    "to": "Bloomfield Ave (Central Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 151,
+    "description": "Backed up traffic",
+    "from": "CR-631/Central Ave (Bloomfield Ave/CR-506)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694340104019001",
+    "length_m": 369.1852700288,
+    "roads": [
+     "County Hwy-506"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T20:28:15Z",
+    "to": "CR-527/Roseland Ave (Bloomfield Ave/CR-506)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 137,
+    "description": "Backed up traffic",
+    "from": "NJ-23/Pompton Ave (Bloomfield Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705881912027001",
+    "length_m": 685.5705879334,
+    "roads": [
+     "County Hwy-506"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T20:08:15Z",
+    "to": "CR-637/Fairview Ave (Bloomfield Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 211,
+    "description": "Backed up traffic",
+    "from": "I-280 (Prospect Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767144043000",
+    "length_m": 1070.0696277222,
+    "roads": [
+     "County Hwy-577"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T20:23:45Z",
+    "to": "Bloomfield Ave (Prospect Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 65,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714784024000",
@@ -159,34 +203,6 @@
     "severity": 1,
     "start": "2026-12-10T19:47:45Z",
     "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 89,
-    "description": "Slow traffic",
-    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485736016000",
-    "length_m": 1600.1740084689,
-    "roads": [
-     "I-280 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T20:20:45Z",
-    "to": "I-80 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 132,
-    "description": "Slow traffic",
-    "from": "I-280 (Prospect Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767144043000",
-    "length_m": 561.444575843,
-    "roads": [
-     "County Hwy-577"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T20:23:45Z",
-    "to": "Bloomfield Ave (Prospect Ave)"
    }
   ],
   "label": "Montclair commute"
@@ -227,7 +243,21 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 83,
+    "delay_s": 285,
+    "description": "Stopped traffic",
+    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287144011000",
+    "length_m": 1571.0297190273,
+    "roads": [
+     "NJ-10"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T20:26:45Z",
+    "to": "NJ-53/Tabor Rd (NJ-10)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 44,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
@@ -239,26 +269,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 163,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172356042000",
-    "length_m": 700.4137576061,
+    "delay_s": 179,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172580034000",
+    "length_m": 720.9921839357,
     "roads": [
      "US-202 S",
      "US-202 N"
     ],
-    "severity": 2,
-    "start": "2026-12-10T20:16:15Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+    "severity": 3,
+    "start": "2026-12-10T20:28:15Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 282,
+    "delay_s": 294,
     "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828780032000",
-    "length_m": 4376.8745905088,
+    "length_m": 4647.4795672021,
     "roads": [
      "I-287 N"
     ],
