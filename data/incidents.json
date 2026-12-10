@@ -15,31 +15,29 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 336,
-    "description": "Stopped traffic",
-    "from": "Pleasant Valley Way/Exit 7 (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25723193964080000",
-    "length_m": 2073.5635782789,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T19:44:45Z",
-    "to": "Mount Pleasant Ave/Exit 9 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 162,
-    "description": "Backed up traffic",
+    "delay_s": 108,
+    "description": "Slow traffic",
     "from": "NJ-24/Exit 37 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 2585.3807006517,
+    "length_m": 3143.8691391571,
     "roads": [
      "I-287 N"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-10T21:19:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
+    "to": "I-80/Exit 41 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 105,
+    "description": "Slow traffic",
+    "from": "Grove St (Claremont Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714538188021000",
+    "length_m": 589.6450172663,
+    "roads": [],
+    "severity": 1,
+    "start": "2026-12-10T23:36:45Z",
+    "to": "NJ-23/Pompton Ave (Claremont Ave)"
    }
   ],
   "label": "Montclair commute"
@@ -65,32 +63,6 @@
     "severity": 4,
     "start": "2026-12-10T17:19:15Z",
     "to": "Countrywood Dr"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Countrywood Dr",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 162.7872358045,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-10T16:48:15Z",
-    "to": "Apple Tree Ln"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 138,
-    "description": "Slow traffic",
-    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599152010002",
-    "length_m": 384.3315938965,
-    "roads": [
-     "US-202 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T23:36:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
