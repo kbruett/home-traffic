@@ -1,47 +1,6 @@
 {
  "commute-montclair": {
-  "items": [
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "exit [4A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25685683424044000",
-    "length_m": 471.7280852362,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-08-11T16:01:30Z",
-    "to": "exit [4A]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 395,
-    "description": "Stopped traffic",
-    "from": "I-80 (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674141940040000",
-    "length_m": 2278.3021162605,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T14:09:45Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   },
-   {
-    "category": "Lane closed",
-    "delay_s": 0,
-    "description": "Right lane closed",
-    "from": "New Rd/Exit 1 (I-280)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25685683540056000",
-    "length_m": 1270.5679582468,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 0,
-    "start": "2026-12-10T12:30:15Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   }
-  ],
+  "items": [],
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
@@ -53,7 +12,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 141,
+    "description": "Backed up traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716020000",
+    "length_m": 262.034,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T16:03:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   }
+  ],
   "label": "Near home"
  }
 }
