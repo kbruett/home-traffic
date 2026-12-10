@@ -19,7 +19,7 @@
     "description": "Closed",
     "from": "Apple Tree Ln",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943340022000",
-    "length_m": 210.9320532714,
+    "length_m": 210.932,
     "roads": [],
     "severity": 4,
     "start": "2026-12-10T17:19:15Z",
@@ -36,20 +36,6 @@
     "severity": 4,
     "start": "2026-12-10T16:48:15Z",
     "to": "Apple Tree Ln"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 189,
-    "description": "Backed up traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716020001",
-    "length_m": 511.277,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T18:40:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
