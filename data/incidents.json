@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 680,
+    "delay_s": 795,
     "description": "Stopped traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674141940040000",
-    "length_m": 3621.0598873093,
+    "length_m": 4121.1155763285,
     "roads": [
      "I-280 E"
     ],
@@ -29,11 +29,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 397,
+    "delay_s": 459,
     "description": "Stopped traffic",
     "from": "New Edwards Rd (Ridgedale Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25677027164012000",
-    "length_m": 1273.0982657219,
+    "length_m": 1659.9788792922,
     "roads": [
      "County Hwy-632"
     ],
