@@ -12,6 +12,20 @@
     "severity": 4,
     "start": "2026-08-11T16:01:30Z",
     "to": "exit [4A]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 30,
+    "description": "Slow traffic",
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683540008003",
+    "length_m": 1232.4159235396,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-10T11:54:15Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
