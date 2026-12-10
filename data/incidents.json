@@ -31,11 +31,23 @@
     "description": "Closed",
     "from": "Countrywood Dr",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25653943412022000",
-    "length_m": 162.787,
+    "length_m": 162.7872358045,
     "roads": [],
     "severity": 4,
     "start": "2026-12-09T17:13:45Z",
     "to": "Apple Tree Ln"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 208,
+    "description": "Stopped traffic",
+    "from": "Early St",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828408014000",
+    "length_m": 184.409,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-10T02:00:45Z",
+    "to": "Washington St"
    }
   ],
   "label": "Near home"
