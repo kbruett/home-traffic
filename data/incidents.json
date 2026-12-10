@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 303,
+    "delay_s": 832,
     "description": "Stopped traffic",
     "from": "exit [39A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714260027000",
-    "length_m": 619.4493397486,
+    "length_m": 662.1566494593,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T13:45:45Z",
@@ -27,11 +27,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 139,
+    "delay_s": 361,
     "description": "Stopped traffic",
     "from": "NJ-10 exit [39]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714276027000",
-    "length_m": 264.3325964407,
+    "length_m": 377.0387245434,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T13:42:15Z",
@@ -39,11 +39,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 363,
+    "delay_s": 570,
     "description": "Stopped traffic",
     "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714288019003",
-    "length_m": 779.8950250231,
+    "length_m": 963.6348435165,
     "roads": [
      "NJ-10"
     ],
@@ -53,7 +53,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 353,
+    "delay_s": 346,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
@@ -65,25 +65,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 144,
+    "delay_s": 185,
     "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012002",
-    "length_m": 747.2290136321,
+    "from": "Miller Rd/Cooper Rd (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25642401748011000",
+    "length_m": 2120.18,
     "roads": [
-     "County Hwy-650"
+     "NJ-10"
     ],
     "severity": 2,
-    "start": "2026-12-10T13:42:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+    "start": "2026-12-10T13:47:45Z",
+    "to": "Dryden Way (NJ-10)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 149,
+    "delay_s": 169,
     "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
+    "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600256008000",
-    "length_m": 2574.943191006,
+    "length_m": 2705.5501932016,
     "roads": [
      "I-80 W"
     ],
@@ -93,11 +93,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 185,
+    "delay_s": 132,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25679912600064000",
-    "length_m": 4498.6764078969,
+    "length_m": 2517.5413169302,
     "roads": [
      "I-280 E"
     ],
@@ -120,58 +120,17 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 282,
-    "description": "Stopped traffic",
-    "from": "Speedwell Ave",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713852030000",
-    "length_m": 396.1780986106,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T13:24:45Z",
-    "to": "Martin Luther King Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 144,
+    "delay_s": 185,
     "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057724012002",
-    "length_m": 747.2290136321,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T13:42:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 140,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653942936018001",
-    "length_m": 511.732,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T12:54:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 178,
-    "description": "Slow traffic",
     "from": "Miller Rd/Cooper Rd (NJ-10)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25642401748011000",
-    "length_m": 2312.6379697494,
+    "length_m": 2120.18,
     "roads": [
      "NJ-10"
     ],
-    "severity": 1,
-    "start": "2026-12-10T13:30:45Z",
-    "to": "US-202/Littleton Rd (NJ-10)"
+    "severity": 2,
+    "start": "2026-12-10T13:47:45Z",
+    "to": "Dryden Way (NJ-10)"
    }
   ],
   "label": "Near home"
