@@ -3,11 +3,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 1180,
+    "delay_s": 1119,
     "description": "Stopped traffic",
     "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25636631020011001",
-    "length_m": 3974.3990800141,
+    "length_m": 4003.0124253392,
     "roads": [
      "NJ-10"
     ],
@@ -17,11 +17,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 61,
+    "delay_s": 45,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
-    "length_m": 52.4816098938,
+    "length_m": 52.4816,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T21:48:15Z",
@@ -29,11 +29,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 408,
+    "delay_s": 572,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
-    "length_m": 1193.8075025649,
+    "length_m": 1530.7456926304,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -44,11 +44,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 396,
+    "delay_s": 343,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796044000",
-    "length_m": 873.610875646,
+    "length_m": 745.5176333426,
     "roads": [
      "County Hwy-650"
     ],
@@ -58,7 +58,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 133,
+    "delay_s": 141,
     "description": "Stopped traffic",
     "from": "State Route 10",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252019000",
@@ -70,7 +70,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 285,
+    "delay_s": 242,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
@@ -82,21 +82,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 33,
-    "description": "Stopped traffic",
-    "from": "I-287 exit [43]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600244016000",
-    "length_m": 197.3286216672,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:52:15Z",
-    "to": "I-287 exit [43]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 175,
+    "delay_s": 170,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600244033000",
@@ -108,11 +94,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 95,
+    "delay_s": 170,
     "description": "Stopped traffic",
     "from": "exit [47A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
-    "length_m": 656.4901149727,
+    "length_m": 924.4839808827,
     "roads": [
      "I-280 E"
     ],
@@ -122,68 +108,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 203,
+    "delay_s": 157,
     "description": "Stopped traffic",
-    "from": "CR-636/Lakeside Ave (Bloomfield Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767164043000",
-    "length_m": 519.2419793432,
-    "roads": [
-     "County Hwy-506"
-    ],
+    "from": "Grove St (Claremont Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714538188021000",
+    "length_m": 416.9947797202,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-10T21:43:45Z",
-    "to": "NJ-23/Pompton Ave (Bloomfield Ave)"
+    "start": "2026-12-10T22:03:15Z",
+    "to": "NJ-23/Pompton Ave (Claremont Ave)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 144,
+    "delay_s": 574,
     "description": "Backed up traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684026001",
-    "length_m": 568.762,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:55:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 502,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave/Exit 35 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943596032001",
-    "length_m": 6147.3947195127,
+    "from": "Morris Ave/Exit 36 (I-287)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
+    "length_m": 7332.8671263701,
     "roads": [
      "I-287 N"
     ],
     "severity": 2,
     "start": "2026-12-10T21:19:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
+    "to": "I-80/Exit 41 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Backed up traffic",
-    "from": "New Rd (US-46) exit [1]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485720008000",
-    "length_m": 786.1319989554,
-    "roads": [
-     "I-280 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:43:15Z",
-    "to": "US-202 exit [42A-B]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 48,
+    "delay_s": 96,
     "description": "Backed up traffic",
     "from": "New Rd/Exit 1 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485736024000",
-    "length_m": 690.9441540453,
+    "length_m": 1080.5664676565,
     "roads": [
      "I-280 W"
     ],
@@ -193,23 +148,39 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 229,
+    "delay_s": 122,
     "description": "Backed up traffic",
-    "from": "I-280 (New Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25671256700012000",
-    "length_m": 1040.990668564,
-    "roads": [],
+    "from": "CR-631/Central Ave (Bloomfield Ave/CR-506)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694340104019000",
+    "length_m": 406.9294427973,
+    "roads": [
+     "County Hwy-506"
+    ],
     "severity": 2,
-    "start": "2026-12-10T21:54:15Z",
-    "to": "US-46/Old Bloomfield Ave (New Rd)"
+    "start": "2026-12-10T22:02:15Z",
+    "to": "CR-527/Roseland Ave (Bloomfield Ave/CR-506)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
+    "delay_s": 161,
     "description": "Backed up traffic",
-    "from": "NJ-23/Pompton Ave (Bloomfield Ave)",
+    "from": "CR-527/Mountain Ave (Bloomfield Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705881840019000",
+    "length_m": 655.4709638062,
+    "roads": [
+     "County Hwy-506"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T21:56:45Z",
+    "to": "CR-636/Lakeside Ave (Bloomfield Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 116,
+    "description": "Backed up traffic",
+    "from": "CR-636/Lakeside Ave (Bloomfield Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705881912019000",
-    "length_m": 649.0867285749,
+    "length_m": 475.761526458,
     "roads": [
      "County Hwy-506"
     ],
@@ -219,11 +190,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 257,
+    "delay_s": 312,
     "description": "Backed up traffic",
     "from": "I-280 (Prospect Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767144075000",
-    "length_m": 1209.4923342857,
+    "length_m": 1602.7743379719,
     "roads": [
      "County Hwy-577"
     ],
@@ -233,25 +204,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 28,
-    "description": "Heavy traffic",
-    "from": "NJ-10/Exit 39 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 1761.2651456958,
+    "delay_s": 131,
+    "description": "Backed up traffic",
+    "from": "Bradford Ave (Pompton Ave/NJ-23)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767344051000",
+    "length_m": 452.902969446,
     "roads": [
-     "I-287 N"
+     "NJ-23"
     ],
-    "severity": 1,
-    "start": "2026-12-10T21:54:45Z",
-    "to": "I-80/Exit 41 (I-287)"
+    "severity": 2,
+    "start": "2026-12-10T21:59:15Z",
+    "to": "Bloomfield Ave (Pompton Ave/NJ-23)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 146,
+    "delay_s": 107,
     "description": "Slow traffic",
     "from": "I-280/US-46 (I-80 Exp)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943844016000",
-    "length_m": 3037.6197411919,
+    "length_m": 2471.7025105313,
     "roads": [
      "I-80 W"
     ],
@@ -261,43 +232,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 115,
+    "delay_s": 210,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714780248000",
-    "length_m": 2574.943191006,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T19:47:45Z",
-    "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 24,
-    "description": "Slow traffic",
-    "from": "Beverwyck Rd/Exit 45 (I-80)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714784024000",
-    "length_m": 925.4668219209,
+    "length_m": 4110.5355569275,
     "roads": [
      "I-80 W"
     ],
     "severity": 1,
     "start": "2026-12-10T19:47:45Z",
     "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 24,
-    "description": "Slow traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
-    "length_m": 702.3609650381,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-10T21:29:45Z",
-    "to": "Essex Fwy"
    }
   ],
   "label": "Montclair commute"
@@ -338,11 +283,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 1180,
+    "delay_s": 1119,
     "description": "Stopped traffic",
     "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25636631020011001",
-    "length_m": 3974.3990800141,
+    "length_m": 4003.0124253392,
     "roads": [
      "NJ-10"
     ],
@@ -352,7 +297,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 61,
+    "delay_s": 45,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
@@ -364,11 +309,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 408,
+    "delay_s": 572,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444026000",
-    "length_m": 1193.8075025649,
+    "length_m": 1530.7456926304,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -379,11 +324,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 396,
+    "delay_s": 343,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796044000",
-    "length_m": 873.610875646,
+    "length_m": 745.5176333426,
     "roads": [
      "County Hwy-650"
     ],
@@ -393,19 +338,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 152,
+    "delay_s": 227,
     "description": "Stopped traffic",
-    "from": "Western Ave",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828192046000",
-    "length_m": 536.773,
+    "from": "Abbett Ave (Martin Luther King Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828348021000",
+    "length_m": 512.2237076716,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-10T21:55:15Z",
-    "to": "Mendham Rd"
+    "start": "2026-12-10T22:04:45Z",
+    "to": "CR-650/E Hanover Ave (Martin Luther King Ave)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 164,
+    "delay_s": 323,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828596030000",
+    "length_m": 770.0912218857,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-10T21:56:45Z",
+    "to": "Speedwell Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 150,
+    "description": "Stopped traffic",
+    "from": "US-202/Speedwell Ave (Spring St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713724020000",
+    "length_m": 230.1236778454,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-10T22:05:15Z",
+    "to": "Morris St (Spring St)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 211,
     "description": "Stopped traffic",
     "from": "Spring St / Center St",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713760014000",
@@ -417,7 +386,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 369,
+    "delay_s": 320,
     "description": "Stopped traffic",
     "from": "Morris St (Spring St)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713796028000",
@@ -429,11 +398,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 79,
+    "delay_s": 68,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713928013000",
-    "length_m": 60.5409678161,
+    "length_m": 60.541,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T21:34:45Z",
@@ -441,75 +410,45 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 218,
-    "description": "Stopped traffic",
-    "from": "Ridgedale Ave (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714080012002",
-    "length_m": 601.7550821997,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:39:45Z",
-    "to": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 144,
+    "delay_s": 574,
     "description": "Backed up traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684026001",
-    "length_m": 568.761890078,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:55:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 502,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave/Exit 35 (I-287)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943596032001",
-    "length_m": 6147.3947195127,
+    "from": "Morris Ave/Exit 36 (I-287)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
+    "length_m": 7332.8671263701,
     "roads": [
      "I-287 N"
     ],
     "severity": 2,
     "start": "2026-12-10T21:19:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
+    "to": "I-80/Exit 41 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 134,
+    "delay_s": 159,
     "description": "Backed up traffic",
-    "from": "Spring St (Morris St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599180020000",
-    "length_m": 477.7224869989,
+    "from": "Whippany Rd/Lindsley Dr (Columbia Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599228012000",
+    "length_m": 388.6802784331,
     "roads": [
      "County Hwy-510"
     ],
     "severity": 2,
-    "start": "2026-12-10T21:53:45Z",
+    "start": "2026-12-10T22:00:45Z",
     "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 114,
+    "delay_s": 119,
     "description": "Slow traffic",
-    "from": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713948010000",
-    "length_m": 507.6648865947,
+    "from": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713764020001",
+    "length_m": 508.9706742774,
     "roads": [
-     "US-202 S",
-     "US-202 N"
+     "County Hwy-510"
     ],
     "severity": 1,
-    "start": "2026-12-10T21:54:45Z",
-    "to": "Hanover Ave (Speedwell Ave/US-202)"
+    "start": "2026-12-10T22:06:15Z",
+    "to": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)"
    }
   ],
   "label": "Near home"
