@@ -15,25 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 50,
-    "description": "Stopped traffic",
-    "from": "exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
-    "length_m": 357.909089717,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T14:32:45Z",
-    "to": "Edwards Rd exit [1]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 876,
+    "delay_s": 680,
     "description": "Stopped traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674141940040000",
-    "length_m": 3431.4122668857,
+    "length_m": 3621.0598873093,
     "roads": [
      "I-280 E"
     ],
@@ -43,15 +29,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 36,
-    "description": "Slow traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
-    "length_m": 702.3609650381,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-10T14:35:45Z",
-    "to": "Essex Fwy"
+    "delay_s": 397,
+    "description": "Stopped traffic",
+    "from": "New Edwards Rd (Ridgedale Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25677027164012000",
+    "length_m": 1273.0982657219,
+    "roads": [
+     "County Hwy-632"
+    ],
+    "severity": 3,
+    "start": "2026-12-10T14:43:15Z",
+    "to": "Eagle Rock Ave (Ridgedale Ave)"
    },
    {
     "category": "Lane closed",
