@@ -2,6 +2,18 @@
  "commute-montclair": {
   "items": [
    {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "exit [4A]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25685683424044000",
+    "length_m": 471.7280852362,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-08-11T16:01:30Z",
+    "to": "exit [4A]"
+   },
+   {
     "category": "Traffic jam",
     "delay_s": 913,
     "description": "Stopped traffic",
@@ -44,20 +56,6 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 461,
-    "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796044000",
-    "length_m": 933.739,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T20:40:45Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
     "delay_s": 194,
     "description": "Stopped traffic",
     "from": "State Route 10",
@@ -70,81 +68,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 489,
+    "delay_s": 215,
     "description": "Stopped traffic",
-    "from": "I-280 W",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
-    "length_m": 884.4313585845,
+    "from": "Cedar Knolls Rd (S Jefferson Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714252021003",
+    "length_m": 500.8272443366,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-10T21:02:15Z",
-    "to": "I-80 W"
+    "start": "2026-12-10T20:42:15Z",
+    "to": "NJ-10 (Jefferson Rd)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 303,
+    "delay_s": 367,
     "description": "Stopped traffic",
-    "from": "US Highway 46",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600244033000",
-    "length_m": 409.3062609487,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T21:48:45Z",
-    "to": "Parsippany-Troy Hills"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 120,
-    "description": "Stopped traffic",
-    "from": "I-280 exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
-    "length_m": 702.3609650381,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T22:09:15Z",
-    "to": "Essex Fwy"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 90,
-    "description": "Stopped traffic",
-    "from": "exit [47A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
-    "length_m": 656.4901149727,
+    "from": "Ridgedale Ave (East Hanover) (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370628027002",
+    "length_m": 1651.4324089982,
     "roads": [
-     "I-280 E"
+     "NJ-10"
     ],
     "severity": 3,
-    "start": "2026-12-10T21:28:15Z",
-    "to": "Edwards Rd exit [1]"
+    "start": "2026-12-10T20:57:45Z",
+    "to": "Whippany Rd (NJ-10)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 170,
+    "delay_s": 190,
     "description": "Stopped traffic",
-    "from": "CR-527/Mountain Ave (Bloomfield Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705881840019000",
-    "length_m": 435.8175206996,
+    "from": "NJ-10/Mount Pleasant Ave (Mount Pleasant Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714537792027003",
+    "length_m": 667.0983579572,
     "roads": [
-     "County Hwy-506"
+     "County Hwy-577"
     ],
     "severity": 3,
-    "start": "2026-12-10T21:56:45Z",
-    "to": "CR-636/Lakeside Ave (Bloomfield Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 159,
-    "description": "Stopped traffic",
-    "from": "CR-636/Lakeside Ave (Bloomfield Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705881912019000",
-    "length_m": 441.5740108206,
-    "roads": [
-     "County Hwy-506"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T21:55:45Z",
-    "to": "CR-637/Fairview Ave (Bloomfield Ave)"
+    "start": "2026-12-10T21:41:15Z",
+    "to": "Bloomfield Ave (Prospect Ave)"
    },
    {
     "category": "Traffic jam",
@@ -162,100 +122,59 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 287,
+    "delay_s": 158,
     "description": "Backed up traffic",
-    "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714784024000",
-    "length_m": 4236.1537848638,
+    "from": "River Rd (Eagle Rock Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25688568872012000",
+    "length_m": 937.7471554353,
     "roads": [
-     "I-80 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T19:47:45Z",
-    "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 249,
-    "description": "Backed up traffic",
-    "from": "I-280 (New Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25671256700012000",
-    "length_m": 1040.990668564,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-10T21:54:15Z",
-    "to": "US-46/Old Bloomfield Ave (New Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 150,
-    "description": "Backed up traffic",
-    "from": "Bloomfield Ave (Pine Brook) (US-46)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674142140049000",
-    "length_m": 876.0524180349,
-    "roads": [
-     "US-46 W"
+     "County Hwy-611"
     ],
     "severity": 2,
     "start": "2026-12-10T22:15:15Z",
-    "to": "Chapin Rd/Hook Mountain Rd (US-46)"
+    "to": "Eisenhower Pkwy (Eagle Rock Ave)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 191,
+    "delay_s": 253,
     "description": "Backed up traffic",
-    "from": "Harrison Ave (Roseland Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694340064012002",
-    "length_m": 590.4244048146,
+    "from": "River Rd (NJ-10)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25694339368075000",
+    "length_m": 1813.0940395867,
     "roads": [
-     "County Hwy-506",
-     "County Hwy-527"
+     "NJ-10"
     ],
     "severity": 2,
-    "start": "2026-12-10T22:06:45Z",
-    "to": "Bloomfield Ave (Caldwell) (North) (Mountain Ave)"
+    "start": "2026-12-10T21:58:15Z",
+    "to": "Eisenhower Pkwy (W Mt Pleasant Ave/NJ-10)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 111,
-    "description": "Backed up traffic",
-    "from": "Bradford Ave (Pompton Ave/NJ-23)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708767344051000",
-    "length_m": 452.902969446,
-    "roads": [
-     "NJ-23"
-    ],
-    "severity": 2,
-    "start": "2026-12-10T21:59:15Z",
-    "to": "Bloomfield Ave (Pompton Ave/NJ-23)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 112,
+    "delay_s": 56,
     "description": "Slow traffic",
-    "from": "I-280/US-46 (I-80 Exp)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943844016000",
-    "length_m": 2745.1969031677,
+    "from": "Livingston Ave/Exit 5B (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25685683612016001",
+    "length_m": 1446.0400216385,
     "roads": [
-     "I-80 W"
+     "I-280 W"
     ],
     "severity": 1,
-    "start": "2026-12-10T20:51:47Z",
-    "to": "I-80/Smith Rd (I-80 Exp)"
+    "start": "2026-12-10T22:12:15Z",
+    "to": "New Rd/Exit 1 (I-280)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 154,
+    "delay_s": 90,
     "description": "Slow traffic",
-    "from": "Beverly Rd (Passaic Ave/CR-613)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25682798392012000",
-    "length_m": 779.0214833446,
+    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25708766880024001",
+    "length_m": 3220.8979718425,
     "roads": [
-     "County Hwy-613"
+     "I-280 E"
     ],
     "severity": 1,
-    "start": "2026-12-10T22:15:15Z",
-    "to": "Bloomfield Ave (Passaic Ave/CR-613)"
+    "start": "2026-12-10T22:10:15Z",
+    "to": "Pleasant Valley Way/Exit 7 (I-280)"
    }
   ],
   "label": "Montclair commute"
