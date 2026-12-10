@@ -15,29 +15,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 108,
+    "delay_s": 33,
     "description": "Slow traffic",
     "from": "NJ-24/Exit 37 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25653943452016000",
-    "length_m": 3143.8691391571,
+    "length_m": 788.3581094799,
     "roads": [
      "I-287 N"
     ],
     "severity": 1,
     "start": "2026-12-10T21:19:15Z",
-    "to": "I-80/Exit 41 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 105,
-    "description": "Slow traffic",
-    "from": "Grove St (Claremont Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25714538188021000",
-    "length_m": 589.6450172663,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-10T23:36:45Z",
-    "to": "NJ-23/Pompton Ave (Claremont Ave)"
+    "to": "NJ-10/Exit 39 (I-287)"
    }
   ],
   "label": "Montclair commute"
@@ -63,6 +51,21 @@
     "severity": 4,
     "start": "2026-12-10T17:19:15Z",
     "to": "Countrywood Dr"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 123,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713872010001",
+    "length_m": 346.897,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-10T23:52:15Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
