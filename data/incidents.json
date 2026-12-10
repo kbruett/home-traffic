@@ -15,29 +15,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 50,
     "description": "Stopped traffic",
-    "from": "exit [39A]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714260027000",
-    "length_m": 619.449,
-    "roads": [],
+    "from": "exit [47A]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485664008003",
+    "length_m": 357.909089717,
+    "roads": [
+     "I-280 E"
+    ],
     "severity": 3,
-    "start": "2026-12-10T13:45:45Z",
-    "to": "State Route 10"
+    "start": "2026-12-10T14:32:45Z",
+    "to": "Edwards Rd exit [1]"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 687,
+    "delay_s": 876,
     "description": "Stopped traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674141940040000",
-    "length_m": 3189.9625543948,
+    "length_m": 3431.4122668857,
     "roads": [
      "I-280 E"
     ],
     "severity": 3,
     "start": "2026-12-10T14:09:45Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 36,
+    "description": "Slow traffic",
+    "from": "I-280 exit [47A]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665485648056000",
+    "length_m": 702.3609650381,
+    "roads": [],
+    "severity": 1,
+    "start": "2026-12-10T14:35:45Z",
+    "to": "Essex Fwy"
    },
    {
     "category": "Lane closed",
