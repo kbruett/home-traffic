@@ -15,17 +15,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 159,
-    "description": "Slow traffic",
+    "delay_s": 162,
+    "description": "Stopped traffic",
+    "from": "I-280 W",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600240008000",
+    "length_m": 884.4313585845,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-10T12:18:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 174,
+    "description": "Backed up traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25679912600016000",
-    "length_m": 3573.094911718,
+    "length_m": 2155.40111747,
     "roads": [
      "I-280 E"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-10T12:08:45Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 53,
+    "description": "Slow traffic",
+    "from": "US-46/Exit 47 (I-80)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600256008000",
+    "length_m": 1705.6254773511,
+    "roads": [
+     "I-80 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-10T12:19:45Z",
+    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Montclair commute"
@@ -42,11 +68,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 108,
+    "delay_s": 130,
     "description": "Backed up traffic",
     "from": "exit [37]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599488081000",
-    "length_m": 1117.31,
+    "length_m": 1117.3077206131,
     "roads": [],
     "severity": 2,
     "start": "2026-12-10T12:12:15Z",
