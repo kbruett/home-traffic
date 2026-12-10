@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 562,
+    "delay_s": 141,
     "description": "Stopped traffic",
     "from": "exit [39A]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714260027000",
-    "length_m": 662.1566494593,
+    "length_m": 619.449,
     "roads": [],
     "severity": 3,
     "start": "2026-12-10T13:45:45Z",
@@ -27,69 +27,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 200,
-    "description": "Stopped traffic",
-    "from": "NJ-10 exit [39]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714276027000",
-    "length_m": 377.0387245434,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-10T13:42:15Z",
-    "to": "State Route 10"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 196,
-    "description": "Stopped traffic",
-    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714288019003",
-    "length_m": 679.8914817986,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 3,
-    "start": "2026-12-10T13:39:45Z",
-    "to": "Jefferson Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 182,
+    "delay_s": 687,
     "description": "Stopped traffic",
     "from": "I-80 (I-280)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674141940040000",
-    "length_m": 1462.784190578,
+    "length_m": 3189.9625543948,
     "roads": [
      "I-280 E"
     ],
     "severity": 3,
     "start": "2026-12-10T14:09:45Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 30,
-    "description": "Slow traffic",
-    "from": "I-280 W",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659714776024000",
-    "length_m": 591.6977727493,
-    "roads": [],
-    "severity": 1,
-    "start": "2026-12-10T13:19:15Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 32,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662600256008000",
-    "length_m": 1211.115254947,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-10T12:19:45Z",
-    "to": "Beverwyck Rd/Exit 45 (I-80)"
    },
    {
     "category": "Lane closed",
