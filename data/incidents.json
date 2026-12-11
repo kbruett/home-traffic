@@ -4,7 +4,361 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Bordentown Ave (Ernston Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25835722032020000",
+    "length_m": 384.2415123905,
+    "roads": [
+     "County Hwy-673"
+    ],
+    "severity": 4,
+    "start": "2026-12-11T16:05:45Z",
+    "to": "US-9/Ernston Rd (Ernston Rd)"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "US Highway 9",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25835722080020000",
+    "length_m": 196.5381302381,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-11T19:46:15Z",
+    "to": "Ernston Rd"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Gondek Dr (Ernston Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25838607576004000",
+    "length_m": 90.8170303565,
+    "roads": [
+     "County Hwy-673"
+    ],
+    "severity": 4,
+    "start": "2026-12-11T17:58:15Z",
+    "to": "US-9 (Ernston Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 229,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796028001",
+    "length_m": 482.53360516,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T19:57:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 118,
+    "description": "Stopped traffic",
+    "from": "NJ-27/Saint Georges Ave (W Inman Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25775129480060000",
+    "length_m": 463.9707280301,
+    "roads": [
+     "County Hwy-602"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T19:42:45Z",
+    "to": "Wood Ave (Inman Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 120,
+    "description": "Stopped traffic",
+    "from": "CR-501/King Georges Post Rd (New Brunswick Ave)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25809753932028000",
+    "length_m": 360.3090996026,
+    "roads": [
+     "County Hwy-616"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T20:01:45Z",
+    "to": "NJ-440 (New Brunswick Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 65,
+    "description": "Stopped traffic",
+    "from": "US Highway 9",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836752004000",
+    "length_m": 120.2756818709,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T20:01:45Z",
+    "to": "Bordentown Ave / Kenneth Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 74,
+    "description": "Stopped traffic",
+    "from": "US Highway 9",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25844378136014000",
+    "length_m": 117.3146098402,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T20:05:45Z",
+    "to": "Perrine Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 129,
+    "description": "Stopped traffic",
+    "from": "Old Water Works Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25844378152062000",
+    "length_m": 255.3468018412,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T20:05:45Z",
+    "to": "US Highway 9"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 113,
+    "description": "Stopped traffic",
+    "from": "Cottrell Rd (Old Bridge Matawan Rd/CR-516)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25853034060028000",
+    "length_m": 491.864536561,
+    "roads": [
+     "County Hwy-516"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T19:44:15Z",
+    "to": "NJ-18 (Englishtown Rd/CR-516)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 273,
+    "description": "Stopped traffic",
+    "from": "CR-3/Tennent Rd (NJ-18)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25861690204067000",
+    "length_m": 1790.7442527941,
+    "roads": [
+     "NJ-18",
+     "NJ-18 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T19:53:45Z",
+    "to": "Leon Ave (NJ-18)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 99,
+    "description": "Backed up traffic",
+    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370356001000",
+    "length_m": 1097.8057677411,
+    "roads": [
+     "NJ-24 W"
+    ],
+    "severity": 2,
+    "start": "2026-12-11T18:29:45Z",
+    "to": "I-287 (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 58,
+    "description": "Backed up traffic",
+    "from": "exit [136]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25763588300020000",
+    "length_m": 241.6609582822,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-11T20:07:15Z",
+    "to": "exit [136]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 329,
+    "description": "Backed up traffic",
+    "from": "Bordentown Ave (US-9)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25844378192026005",
+    "length_m": 3049.3009081379,
+    "roads": [
+     "US-9 S"
+    ],
+    "severity": 2,
+    "start": "2026-12-11T19:08:15Z",
+    "to": "Perrine Rd (US-9)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 203,
+    "description": "Backed up traffic",
+    "from": "Perrine Rd (US-9)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25853034168010000",
+    "length_m": 1628.7542997985,
+    "roads": [
+     "US-9 S"
+    ],
+    "severity": 2,
+    "start": "2026-12-11T19:36:45Z",
+    "to": "CR-516 (US-9)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 73,
+    "description": "Slow traffic",
+    "from": "Summit Ave/Exit 8 (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880624073000",
+    "length_m": 1892.9285427448,
+    "roads": [
+     "NJ-24 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T19:23:45Z",
+    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 126,
+    "description": "Slow traffic",
+    "from": "Summit Ave/Exit 8 (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25726078272009000",
+    "length_m": 2165.6534352673,
+    "roads": [
+     "NJ-24 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T19:18:15Z",
+    "to": "I-78 (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 243,
+    "description": "Slow traffic",
+    "from": "Lyons Ave/Exit 143 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25749162096009002",
+    "length_m": 4299.5005906287,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T19:48:15Z",
+    "to": "Exit 138 (Garden State Pkwy)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 371,
+    "description": "Slow traffic",
+    "from": "I-78/Exit 142 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25749162300449000",
+    "length_m": 5617.890793286,
+    "roads": [
+     "Garden State Pkwy N"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T18:35:45Z",
+    "to": "I-280/Exit 145 (Garden State Pkwy)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 42,
+    "description": "Slow traffic",
+    "from": "Exit 138 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25752046972033001",
+    "length_m": 1193.5944044218,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T19:48:15Z",
+    "to": "NJ-28/Exit 137 (Garden State Pkwy)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 111,
+    "description": "Slow traffic",
+    "from": "Central Ave/Brant Ave/Exit 135 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25766473824009000",
+    "length_m": 2662.5490103264,
+    "roads": [
+     "Garden State Pkwy N"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T19:59:45Z",
+    "to": "NJ-28/Exit 137 (Garden State Pkwy)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 32,
+    "description": "Slow traffic",
+    "from": "Centennial Ave/Exit 136 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25769359096009000",
+    "length_m": 969.7420741196,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T20:05:15Z",
+    "to": "Central Ave/Brant Ave/Exit 135 (Garden State Pkwy)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 30,
+    "description": "Slow traffic",
+    "from": "New Brunswick Ave (NJ-440)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25809753852049000",
+    "length_m": 988.3550542807,
+    "roads": [
+     "NJ-440 S"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T19:25:15Z",
+    "to": "US-9/Garden State Pkwy (NJ-440)"
+   },
+   {
+    "category": "Crash",
+    "delay_s": 0,
+    "description": "Accident",
+    "from": "Centennial Ave/Exit 136 (Garden State Pkwy)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25766473824113000",
+    "length_m": 1364.440740319,
+    "roads": [
+     "Garden State Pkwy N"
+    ],
+    "severity": 0,
+    "start": "2026-12-11T20:02:15Z",
+    "to": "NJ-28/Exit 137 (Garden State Pkwy)"
+   },
+   {
+    "category": "Crash",
+    "delay_s": 0,
+    "description": "Accident",
+    "from": "Clark",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25769359040015001",
+    "length_m": 105.7530467093,
+    "roads": [],
+    "severity": 0,
+    "start": "2026-12-11T19:44:45Z",
+    "to": "Clark"
+   },
+   {
+    "category": "Dangerous conditions",
+    "delay_s": 0,
+    "description": "Obstruction on the road",
+    "from": "Ernston Rd (US-9)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25838607536002002",
+    "length_m": 15.7002892083,
+    "roads": [
+     "US-9 S"
+    ],
+    "severity": 0,
+    "start": "2026-12-11T17:05:15Z",
+    "to": "Perrine Rd (US-9)"
+   }
+  ],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
@@ -39,7 +393,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 60,
+    "delay_s": 103,
     "description": "Stopped traffic",
     "from": "State Route 10",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003002",
@@ -51,7 +405,21 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 149,
+    "delay_s": 229,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796028001",
+    "length_m": 482.53360516,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T19:57:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 152,
     "description": "Stopped traffic",
     "from": "South St / Pine St",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599260014002",
@@ -63,44 +431,44 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 124,
+    "delay_s": 201,
     "description": "Backed up traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796028001",
-    "length_m": 464.6808272346,
+    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484652012000",
+    "length_m": 887.3994312301,
     "roads": [
-     "County Hwy-650"
+     "County Hwy-510"
     ],
     "severity": 2,
-    "start": "2026-12-11T19:57:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+    "start": "2026-12-11T20:06:15Z",
+    "to": "I-287 (Lafayette Ave/Morris St)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 133,
-    "description": "Backed up traffic",
+    "delay_s": 109,
+    "description": "Slow traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713872018000",
-    "length_m": 473.843,
+    "length_m": 432.089,
     "roads": [
      "US-202 S",
      "US-202 N"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-11T19:42:45Z",
     "to": "Spring St (Speedwell Ave/US-202)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 166,
-    "description": "Backed up traffic",
+    "delay_s": 114,
+    "description": "Slow traffic",
     "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192019001",
-    "length_m": 590.2891252554,
+    "length_m": 554.505967019,
     "roads": [
      "NJ-124"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-11T19:35:45Z",
     "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
