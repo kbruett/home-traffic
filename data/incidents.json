@@ -7,11 +7,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 41,
+    "delay_s": 222,
+    "description": "Stopped traffic",
+    "from": "Cherbar Ct",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25778014924015000",
+    "length_m": 513.915415458,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T12:41:45Z",
+    "to": "Harrow Dr"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 134,
     "description": "Slow traffic",
     "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25700109600057000",
-    "length_m": 1298.301349381,
+    "length_m": 2301.9121529361,
     "roads": [
      "NJ-24 E"
     ],
@@ -21,17 +33,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 57,
+    "delay_s": 122,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880620097000",
-    "length_m": 1726.8358461705,
+    "length_m": 2042.2837133793,
     "roads": [
      "NJ-24 W"
     ],
     "severity": 1,
     "start": "2026-12-11T12:28:15Z",
     "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 58,
+    "description": "Slow traffic",
+    "from": "Vauxhall Rd/Exit 50 (I-78)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25734734744017000",
+    "length_m": 1449.0548399261,
+    "roads": [
+     "I-78 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T12:42:15Z",
+    "to": "NJ-24/Exit 48 (I-78)"
    }
   ],
   "label": "Old Bridge commute"
@@ -41,7 +67,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 152,
+    "description": "Stopped traffic",
+    "from": "Mount Kemble Ave",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192014000",
+    "length_m": 270.526,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T12:46:15Z",
+    "to": "Perry St"
+   }
+  ],
   "label": "Near home"
  }
 }
