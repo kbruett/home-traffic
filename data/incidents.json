@@ -7,19 +7,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 270,
-    "description": "Stopped traffic",
-    "from": "State Route 440",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25815524804034000",
-    "length_m": 429.962756388,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T14:04:45Z",
-    "to": "US Highway 9 N"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 269,
+    "delay_s": 174,
     "description": "Stopped traffic",
     "from": "Bordentown Ave (Ernston Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25835722032012002",
