@@ -7,17 +7,31 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 37,
+    "delay_s": 41,
     "description": "Slow traffic",
     "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370356033000",
-    "length_m": 685.5464270646,
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25700109600057000",
+    "length_m": 1298.301349381,
+    "roads": [
+     "NJ-24 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T12:36:45Z",
+    "to": "NJ-124/Exit 7 (NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 57,
+    "description": "Slow traffic",
+    "from": "Summit Ave/Exit 8 (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880620097000",
+    "length_m": 1726.8358461705,
     "roads": [
      "NJ-24 W"
     ],
     "severity": 1,
-    "start": "2026-12-11T12:26:45Z",
-    "to": "I-287 (NJ-24)"
+    "start": "2026-12-11T12:28:15Z",
+    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    }
   ],
   "label": "Old Bridge commute"
