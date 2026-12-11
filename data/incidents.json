@@ -4,7 +4,22 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 54,
+    "description": "Slow traffic",
+    "from": "I-287 (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25674141080025000",
+    "length_m": 1660.2437770136,
+    "roads": [
+     "NJ-24 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T12:15:15Z",
+    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
+   }
+  ],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
