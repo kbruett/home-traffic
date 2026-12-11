@@ -4,22 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 274,
-    "description": "Backed up traffic",
-    "from": "CR-501/Amboy Ave (US-1)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25795326692018002",
-    "length_m": 2336.5527959102,
-    "roads": [
-     "US-1 N"
-    ],
-    "severity": 2,
-    "start": "2026-12-11T10:27:45Z",
-    "to": "Green St (US-1)"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
