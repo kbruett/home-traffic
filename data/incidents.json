@@ -7,23 +7,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 229,
-    "description": "Stopped traffic",
-    "from": "exit [139B]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25752047132028000",
-    "length_m": 396.2443830904,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T13:55:45Z",
-    "to": "Chestnut St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 259,
+    "delay_s": 337,
     "description": "Stopped traffic",
     "from": "State Route 440",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25815524804034000",
-    "length_m": 429.962756388,
+    "length_m": 557.9998014025,
     "roads": [],
     "severity": 3,
     "start": "2026-12-11T14:04:45Z",
@@ -31,17 +19,29 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 243,
+    "delay_s": 239,
     "description": "Stopped traffic",
     "from": "Bordentown Ave (Ernston Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25835722032012002",
-    "length_m": 517.641756691,
+    "length_m": 451.1432060092,
     "roads": [
      "County Hwy-673"
     ],
     "severity": 3,
     "start": "2026-12-11T14:16:45Z",
     "to": "US-9/Ernston Rd (Ernston Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 50,
+    "description": "Backed up traffic",
+    "from": "Eugene Blvd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836892012000",
+    "length_m": 101.9551601914,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-11T14:54:15Z",
+    "to": "US Highway 9"
    }
   ],
   "label": "Old Bridge commute"
@@ -51,20 +51,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 50,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003000",
-    "length_m": 43.6063,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T14:44:45Z",
-    "to": "Littleton Rd"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
