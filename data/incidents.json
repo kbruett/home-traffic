@@ -7,19 +7,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 106,
-    "description": "Stopped traffic",
-    "from": "exit [50B]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25743391168028000",
-    "length_m": 268.0885871546,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T13:52:15Z",
-    "to": "exit [50B]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 165,
+    "delay_s": 185,
     "description": "Stopped traffic",
     "from": "exit [139B]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25752047132028000",
@@ -31,7 +19,19 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 71,
+    "delay_s": 302,
+    "description": "Stopped traffic",
+    "from": "State Route 440",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25815524804034000",
+    "length_m": 429.962756388,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T14:04:45Z",
+    "to": "US Highway 9 N"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 73,
     "description": "Stopped traffic",
     "from": "US Highway 9",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836744012000",
@@ -40,34 +40,6 @@
     "severity": 3,
     "start": "2026-12-11T13:44:15Z",
     "to": "Bordentown Ave / Kenneth Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 177,
-    "description": "Backed up traffic",
-    "from": "Stuyvesant Ave (Vauxhall Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25743391196036000",
-    "length_m": 625.7915540676,
-    "roads": [
-     "County Hwy-630"
-    ],
-    "severity": 2,
-    "start": "2026-12-11T13:49:15Z",
-    "to": "NJ-124/Springfield Ave (Vauxhall Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 65,
-    "description": "Slow traffic",
-    "from": "NJ-124/Exit 7 (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880620065000",
-    "length_m": 1405.8073955011,
-    "roads": [
-     "NJ-24 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-11T13:28:45Z",
-    "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    }
   ],
   "label": "Old Bridge commute"
