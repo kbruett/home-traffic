@@ -7,11 +7,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 337,
+    "delay_s": 306,
     "description": "Stopped traffic",
     "from": "State Route 440",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25815524804034000",
-    "length_m": 557.9998014025,
+    "length_m": 429.962756388,
     "roads": [],
     "severity": 3,
     "start": "2026-12-11T14:04:45Z",
@@ -19,7 +19,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 239,
+    "delay_s": 256,
     "description": "Stopped traffic",
     "from": "Bordentown Ave (Ernston Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25835722032012002",
@@ -32,16 +32,18 @@
     "to": "US-9/Ernston Rd (Ernston Rd)"
    },
    {
-    "category": "Traffic jam",
-    "delay_s": 50,
-    "description": "Backed up traffic",
-    "from": "Eugene Blvd",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836892012000",
-    "length_m": 101.9551601914,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-11T14:54:15Z",
-    "to": "US Highway 9"
+    "category": "Lane closed",
+    "delay_s": 0,
+    "description": "Right lane closed",
+    "from": "NJ-35/Chevalier Ave (US-9)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25809753884042000",
+    "length_m": 535.6683296668,
+    "roads": [
+     "US-9 N"
+    ],
+    "severity": 0,
+    "start": "2026-12-11T15:04:15Z",
+    "to": "NJ-440 (US-9)"
    }
   ],
   "label": "Old Bridge commute"
