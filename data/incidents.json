@@ -7,65 +7,39 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 208,
-    "description": "Stopped traffic",
-    "from": "NJ-27/Saint Georges Ave (W Inman Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25775129480028001",
-    "length_m": 472.7697847068,
-    "roads": [
-     "County Hwy-602"
-    ],
-    "severity": 3,
-    "start": "2026-12-11T13:00:45Z",
-    "to": "Wood Ave (Inman Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 141,
+    "delay_s": 182,
     "description": "Backed up traffic",
-    "from": "Cherbar Ct",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25778014924015000",
-    "length_m": 600.8077026269,
-    "roads": [],
+    "from": "Stuyvesant Ave (Vauxhall Rd)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25737620240020000",
+    "length_m": 602.4933168777,
+    "roads": [
+     "County Hwy-630"
+    ],
     "severity": 2,
-    "start": "2026-12-11T12:41:45Z",
-    "to": "Harrow Dr"
+    "start": "2026-12-11T13:07:15Z",
+    "to": "NJ-124/Springfield Ave (Vauxhall Rd)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 30,
+    "delay_s": 31,
     "description": "Slow traffic",
-    "from": "Whippany Rd/Exit 1A (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25682797352065000",
-    "length_m": 1142.689387385,
+    "from": "I-287 (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25668370136009000",
+    "length_m": 865.3952129644,
     "roads": [
      "NJ-24 E"
     ],
     "severity": 1,
-    "start": "2026-12-11T12:36:45Z",
-    "to": "NJ-124/Exit 7 (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 70,
-    "description": "Slow traffic",
-    "from": "Summit Ave/Exit 8 (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880620097000",
-    "length_m": 1726.8358461705,
-    "roads": [
-     "NJ-24 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-11T12:28:15Z",
+    "start": "2026-12-11T13:09:15Z",
     "to": "Columbia Tpke/Exit 2B-2A (NJ-24)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 86,
+    "delay_s": 68,
     "description": "Slow traffic",
     "from": "Vauxhall Rd/Exit 50 (I-78)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25734734744017000",
-    "length_m": 1778.0016431259,
+    "length_m": 1866.8437824626,
     "roads": [
      "I-78 W"
     ],
@@ -81,34 +55,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 137,
-    "description": "Stopped traffic",
-    "from": "Mills St",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828372022000",
-    "length_m": 215.96,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T13:01:15Z",
-    "to": "Speedwell Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 148,
-    "description": "Slow traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716020000",
-    "length_m": 461.5689148609,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-11T13:00:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
