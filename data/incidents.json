@@ -7,7 +7,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 245,
+    "delay_s": 229,
     "description": "Stopped traffic",
     "from": "exit [139B]",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25752047132028000",
@@ -19,7 +19,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 438,
+    "delay_s": 259,
     "description": "Stopped traffic",
     "from": "State Route 440",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25815524804034000",
@@ -31,15 +31,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 388,
-    "description": "Backed up traffic",
-    "from": "Washington Rd (Ernston Rd)",
+    "delay_s": 243,
+    "description": "Stopped traffic",
+    "from": "Bordentown Ave (Ernston Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25835722032012002",
-    "length_m": 1621.3647335764,
+    "length_m": 517.641756691,
     "roads": [
      "County Hwy-673"
     ],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-11T14:16:45Z",
     "to": "US-9/Ernston Rd (Ernston Rd)"
    }
@@ -51,7 +51,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 50,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003000",
+    "length_m": 43.6063,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T14:44:45Z",
+    "to": "Littleton Rd"
+   }
+  ],
   "label": "Near home"
  }
 }
