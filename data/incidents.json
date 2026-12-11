@@ -12,20 +12,7 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 128,
-    "description": "Stopped traffic",
-    "from": "Morris St (Elm St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599220014000",
-    "length_m": 140.429,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T02:13:15Z",
-    "to": "NJ-124/South St (Elm St)"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
