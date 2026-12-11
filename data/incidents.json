@@ -7,11 +7,61 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 68,
+    "delay_s": 117,
+    "description": "Stopped traffic",
+    "from": "exit [50B]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25743391168028000",
+    "length_m": 268.0885871546,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T13:38:45Z",
+    "to": "exit [50B]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 82,
+    "description": "Stopped traffic",
+    "from": "US Highway 9",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836744012000",
+    "length_m": 120.2756818709,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-11T13:44:15Z",
+    "to": "Bordentown Ave / Kenneth Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 45,
+    "description": "Backed up traffic",
+    "from": "exit [125]",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25824180744009000",
+    "length_m": 183.8337474912,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 2,
+    "start": "2026-12-11T13:44:45Z",
+    "to": "exit [124]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 56,
+    "description": "Backed up traffic",
+    "from": "Eugene Blvd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836892012000",
+    "length_m": 101.9551601914,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-11T13:45:15Z",
+    "to": "US Highway 9"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 88,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880620065000",
-    "length_m": 1627.2343170345,
+    "length_m": 1892.9285427448,
     "roads": [
      "NJ-24 W"
     ],
@@ -21,7 +71,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 137,
+    "delay_s": 128,
     "description": "Slow traffic",
     "from": "Stuyvesant Ave (Vauxhall Rd)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25737620240020000",
