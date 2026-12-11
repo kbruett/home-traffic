@@ -39,43 +39,58 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 167,
-    "description": "Backed up traffic",
-    "from": "Mills St",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828372030000",
-    "length_m": 588.037,
+    "delay_s": 199,
+    "description": "Stopped traffic",
+    "from": "Colles Ave",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599156022000",
+    "length_m": 155.9736631396,
     "roads": [],
-    "severity": 2,
-    "start": "2026-12-11T19:25:45Z",
-    "to": "Speedwell Ave"
+    "severity": 3,
+    "start": "2026-12-11T19:46:15Z",
+    "to": "Macculloch Ave"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 127,
+    "delay_s": 169,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713872018000",
+    "length_m": 473.843,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 2,
+    "start": "2026-12-11T19:42:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 165,
+    "description": "Backed up traffic",
+    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484652012001",
+    "length_m": 571.1529211593,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-12-11T19:39:45Z",
+    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 126,
     "description": "Slow traffic",
     "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192019001",
-    "length_m": 766.2936548761,
+    "length_m": 590.2891252554,
     "roads": [
      "NJ-124"
     ],
     "severity": 1,
     "start": "2026-12-11T19:35:45Z",
     "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 142,
-    "description": "Slow traffic",
-    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484652012001",
-    "length_m": 887.3994312301,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-11T19:33:45Z",
-    "to": "I-287 (Lafayette Ave/Morris St)"
    }
   ],
   "label": "Near home"
