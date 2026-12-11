@@ -39,17 +39,18 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 171,
+    "delay_s": 132,
     "description": "Backed up traffic",
-    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599180028000",
-    "length_m": 498.645,
+    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599152010000",
+    "length_m": 362.498,
     "roads": [
-     "County Hwy-510"
+     "US-202 S",
+     "US-202 N"
     ],
     "severity": 2,
-    "start": "2026-12-11T18:16:15Z",
-    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
+    "start": "2026-12-11T18:23:15Z",
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
    }
   ],
   "label": "Near home"
