@@ -7,33 +7,21 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 165,
-    "description": "Stopped traffic",
-    "from": "exit [50B]",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25743391168028000",
-    "length_m": 268.0885871546,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-11T12:53:45Z",
-    "to": "exit [50B]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 167,
+    "delay_s": 208,
     "description": "Stopped traffic",
     "from": "NJ-27/Saint Georges Ave (W Inman Ave)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25775129480028001",
-    "length_m": 542.2082856515,
+    "length_m": 472.7697847068,
     "roads": [
      "County Hwy-602"
     ],
     "severity": 3,
-    "start": "2026-12-11T12:50:15Z",
+    "start": "2026-12-11T13:00:45Z",
     "to": "Wood Ave (Inman Ave)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 142,
+    "delay_s": 141,
     "description": "Backed up traffic",
     "from": "Cherbar Ct",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25778014924015000",
@@ -45,11 +33,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 93,
+    "delay_s": 30,
     "description": "Slow traffic",
     "from": "Whippany Rd/Exit 1A (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25682797352065000",
-    "length_m": 2745.2179308834,
+    "length_m": 1142.689387385,
     "roads": [
      "NJ-24 E"
     ],
@@ -59,7 +47,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 105,
+    "delay_s": 70,
     "description": "Slow traffic",
     "from": "Summit Ave/Exit 8 (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880620097000",
@@ -73,11 +61,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 62,
+    "delay_s": 86,
     "description": "Slow traffic",
     "from": "Vauxhall Rd/Exit 50 (I-78)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25734734744017000",
-    "length_m": 1551.8049362473,
+    "length_m": 1778.0016431259,
     "roads": [
      "I-78 W"
     ],
@@ -96,15 +84,29 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 111,
-    "description": "Backed up traffic",
-    "from": "Evergreen Pl",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599312023000",
-    "length_m": 260.335,
+    "delay_s": 137,
+    "description": "Stopped traffic",
+    "from": "Mills St",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828372022000",
+    "length_m": 215.96,
     "roads": [],
-    "severity": 2,
-    "start": "2026-12-11T12:51:45Z",
-    "to": "Ridgedale Ave / Evergreen Pl"
+    "severity": 3,
+    "start": "2026-12-11T13:01:15Z",
+    "to": "Speedwell Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 148,
+    "description": "Slow traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716020000",
+    "length_m": 461.5689148609,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 1,
+    "start": "2026-12-11T13:00:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
