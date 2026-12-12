@@ -47,57 +47,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 550,
-    "description": "Stopped traffic",
-    "from": "Columbia Tpke/Exit 2B-2A (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25705880420017000",
-    "length_m": 3599.9747216994,
-    "roads": [
-     "NJ-24 E"
-    ],
-    "severity": 3,
-    "start": "2026-12-11T23:54:45Z",
-    "to": "NJ-124/Exit 7 (NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 268,
-    "description": "Stopped traffic",
+    "delay_s": 239,
+    "description": "Backed up traffic",
     "from": "Chestnut St (Stuyvesant Ave)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25754932580060000",
-    "length_m": 669.5638861404,
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25754932572020000",
+    "length_m": 1033.9283391093,
     "roads": [
      "County Hwy-619"
     ],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-12T00:20:45Z",
     "to": "Galloping Hill Rd/Delaware Ave (Chestnut St)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 73,
-    "description": "Stopped traffic",
-    "from": "US Highway 9",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25832836752004000",
-    "length_m": 120.2756818709,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-12T00:33:15Z",
-    "to": "Bordentown Ave / Kenneth Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 108,
-    "description": "Slow traffic",
-    "from": "US-22/NJ-82/Exit 140 (Garden State Pkwy)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25754932308009000",
-    "length_m": 2748.5569513703,
-    "roads": [
-     "Garden State Pkwy S"
-    ],
-    "severity": 1,
-    "start": "2026-12-11T23:31:15Z",
-    "to": "NJ-28/Exit 137 (Garden State Pkwy)"
    },
    {
     "category": "Lane closed",
@@ -138,11 +98,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 289,
+    "delay_s": 356,
     "description": "Stopped traffic",
     "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599160010000",
-    "length_m": 182.4266648956,
+    "length_m": 240.8766136986,
     "roads": [
      "US-202 N"
     ],
@@ -152,57 +112,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 172,
-    "description": "Backed up traffic",
+    "delay_s": 159,
+    "description": "Stopped traffic",
+    "from": "Dumont Pl",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599224014003",
+    "length_m": 162.0306076782,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T00:38:45Z",
+    "to": "South St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 175,
+    "description": "Stopped traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264059000",
+    "length_m": 453.8922386613,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 3,
+    "start": "2026-12-11T23:06:15Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 107,
+    "description": "Slow traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828240044000",
-    "length_m": 312.6927892716,
+    "length_m": 393.032,
     "roads": [
      "County Hwy-510"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-12T00:18:15Z",
     "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 129,
-    "description": "Backed up traffic",
-    "from": "Miller St",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713688020000",
-    "length_m": 494.4,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-12T00:21:45Z",
-    "to": "Washington St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 162,
-    "description": "Backed up traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192035000",
-    "length_m": 436.004690818,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-12T00:23:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 260,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264059000",
-    "length_m": 814.4034233631,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-11T23:06:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
