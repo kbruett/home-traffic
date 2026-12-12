@@ -15,20 +15,20 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 150,
+    "delay_s": 65,
     "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
-    "length_m": 52.4816098938,
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287280003000",
+    "length_m": 43.6063153467,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-12T22:21:15Z",
+    "start": "2026-12-12T22:35:15Z",
     "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 100,
-    "description": "Backed up traffic",
+    "delay_s": 240,
+    "description": "Stopped traffic",
     "from": "NJ-10 (Tabor Rd/NJ-53)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172416027000",
     "length_m": 296.054957736,
@@ -36,37 +36,35 @@
      "Alex DeCroce Memorial Hwy",
      "NJ-53"
     ],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-12T22:14:45Z",
     "to": "US-202/Littleton Rd (Tabor Rd/NJ-53)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 201,
+    "delay_s": 104,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T22:21:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 289,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019002",
-    "length_m": 742.1322680388,
+    "length_m": 844.6510054622,
     "roads": [
      "NJ-124"
     ],
     "severity": 2,
     "start": "2026-12-12T22:21:15Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 114,
-    "description": "Slow traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716028004",
-    "length_m": 393.032,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 1,
-    "start": "2026-12-12T22:04:15Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
