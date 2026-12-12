@@ -15,11 +15,35 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 397,
+    "delay_s": 123,
+    "description": "Stopped traffic",
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287028019000",
+    "length_m": 299.6696797086,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T20:27:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 61,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T20:20:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 572,
     "description": "Stopped traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828924008001",
-    "length_m": 3306.2035346686,
+    "length_m": 3786.847388737,
     "roads": [
      "I-287 N"
     ],
@@ -29,7 +53,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 154,
+    "delay_s": 143,
     "description": "Stopped traffic",
     "from": "Maple Ave",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599156014000",
@@ -41,7 +65,35 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 193,
+    "delay_s": 335,
+    "description": "Stopped traffic",
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192019000",
+    "length_m": 766.2936548761,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 3,
+    "start": "2026-12-12T20:09:45Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 294,
+    "description": "Stopped traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264035001",
+    "length_m": 742.1322680388,
+    "roads": [
+     "NJ-124"
+    ],
+    "severity": 3,
+    "start": "2026-12-12T20:12:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 205,
     "description": "Backed up traffic",
     "from": "Washington Valley Rd (NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716028001",
@@ -52,34 +104,6 @@
     "severity": 2,
     "start": "2026-12-12T20:02:45Z",
     "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 207,
-    "description": "Backed up traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192019000",
-    "length_m": 766.2936548761,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-12T20:09:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 231,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264035001",
-    "length_m": 773.920072286,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-12T20:12:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
