@@ -15,11 +15,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 292,
+    "delay_s": 236,
     "description": "Stopped traffic",
-    "from": "Lafayette Ave / Morris St",
+    "from": "State Route 10",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287060003000",
+    "length_m": 118.8456922989,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T18:04:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 126,
+    "description": "Stopped traffic",
+    "from": "King Pl",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599224014000",
-    "length_m": 212.407,
+    "length_m": 135.7090640775,
     "roads": [],
     "severity": 3,
     "start": "2026-12-12T17:49:15Z",
@@ -28,6 +40,20 @@
    {
     "category": "Traffic jam",
     "delay_s": 130,
+    "description": "Backed up traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828240036000",
+    "length_m": 262.034,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-12-12T18:04:45Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 145,
     "description": "Backed up traffic",
     "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192011003",
@@ -41,11 +67,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 268,
+    "delay_s": 219,
     "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019001",
-    "length_m": 901.257230132,
+    "length_m": 708.4472222118,
     "roads": [
      "NJ-124"
     ],
