@@ -15,29 +15,44 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 75,
+    "delay_s": 153,
     "description": "Stopped traffic",
-    "from": "Morris St",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599200014000",
-    "length_m": 78.6901,
-    "roads": [],
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796036000",
+    "length_m": 454.7067136481,
+    "roads": [
+     "County Hwy-650"
+    ],
     "severity": 3,
-    "start": "2026-12-12T16:55:15Z",
-    "to": "Hill St"
+    "start": "2026-12-12T17:04:15Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 166,
-    "description": "Slow traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019001",
-    "length_m": 926.8501103693,
+    "delay_s": 201,
+    "description": "Stopped traffic",
+    "from": "Atno Ave",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713840022000",
+    "length_m": 259.706,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T17:00:15Z",
+    "to": "Speedwell Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 123,
+    "description": "Backed up traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684018000",
+    "length_m": 665.883024143,
     "roads": [
-     "NJ-124"
+     "US-202 S",
+     "US-202 N"
     ],
-    "severity": 1,
-    "start": "2026-12-12T16:53:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "severity": 2,
+    "start": "2026-12-12T17:05:45Z",
+    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
    }
   ],
   "label": "Near home"
