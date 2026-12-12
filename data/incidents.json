@@ -19,25 +19,11 @@
     "description": "Stopped traffic",
     "from": "Littleton Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287120011002",
-    "length_m": 260.7866540418,
+    "length_m": 260.787,
     "roads": [],
     "severity": 3,
     "start": "2026-12-12T18:15:45Z",
     "to": "State Route 10"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 142,
-    "description": "Backed up traffic",
-    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484652028000",
-    "length_m": 579.794,
-    "roads": [
-     "County Hwy-510"
-    ],
-    "severity": 2,
-    "start": "2026-12-12T18:09:45Z",
-    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
    }
   ],
   "label": "Near home"
