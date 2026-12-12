@@ -15,25 +15,52 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 582,
+    "delay_s": 53,
     "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011001",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-12T21:08:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 181,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444034000",
+    "length_m": 608.2708895659,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-12T21:10:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 235,
+    "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828924008001",
-    "length_m": 4032.8531373072,
+    "length_m": 3476.221701642,
     "roads": [
      "I-287 N"
     ],
-    "severity": 3,
+    "severity": 2,
     "start": "2026-12-12T19:51:45Z",
     "to": "Parsippany Rd/Exit 40 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 148,
+    "delay_s": 135,
     "description": "Backed up traffic",
     "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599152010000",
-    "length_m": 172.61,
+    "length_m": 207.938,
     "roads": [
      "US-202 N"
     ],
