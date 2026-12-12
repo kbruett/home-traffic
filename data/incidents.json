@@ -15,15 +15,31 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 93,
+    "delay_s": 126,
     "description": "Stopped traffic",
-    "from": "Littleton Rd",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287120011002",
-    "length_m": 260.787,
-    "roads": [],
+    "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599156018000",
+    "length_m": 114.1597262018,
+    "roads": [
+     "US-202 N"
+    ],
     "severity": 3,
-    "start": "2026-12-12T18:15:45Z",
-    "to": "State Route 10"
+    "start": "2026-12-12T18:32:45Z",
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 151,
+    "description": "Backed up traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713716028000",
+    "length_m": 380.358,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 2,
+    "start": "2026-12-12T18:33:15Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
    }
   ],
   "label": "Near home"
