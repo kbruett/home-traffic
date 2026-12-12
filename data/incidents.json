@@ -15,7 +15,7 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 56,
+    "delay_s": 89,
     "description": "Stopped traffic",
     "from": "Tabor Rd",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
@@ -27,11 +27,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 166,
+    "delay_s": 144,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172440010000",
-    "length_m": 379.7616271503,
+    "length_m": 333.0446557087,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -42,11 +42,26 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 154,
+    "delay_s": 193,
+    "description": "Stopped traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684018000",
+    "length_m": 747.8771677787,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-12T17:16:45Z",
+    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 166,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057796036000",
-    "length_m": 390.7707452635,
+    "length_m": 440.5294551031,
     "roads": [
      "County Hwy-650"
     ],
@@ -56,18 +71,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 197,
-    "description": "Backed up traffic",
-    "from": "Spring St (Speedwell Ave/US-202)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25651057684018000",
-    "length_m": 923.4780967709,
+    "delay_s": 245,
+    "description": "Stopped traffic",
+    "from": "NJ-124/Madison Ave (South St/NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019001",
+    "length_m": 768.1614324083,
     "roads": [
-     "US-202 S",
-     "US-202 N"
+     "NJ-124"
     ],
-    "severity": 2,
-    "start": "2026-12-12T17:16:45Z",
-    "to": "NJ-53/Tabor Rd/Elizabeth Ct (Littleton Rd/US-202)"
+    "severity": 3,
+    "start": "2026-12-12T17:13:15Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    },
    {
     "category": "Traffic jam",
@@ -83,17 +97,32 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 180,
+    "delay_s": 205,
     "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019001",
-    "length_m": 783.6246292428,
+    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192011003",
+    "length_m": 766.2936548761,
     "roads": [
      "NJ-124"
     ],
     "severity": 2,
-    "start": "2026-12-12T17:13:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "start": "2026-12-12T17:19:45Z",
+    "to": "NJ-124/Madison Ave (South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 96,
+    "description": "Slow traffic",
+    "from": "Hanover Ave (Speedwell Ave/US-202)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25659713876026000",
+    "length_m": 346.8974702714,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-12T17:20:45Z",
+    "to": "Spring St (Speedwell Ave/US-202)"
    }
   ],
   "label": "Near home"
