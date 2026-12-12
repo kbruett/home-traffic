@@ -4,76 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Bordentown Ave (Ernston Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25835722032020000",
-    "length_m": 384.2415123905,
-    "roads": [
-     "County Hwy-673"
-    ],
-    "severity": 4,
-    "start": "2026-12-11T16:05:45Z",
-    "to": "US-9/Ernston Rd (Ernston Rd)"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "US Highway 9",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25835722080020000",
-    "length_m": 347.3253531212,
-    "roads": [],
-    "severity": 4,
-    "start": "2026-12-11T19:46:15Z",
-    "to": "Ernston Rd"
-   },
-   {
-    "category": "Road closed",
-    "delay_s": 0,
-    "description": "Closed",
-    "from": "Gondek Dr (Ernston Rd)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25838607576004000",
-    "length_m": 90.8170303565,
-    "roads": [
-     "County Hwy-673"
-    ],
-    "severity": 4,
-    "start": "2026-12-11T17:58:15Z",
-    "to": "US-9 (Ernston Rd)"
-   },
-   {
-    "category": "Lane closed",
-    "delay_s": 0,
-    "description": "Lane closed",
-    "from": "Ernston Rd (US-9)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25838607536002002",
-    "length_m": 15.7002892083,
-    "roads": [
-     "US-9 S"
-    ],
-    "severity": 0,
-    "start": "2026-12-12T00:05:15Z",
-    "to": "Perrine Rd (US-9)"
-   },
-   {
-    "category": "Dangerous conditions",
-    "delay_s": 0,
-    "description": "Obstruction on the road",
-    "from": "Ernston Rd (US-9)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTR25838607536002003",
-    "length_m": 15.7002892083,
-    "roads": [
-     "US-9 S"
-    ],
-    "severity": 0,
-    "start": "2026-12-11T17:05:15Z",
-    "to": "Perrine Rd (US-9)"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
@@ -84,43 +15,17 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 193,
+    "delay_s": 299,
     "description": "Stopped traffic",
-    "from": "Dumont Pl",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599224014003",
-    "length_m": 162.0306076782,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-12T00:38:45Z",
-    "to": "South St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 258,
-    "description": "Stopped traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264059000",
-    "length_m": 453.8922386613,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 3,
-    "start": "2026-12-11T23:06:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 224,
-    "description": "Backed up traffic",
     "from": "Old Harter Rd (Mount Kemble Ave/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599160010000",
-    "length_m": 417.27,
+    "length_m": 388.899,
     "roads": [
      "US-202 N"
     ],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-12T00:06:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "to": "NJ-24/Washington St/Morris St/Park Pl (Market St/US-202)"
    }
   ],
   "label": "Near home"
