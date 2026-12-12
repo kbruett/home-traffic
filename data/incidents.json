@@ -15,69 +15,29 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 236,
+    "delay_s": 93,
     "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287060003000",
-    "length_m": 118.8456922989,
+    "from": "Littleton Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25645287120011002",
+    "length_m": 260.7866540418,
     "roads": [],
     "severity": 3,
-    "start": "2026-12-12T18:04:45Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-12T18:15:45Z",
+    "to": "State Route 10"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 126,
-    "description": "Stopped traffic",
-    "from": "King Pl",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599224014000",
-    "length_m": 135.7090640775,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-12T17:49:15Z",
-    "to": "South St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 130,
+    "delay_s": 142,
     "description": "Backed up traffic",
-    "from": "Washington Valley Rd (NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25656828240036000",
-    "length_m": 262.034,
+    "from": "US-202/NJ-24/Dumont Pl/E Park Pl (Morris St)",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25665484652028000",
+    "length_m": 579.794,
     "roads": [
      "County Hwy-510"
     ],
     "severity": 2,
-    "start": "2026-12-12T18:04:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 145,
-    "description": "Backed up traffic",
-    "from": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599192011003",
-    "length_m": 523.4957547423,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-12T17:19:45Z",
-    "to": "NJ-124/Madison Ave (South St/NJ-24)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 219,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019001",
-    "length_m": 708.4472222118,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2026-12-12T17:13:15Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+    "start": "2026-12-12T18:09:45Z",
+    "to": "Ridgedale Ave (Morristown) (Lafayette Ave/Morris St)"
    }
   ],
   "label": "Near home"
