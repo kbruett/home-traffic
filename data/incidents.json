@@ -15,11 +15,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 170,
+    "delay_s": 56,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-13T23:08:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 167,
     "description": "Stopped traffic",
     "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25648172444010001",
-    "length_m": 400.609,
+    "length_m": 351.7438506392,
     "roads": [
      "US-202 S",
      "US-202 N"
