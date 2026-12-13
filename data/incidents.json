@@ -15,15 +15,15 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 146,
-    "description": "Slow traffic",
+    "delay_s": 139,
+    "description": "Backed up traffic",
     "from": "NJ-124/Madison Ave (South St/NJ-24)",
     "id": "TTI-8c62f05e-3e73-4520-bbfa-839eb9d205d6-TTL25662599264019001",
-    "length_m": 716.986,
+    "length_m": 611.595,
     "roads": [
      "NJ-124"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-13T22:30:45Z",
     "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
