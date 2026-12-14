@@ -37,29 +37,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 69,
-    "description": "Stopped traffic",
-    "from": "exit [43A]",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25653943668008000",
-    "length_m": 513.5243613185,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-14T14:44:45Z",
-    "to": "I-287 S"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 486,
-    "description": "Stopped traffic",
+    "delay_s": 61,
+    "description": "Slow traffic",
     "from": "I-80/Exit 41 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828852008000",
-    "length_m": 3024.7207059427,
+    "length_m": 1882.3484053541,
     "roads": [
      "I-287 S"
     ],
-    "severity": 3,
+    "severity": 1,
     "start": "2026-12-14T14:28:15Z",
     "to": "NJ-10/Exit 39 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 28,
+    "description": "Heavy traffic",
+    "from": "Parsippany Rd/Exit 40 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828852008001",
+    "length_m": 2502.5208885875,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 1,
+    "start": "2026-12-14T14:58:15Z",
+    "to": "NJ-24/Exit 37 (I-287)"
    },
    {
     "category": "Crash",
