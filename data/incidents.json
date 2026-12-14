@@ -34,48 +34,6 @@
     "severity": 4,
     "start": "2026-07-20T13:15:32Z",
     "to": "I-80 (Squirrelwood Rd)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 61,
-    "description": "Slow traffic",
-    "from": "I-80/Exit 41 (I-287)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828852008000",
-    "length_m": 1882.3484053541,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 1,
-    "start": "2026-12-14T14:28:15Z",
-    "to": "NJ-10/Exit 39 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 28,
-    "description": "Heavy traffic",
-    "from": "Parsippany Rd/Exit 40 (I-287)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828852008001",
-    "length_m": 2502.5208885875,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 1,
-    "start": "2026-12-14T14:58:15Z",
-    "to": "NJ-24/Exit 37 (I-287)"
-   },
-   {
-    "category": "Crash",
-    "delay_s": 0,
-    "description": "Accident",
-    "from": "NJ-24/Exit 37 (I-287)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25656828780016001",
-    "length_m": 193.1364717302,
-    "roads": [
-     "I-287 N"
-    ],
-    "severity": 0,
-    "start": "2026-12-14T14:31:45Z",
-    "to": "NJ-10/Exit 39 (I-287)"
    }
   ],
   "label": "Paramus commute"
