@@ -12,7 +12,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 141,
+    "description": "Backed up traffic",
+    "from": "Early St",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828408022000",
+    "length_m": 350.554,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-14T19:23:45Z",
+    "to": "Washington St"
+   }
+  ],
   "label": "Near home"
  }
 }
