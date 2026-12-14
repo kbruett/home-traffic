@@ -39,7 +39,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Traffic jam",
+    "delay_s": 144,
+    "description": "Backed up traffic",
+    "from": "Sussex Ave",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828420030000",
+    "length_m": 538.88,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-14T12:48:15Z",
+    "to": "Early St"
+   }
+  ],
   "label": "Near home"
  }
 }
