@@ -8,15 +8,177 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Squirrelwood Rd exit [56B]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25691455640029000",
+    "length_m": 309.2803004376,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-07-20T13:15:32Z",
+    "to": "Squirrelwood Rd"
+   },
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "New St (Squirrelwood Rd)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25691455724021000",
+    "length_m": 220.1732184319,
+    "roads": [
+     "County Hwy-636"
+    ],
+    "severity": 4,
+    "start": "2026-07-20T13:15:32Z",
+    "to": "I-80 (Squirrelwood Rd)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 73,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T20:08:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 627,
+    "description": "Stopped traffic",
+    "from": "Farview Ave (NJ-17)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25697227528019000",
+    "length_m": 4692.0661980067,
+    "roads": [
+     "NJ-17"
+    ],
+    "severity": 3,
+    "start": "2026-12-14T19:51:15Z",
+    "to": "Ridgewood Ave (NJ-17)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 69,
+    "description": "Stopped traffic",
+    "from": "Crooks Ave (Lakeview Ave)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25702997612001000",
+    "length_m": 37.1225795614,
+    "roads": [
+     "County Hwy-648"
+    ],
+    "severity": 3,
+    "start": "2026-12-14T20:01:45Z",
+    "to": "I-80/Market St (Lakeview Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 276,
+    "description": "Stopped traffic",
+    "from": "NJ-4/Broadway (River Dr)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25705883012012000",
+    "length_m": 510.8484973349,
+    "roads": [
+     "County Hwy-507"
+    ],
+    "severity": 3,
+    "start": "2026-12-14T20:04:45Z",
+    "to": "I-80 (River Dr)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 165,
+    "description": "Stopped traffic",
+    "from": "exit [163]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25705883656019000",
+    "length_m": 771.6017668683,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T19:59:45Z",
+    "to": "State Route 17"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 124,
+    "description": "Backed up traffic",
+    "from": "New St / Reservoir Ave",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25691455760029000",
+    "length_m": 339.8995968054,
+    "roads": [
+     "County Hwy-638"
+    ],
+    "severity": 2,
+    "start": "2026-12-14T19:50:15Z",
+    "to": "Spruce St"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 434,
+    "description": "Backed up traffic",
+    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25702997584032000",
+    "length_m": 3989.3053687384,
+    "roads": [
+     "I-80 W",
+     "Bergen Passaic Expy W"
+    ],
+    "severity": 2,
+    "start": "2026-12-14T19:10:15Z",
+    "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 50,
+    "description": "Slow traffic",
+    "from": "NJ-24/Exit 37 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040005",
+    "length_m": 1298.3014360975,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-14T19:51:15Z",
+    "to": "Parsippany Rd/Exit 40 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 138,
+    "description": "Slow traffic",
+    "from": "Paramus Rd/Exit 160 (Garden State Pkwy)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768504073000",
+    "length_m": 2529.8827196922,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-14T19:35:45Z",
+    "to": "US-46/Exit 157 (Garden State Pkwy)"
+   }
+  ],
   "label": "Paramus commute"
  },
  "home": {
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 164,
-    "description": "Backed up traffic",
+    "delay_s": 73,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T20:08:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Rain",
+    "delay_s": 138,
+    "description": "Heavy rain",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713876018000",
     "length_m": 432.089,
