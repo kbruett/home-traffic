@@ -15,23 +15,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 200,
-    "description": "Stopped traffic",
-    "from": "Atno Ave",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828372022000",
-    "length_m": 275.065,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-14T19:31:15Z",
-    "to": "Speedwell Ave"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 156,
+    "delay_s": 164,
     "description": "Backed up traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713876018000",
-    "length_m": 511.7319702105,
+    "length_m": 432.089,
     "roads": [
      "US-202 S",
      "US-202 N"
