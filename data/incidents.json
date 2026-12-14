@@ -42,23 +42,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 136,
-    "description": "Stopped traffic",
-    "from": "Washington St",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828336022000",
-    "length_m": 166.145,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-14T12:55:15Z",
-    "to": "Early St"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 352,
+    "delay_s": 375,
     "description": "Stopped traffic",
     "from": "Mills St",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828372022000",
-    "length_m": 588.0368987822,
+    "length_m": 476.01,
     "roads": [],
     "severity": 3,
     "start": "2026-12-14T12:53:45Z",
@@ -66,21 +54,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 122,
-    "description": "Backed up traffic",
-    "from": "Ketch Rd/Koch Ave (Hanover Ave/CR-650)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057720004000",
-    "length_m": 503.4120423565,
-    "roads": [
-     "County Hwy-650"
-    ],
-    "severity": 2,
-    "start": "2026-12-14T12:50:15Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 102,
+    "delay_s": 101,
     "description": "Backed up traffic",
     "from": "Evergreen Pl",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662599312023000",
