@@ -37,7 +37,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 140,
+    "delay_s": 79,
     "description": "Stopped traffic",
     "from": "exit [48]",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25668371336020000",
@@ -46,39 +46,12 @@
     "severity": 3,
     "start": "2026-12-14T13:53:15Z",
     "to": "exit [48]"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 27,
-    "description": "Slow traffic",
-    "from": "I-280/Exit 47A (I-80)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714784016000",
-    "length_m": 938.3004993253,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-14T13:21:15Z",
-    "to": "I-287/Exit 43 (I-80)"
    }
   ],
   "label": "Paramus commute"
  },
  "home": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 313,
-    "description": "Stopped traffic",
-    "from": "Prospect St",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713840022000",
-    "length_m": 152.402,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-14T14:05:45Z",
-    "to": "Speedwell Ave"
-   }
-  ],
+  "items": [],
   "label": "Near home"
  }
 }
