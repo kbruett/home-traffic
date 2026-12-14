@@ -11,11 +11,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 490,
+    "delay_s": 64,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T23:27:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 466,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172444018000",
-    "length_m": 1174.1723030293,
+    "length_m": 1004.9289274533,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -26,25 +38,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 59,
-    "description": "Backed up traffic",
-    "from": "River Dr (US-46)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768204009002",
-    "length_m": 679.8279578401,
-    "roads": [
-     "US-46 W"
-    ],
-    "severity": 2,
-    "start": "2026-12-14T20:43:15Z",
-    "to": "Randolph Ave (US-46)"
+    "delay_s": 61,
+    "description": "Stopped traffic",
+    "from": "Lexington Ave",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768340009000",
+    "length_m": 70.1584397187,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T23:30:15Z",
+    "to": "US-46 W"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 33,
+    "delay_s": 25,
     "description": "Slow traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600244024000",
-    "length_m": 884.4313585845,
+    "length_m": 591.6977727493,
     "roads": [],
     "severity": 1,
     "start": "2026-12-14T23:19:15Z",
@@ -52,40 +62,39 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 237,
+    "delay_s": 88,
     "description": "Slow traffic",
-    "from": "I-80/NJ-23 (US-46)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25691455352009001",
-    "length_m": 3722.3490540005,
+    "from": "US-46/Exit 47 (I-80)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25668371772008000",
+    "length_m": 3053.7993885103,
     "roads": [
-     "US-46 E"
+     "I-80 W"
     ],
     "severity": 1,
-    "start": "2026-12-14T19:56:15Z",
-    "to": "Notch Rd/Old Rifle Camp Rd (US-46)"
+    "start": "2026-12-14T22:19:45Z",
+    "to": "I-287/Exit 43 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 327,
+    "delay_s": 46,
     "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 62 (I-80)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25700112128016000",
-    "length_m": 7580.0529535445,
+    "from": "NJ-20/McLean Blvd (US-46)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768204009002",
+    "length_m": 633.8527935812,
     "roads": [
-     "I-80 W",
-     "Bergen Passaic Expy W"
+     "US-46 W"
     ],
     "severity": 1,
-    "start": "2026-12-14T21:58:45Z",
-    "to": "Squirrelwood Rd/Exit 56 (I-80)"
+    "start": "2026-12-14T20:43:15Z",
+    "to": "Randolph Ave (US-46)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 361,
+    "delay_s": 121,
     "description": "Slow traffic",
-    "from": "NJ-17/Exit 163 (Garden State Pkwy)",
+    "from": "Hazel St/Exit 155 (Garden State Pkwy)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768376009000",
-    "length_m": 13470.8476716156,
+    "length_m": 5562.9776889436,
     "roads": [
      "Garden State Pkwy S"
     ],
@@ -95,11 +104,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 90,
+    "delay_s": 28,
+    "description": "Slow traffic",
+    "from": "Bergen Toll Plaza (Garden State Pkwy)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768652489000",
+    "length_m": 1527.3150329888,
+    "roads": [
+     "Garden State Pkwy S"
+    ],
+    "severity": 1,
+    "start": "2026-12-14T22:02:15Z",
+    "to": "US-46/Exit 157 (Garden State Pkwy)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 38,
     "description": "Heavy traffic",
     "from": "US-46/Exit 157 (Garden State Pkwy)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25711654056009000",
-    "length_m": 6572.9415487307,
+    "length_m": 3003.2888933438,
     "roads": [
      "Garden State Pkwy N"
     ],
@@ -114,11 +137,23 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 490,
+    "delay_s": 64,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T23:27:45Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 466,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172444018000",
-    "length_m": 1174.17,
+    "length_m": 1004.9289274533,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -126,20 +161,6 @@
     "severity": 3,
     "start": "2026-12-14T21:24:15Z",
     "to": "Hanover Ave (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 194,
-    "description": "Backed up traffic",
-    "from": "Dryden Way (NJ-10)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
-    "length_m": 1471.8794057009,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 2,
-    "start": "2026-12-14T20:42:45Z",
-    "to": "NJ-53/Tabor Rd (NJ-10)"
    }
   ],
   "label": "Near home"
