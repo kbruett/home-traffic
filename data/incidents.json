@@ -37,7 +37,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 285,
+    "delay_s": 124,
+    "description": "Stopped traffic",
+    "from": "NJ-10 exit [39]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714288019001",
+    "length_m": 377.0387245434,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T13:51:15Z",
+    "to": "State Route 10"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 354,
+    "description": "Stopped traffic",
+    "from": "exit [39A]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714296027000",
+    "length_m": 619.4493397486,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T13:58:15Z",
+    "to": "State Route 10"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 157,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600240008000",
@@ -49,7 +73,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 135,
+    "delay_s": 73,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248017000",
@@ -61,25 +85,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 156,
+    "delay_s": 112,
     "description": "Stopped traffic",
-    "from": "NJ-4/Broadway (Saddle River Rd)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25711654096028000",
-    "length_m": 608.6826127914,
-    "roads": [
-     "County Hwy-79"
-    ],
+    "from": "exit [48]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25668371336020000",
+    "length_m": 234.2339918676,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-14T13:48:45Z",
-    "to": "Pehle Ave (Saddle River Rd)"
+    "start": "2026-12-14T13:53:15Z",
+    "to": "exit [48]"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 140,
+    "delay_s": 72,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714784016000",
-    "length_m": 2338.3629389212,
+    "length_m": 1936.7459346657,
     "roads": [
      "I-80 W"
     ],
@@ -89,11 +111,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 74,
+    "delay_s": 32,
     "description": "Slow traffic",
-    "from": "Garden State Pkwy/Exit 62 (I-80)",
+    "from": "Market St/Exit 59 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25700112112024000",
-    "length_m": 1854.6221396555,
+    "length_m": 790.1558819024,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -101,6 +123,20 @@
     "severity": 1,
     "start": "2026-12-14T12:25:15Z",
     "to": "Madison Ave/Exit 58 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 78,
+    "description": "Slow traffic",
+    "from": "I-80/Exit 159 (Garden State Pkwy)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768724017000",
+    "length_m": 1987.7238770762,
+    "roads": [
+     "Garden State Pkwy N"
+    ],
+    "severity": 1,
+    "start": "2026-12-14T13:50:45Z",
+    "to": "NJ-4/Exit 161 (Garden State Pkwy)"
    }
   ],
   "label": "Paramus commute"
