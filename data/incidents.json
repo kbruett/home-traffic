@@ -37,15 +37,31 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 79,
-    "description": "Stopped traffic",
-    "from": "exit [48]",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25668371336020000",
-    "length_m": 234.2339918676,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-14T13:53:15Z",
-    "to": "exit [48]"
+    "delay_s": 42,
+    "description": "Slow traffic",
+    "from": "Parsippany Rd/Exit 40 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828852008000",
+    "length_m": 985.6909239027,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 1,
+    "start": "2026-12-14T14:28:15Z",
+    "to": "NJ-10/Exit 39 (I-287)"
+   },
+   {
+    "category": "Crash",
+    "delay_s": 0,
+    "description": "Accident",
+    "from": "Parsippany Rd/Exit 40 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25656828852096000",
+    "length_m": 1179.7849111783,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 0,
+    "start": "2026-12-14T14:23:45Z",
+    "to": "NJ-10/Exit 39 (I-287)"
    }
   ],
   "label": "Paramus commute"
