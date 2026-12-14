@@ -37,11 +37,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 290,
+    "delay_s": 69,
+    "description": "Stopped traffic",
+    "from": "exit [43A]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25653943668008000",
+    "length_m": 513.5243613185,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-14T14:44:45Z",
+    "to": "I-287 S"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 486,
     "description": "Stopped traffic",
     "from": "I-80/Exit 41 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828852008000",
-    "length_m": 2335.8843463449,
+    "length_m": 3024.7207059427,
     "roads": [
      "I-287 S"
     ],
