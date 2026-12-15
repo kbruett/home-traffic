@@ -8,36 +8,7 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [
-   {
-    "category": "Lane closed",
-    "delay_s": 0,
-    "description": "Hard shoulder closed",
-    "from": "Beverwyck Rd/Exit 45 (I-80 Exp)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25653943840032000",
-    "length_m": 403.6984219433,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 0,
-    "start": "2026-12-15T00:26:45Z",
-    "to": "I-80/Smith Rd (I-80 Exp)"
-   },
-   {
-    "category": "Lane closed",
-    "delay_s": 0,
-    "description": "Hard shoulder closed",
-    "from": "US-46/NJ-23/Exit 53 (I-80)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25677028184016001",
-    "length_m": 217.8605311264,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 0,
-    "start": "2026-12-15T00:26:45Z",
-    "to": "Two Bridges Rd/Exit 52 (I-80)"
-   }
-  ],
+  "items": [],
   "label": "Paramus commute"
  },
  "home": {
