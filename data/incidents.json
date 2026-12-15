@@ -24,6 +24,18 @@
     "severity": 4,
     "start": "2026-12-15T18:40:15Z",
     "to": "Emerson Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 195,
+    "description": "Backed up traffic",
+    "from": "Mills St",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713840022000",
+    "length_m": 489.8955562827,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-15T19:19:45Z",
+    "to": "Speedwell Ave"
    }
   ],
   "label": "Near home"
