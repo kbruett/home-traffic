@@ -12,7 +12,22 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Flooding",
+    "delay_s": 0,
+    "description": "Flooding",
+    "from": "NJ-124/Madison Ave/Exit 35 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25665484608016001",
+    "length_m": 185.488,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 0,
+    "start": "2026-12-15T02:37:45Z",
+    "to": "Morris Ave/Exit 36 (I-287)"
+   }
+  ],
   "label": "Near home"
  }
 }
