@@ -15,7 +15,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 441,
+    "delay_s": 383,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248024000",
@@ -27,7 +27,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 158,
+    "delay_s": 161,
     "description": "Stopped traffic",
     "from": "Bloomfield Ave (Prospect Ave)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714537860003000",
@@ -41,44 +41,30 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 237,
-    "description": "Backed up traffic",
+    "delay_s": 176,
+    "description": "Slow traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829308008000",
-    "length_m": 3164.6091200758,
+    "length_m": 3001.9302854943,
     "roads": [
      "I-80 W"
     ],
-    "severity": 2,
+    "severity": 1,
     "start": "2026-12-15T12:11:45Z",
     "to": "I-287/Exit 43 (I-80)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 24,
-    "description": "Slow traffic",
-    "from": "I-80/Exit 41 (I-287)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25653943812016000",
-    "length_m": 747.6424922851,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 1,
-    "start": "2026-12-15T13:32:45Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 71,
+    "delay_s": 111,
     "description": "Slow traffic",
     "from": "I-80 (I-280)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25685683540016000",
-    "length_m": 2517.4523295705,
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25685683540008002",
+    "length_m": 3239.0644840045,
     "roads": [
      "I-280 E"
     ],
     "severity": 1,
-    "start": "2026-12-15T12:41:15Z",
+    "start": "2026-12-15T13:43:15Z",
     "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
@@ -96,11 +82,25 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 115,
+    "delay_s": 142,
+    "description": "Slow traffic",
+    "from": "Washington Valley Rd (NJ-24)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713716020001",
+    "length_m": 461.569,
+    "roads": [
+     "County Hwy-510"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T13:45:15Z",
+    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 114,
     "description": "Slow traffic",
     "from": "Hanover Ave (Speedwell Ave/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713876018000",
-    "length_m": 511.732,
+    "length_m": 511.7319702105,
     "roads": [
      "US-202 S",
      "US-202 N"
