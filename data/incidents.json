@@ -15,31 +15,15 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 44,
+    "delay_s": 42,
     "description": "Slow traffic",
-    "from": "I-280/Exit 47A (I-80)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829308024000",
-    "length_m": 1161.8518934815,
-    "roads": [
-     "I-80 W"
-    ],
+    "from": "I-280 W",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714776024000",
+    "length_m": 591.6977727493,
+    "roads": [],
     "severity": 1,
-    "start": "2026-12-15T12:00:15Z",
-    "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 57,
-    "description": "Slow traffic",
-    "from": "New Rd/Exit 1 (I-280)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25685683540032000",
-    "length_m": 1480.2235882591,
-    "roads": [
-     "I-280 E"
-    ],
-    "severity": 1,
-    "start": "2026-12-15T11:58:15Z",
-    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+    "start": "2026-12-15T12:04:15Z",
+    "to": "I-80 W"
    }
   ],
   "label": "Montclair commute"
