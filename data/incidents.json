@@ -12,7 +12,20 @@
   "label": "Paramus commute"
  },
  "home": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "Emerson Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25639516312014000",
+    "length_m": 134.822,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-12-15T18:40:15Z",
+    "to": "Emerson Rd"
+   }
+  ],
   "label": "Near home"
  }
 }
