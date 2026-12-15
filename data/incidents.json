@@ -15,23 +15,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 85,
+    "delay_s": 169,
     "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
-    "length_m": 52.4816098938,
-    "roads": [],
+    "from": "Dryden Way (NJ-10)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
+    "length_m": 802.3673450942,
+    "roads": [
+     "NJ-10"
+    ],
     "severity": 3,
-    "start": "2026-12-15T20:17:15Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-15T20:24:15Z",
+    "to": "NJ-53/Tabor Rd (NJ-10)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 399,
+    "delay_s": 573,
     "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172452010000",
-    "length_m": 918.8160794843,
+    "length_m": 1174.1723030293,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -42,49 +44,77 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 71,
-    "description": "Backed up traffic",
+    "delay_s": 158,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
+    "length_m": 261.0264591768,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-15T20:26:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 170,
+    "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248048000",
-    "length_m": 637.0484585086,
+    "length_m": 884.4313585845,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-15T20:13:15Z",
     "to": "I-80 W"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 185,
-    "description": "Backed up traffic",
+    "delay_s": 308,
+    "description": "Stopped traffic",
     "from": "Grove St (Claremont Ave)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714538188021000",
-    "length_m": 589.6450172663,
+    "length_m": 691.278820102,
     "roads": [],
-    "severity": 2,
+    "severity": 3,
     "start": "2026-12-15T20:16:45Z",
     "to": "NJ-23/Pompton Ave (Claremont Ave)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 202,
-    "description": "Slow traffic",
+    "delay_s": 242,
+    "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040000",
-    "length_m": 3762.2481606139,
+    "length_m": 3495.1006686456,
     "roads": [
      "I-287 N"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-15T19:48:15Z",
     "to": "Parsippany Rd/Exit 40 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 118,
+    "delay_s": 128,
+    "description": "Backed up traffic",
+    "from": "Main St/Harrison Ave (Eagle Rock Ave)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714537900004000",
+    "length_m": 259.7841138298,
+    "roads": [
+     "County Hwy-611"
+    ],
+    "severity": 2,
+    "start": "2026-12-15T20:27:15Z",
+    "to": "Prospect Ave (Eagle Rock Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 89,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829304008000",
-    "length_m": 2079.7894850677,
+    "length_m": 1848.6383697516,
     "roads": [
      "I-80 W"
     ],
@@ -94,11 +124,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 49,
+    "delay_s": 62,
+    "description": "Slow traffic",
+    "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25665485736016000",
+    "length_m": 1215.1629777636,
+    "roads": [
+     "I-280 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T20:26:45Z",
+    "to": "I-80 (I-280)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 82,
     "description": "Slow traffic",
     "from": "New Rd/Exit 1 (I-280)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25679912600016000",
-    "length_m": 1825.7054961027,
+    "length_m": 2056.5002369283,
     "roads": [
      "I-280 E"
     ],
@@ -133,23 +177,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 85,
+    "delay_s": 169,
     "description": "Stopped traffic",
-    "from": "Tabor Rd",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
-    "length_m": 52.4816098938,
-    "roads": [],
+    "from": "Dryden Way (NJ-10)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
+    "length_m": 802.3673450942,
+    "roads": [
+     "NJ-10"
+    ],
     "severity": 3,
-    "start": "2026-12-15T20:17:15Z",
-    "to": "Littleton Rd"
+    "start": "2026-12-15T20:24:15Z",
+    "to": "NJ-53/Tabor Rd (NJ-10)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 399,
+    "delay_s": 573,
     "description": "Stopped traffic",
-    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172452010000",
-    "length_m": 918.8160794843,
+    "length_m": 1174.1723030293,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -160,15 +206,29 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 202,
-    "description": "Slow traffic",
+    "delay_s": 158,
+    "description": "Stopped traffic",
+    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
+    "length_m": 261.0264591768,
+    "roads": [
+     "County Hwy-650"
+    ],
+    "severity": 3,
+    "start": "2026-12-15T20:26:45Z",
+    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 242,
+    "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040000",
-    "length_m": 3762.2481606139,
+    "length_m": 3495.1006686456,
     "roads": [
      "I-287 N"
     ],
-    "severity": 1,
+    "severity": 2,
     "start": "2026-12-15T19:48:15Z",
     "to": "Parsippany Rd/Exit 40 (I-287)"
    }
