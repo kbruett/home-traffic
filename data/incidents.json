@@ -15,23 +15,11 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 137,
-    "description": "Stopped traffic",
-    "from": "State Route 10",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287064003000",
-    "length_m": 210.297,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-15T17:50:15Z",
-    "to": "Littleton Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 77,
+    "delay_s": 61,
     "description": "Stopped traffic",
     "from": "State Route 10",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287280003000",
-    "length_m": 43.6063153467,
+    "length_m": 43.6063,
     "roads": [],
     "severity": 3,
     "start": "2026-12-15T17:48:15Z",
