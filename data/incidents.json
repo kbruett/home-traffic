@@ -15,14 +15,14 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 25,
+    "delay_s": 29,
     "description": "Slow traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714776024000",
     "length_m": 591.6977727493,
     "roads": [],
     "severity": 1,
-    "start": "2026-12-15T15:04:45Z",
+    "start": "2026-12-15T15:17:45Z",
     "to": "I-80 W"
    }
   ],
