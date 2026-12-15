@@ -8,22 +8,7 @@
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 40,
-    "description": "Heavy traffic",
-    "from": "US-46/Exit 157 (Garden State Pkwy)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25708768568033001",
-    "length_m": 4016.6915559934,
-    "roads": [
-     "Garden State Pkwy N"
-    ],
-    "severity": 1,
-    "start": "2026-12-14T23:54:15Z",
-    "to": "NJ-17/Exit 163 (Garden State Pkwy)"
-   }
-  ],
+  "items": [],
   "label": "Paramus commute"
  },
  "home": {
