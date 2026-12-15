@@ -15,11 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 169,
+    "delay_s": 184,
     "description": "Stopped traffic",
-    "from": "Dryden Way (NJ-10)",
+    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
-    "length_m": 802.3673450942,
+    "length_m": 1177.7998750426,
     "roads": [
      "NJ-10"
     ],
@@ -29,7 +29,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 573,
+    "delay_s": 367,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172452010000",
@@ -44,11 +44,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 158,
+    "delay_s": 192,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
-    "length_m": 261.0264591768,
+    "length_m": 344.2250973834,
     "roads": [
      "County Hwy-650"
     ],
@@ -58,7 +58,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 170,
+    "delay_s": 260,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248048000",
@@ -70,11 +70,37 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 308,
+    "delay_s": 140,
+    "description": "Stopped traffic",
+    "from": "Main St/Harrison Ave (Eagle Rock Ave)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714537900004000",
+    "length_m": 259.7841138298,
+    "roads": [
+     "County Hwy-611"
+    ],
+    "severity": 3,
+    "start": "2026-12-15T20:27:15Z",
+    "to": "Prospect Ave (Eagle Rock Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 123,
+    "description": "Stopped traffic",
+    "from": "Van Vleck St",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714538148014000",
+    "length_m": 348.1650214717,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-15T20:31:45Z",
+    "to": "Claremont Ave"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 243,
     "description": "Stopped traffic",
     "from": "Grove St (Claremont Ave)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714538188021000",
-    "length_m": 691.278820102,
+    "length_m": 589.6450172663,
     "roads": [],
     "severity": 3,
     "start": "2026-12-15T20:16:45Z",
@@ -82,39 +108,25 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 242,
+    "delay_s": 336,
     "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040000",
-    "length_m": 3495.1006686456,
+    "length_m": 3693.1806948368,
     "roads": [
      "I-287 N"
     ],
     "severity": 2,
     "start": "2026-12-15T19:48:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
+    "to": "NJ-10/Exit 39 (I-287)"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 128,
-    "description": "Backed up traffic",
-    "from": "Main St/Harrison Ave (Eagle Rock Ave)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714537900004000",
-    "length_m": 259.7841138298,
-    "roads": [
-     "County Hwy-611"
-    ],
-    "severity": 2,
-    "start": "2026-12-15T20:27:15Z",
-    "to": "Prospect Ave (Eagle Rock Ave)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 89,
+    "delay_s": 88,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829304008000",
-    "length_m": 1848.6383697516,
+    "length_m": 1936.7459346657,
     "roads": [
      "I-80 W"
     ],
@@ -124,11 +136,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 62,
+    "delay_s": 81,
     "description": "Slow traffic",
     "from": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25665485736016000",
-    "length_m": 1215.1629777636,
+    "length_m": 2755.8570867536,
     "roads": [
      "I-280 W"
     ],
@@ -138,11 +150,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 82,
+    "delay_s": 58,
     "description": "Slow traffic",
     "from": "New Rd/Exit 1 (I-280)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25679912600016000",
-    "length_m": 2056.5002369283,
+    "length_m": 1847.0397999951,
     "roads": [
      "I-280 E"
     ],
@@ -177,11 +189,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 169,
+    "delay_s": 184,
     "description": "Stopped traffic",
-    "from": "Dryden Way (NJ-10)",
+    "from": "Ridgedale Ave (Cedar Knolls) (NJ-10)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
-    "length_m": 802.3673450942,
+    "length_m": 1177.7998750426,
     "roads": [
      "NJ-10"
     ],
@@ -191,7 +203,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 573,
+    "delay_s": 367,
     "description": "Stopped traffic",
     "from": "NJ-10 (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172452010000",
@@ -206,11 +218,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 158,
+    "delay_s": 192,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
-    "length_m": 261.0264591768,
+    "length_m": 344.2250973834,
     "roads": [
      "County Hwy-650"
     ],
@@ -220,17 +232,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 242,
+    "delay_s": 336,
     "description": "Backed up traffic",
     "from": "Lafayette Ave/Exit 36 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040000",
-    "length_m": 3495.1006686456,
+    "length_m": 3693.1806948368,
     "roads": [
      "I-287 N"
     ],
     "severity": 2,
     "start": "2026-12-15T19:48:15Z",
-    "to": "Parsippany Rd/Exit 40 (I-287)"
+    "to": "NJ-10/Exit 39 (I-287)"
    }
   ],
   "label": "Near home"
