@@ -15,15 +15,43 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 42,
-    "description": "Slow traffic",
+    "delay_s": 96,
+    "description": "Backed up traffic",
     "from": "I-280 W",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659714776024000",
-    "length_m": 591.6977727493,
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248048000",
+    "length_m": 747.991006697,
     "roads": [],
-    "severity": 1,
-    "start": "2026-12-15T12:04:15Z",
+    "severity": 2,
+    "start": "2026-12-15T12:14:15Z",
     "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 60,
+    "description": "Slow traffic",
+    "from": "US-46/Exit 47 (I-80)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829308008000",
+    "length_m": 1426.3124084393,
+    "roads": [
+     "I-80 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T12:11:45Z",
+    "to": "Beverwyck Rd/Exit 45 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 77,
+    "description": "Slow traffic",
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25685683540008000",
+    "length_m": 2482.2236132313,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T12:16:45Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
    }
   ],
   "label": "Montclair commute"
