@@ -15,7 +15,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 351,
+    "delay_s": 339,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248024000",
@@ -29,9 +29,9 @@
     "category": "Traffic jam",
     "delay_s": 40,
     "description": "Slow traffic",
-    "from": "US-46 (I-287)",
+    "from": "I-80/Exit 41 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651058340000000",
-    "length_m": 1320.6914067217,
+    "length_m": 1822.3454266635,
     "roads": [
      "I-287 S"
     ],
@@ -41,11 +41,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 153,
+    "delay_s": 110,
     "description": "Slow traffic",
-    "from": "Hook Mountain Rd/Exit 48 (I-80)",
+    "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829308008000",
-    "length_m": 2705.5501932016,
+    "length_m": 2574.943191006,
     "roads": [
      "I-80 W"
     ],
