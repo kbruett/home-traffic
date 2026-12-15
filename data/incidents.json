@@ -15,23 +15,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 114,
-    "description": "Backed up traffic",
-    "from": "I-280 W",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248048000",
-    "length_m": 884.4313585845,
+    "delay_s": 65,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816,
     "roads": [],
-    "severity": 2,
-    "start": "2026-12-15T12:14:15Z",
-    "to": "I-80 W"
+    "severity": 3,
+    "start": "2026-12-15T12:38:15Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 36,
+    "delay_s": 46,
     "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
+    "from": "I-280/Exit 47A (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829308008000",
-    "length_m": 1881.7176328643,
+    "length_m": 1170.694199299,
     "roads": [
      "I-80 W"
     ],
@@ -41,11 +41,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 63,
+    "delay_s": 39,
     "description": "Slow traffic",
     "from": "New Rd/Exit 1 (I-280)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25685683540008000",
-    "length_m": 2021.5601403977,
+    "length_m": 1716.3612301698,
     "roads": [
      "I-280 E"
     ],
@@ -68,15 +68,41 @@
   "items": [
    {
     "category": "Traffic jam",
-    "delay_s": 66,
-    "description": "Slow traffic",
+    "delay_s": 65,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-15T12:38:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 129,
+    "description": "Backed up traffic",
     "from": "exit [37]",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662599484033000",
-    "length_m": 1117.31,
+    "length_m": 1032.1861991819,
     "roads": [],
-    "severity": 1,
-    "start": "2026-12-15T12:22:15Z",
+    "severity": 2,
+    "start": "2026-12-15T12:40:15Z",
     "to": "State Route 24"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 37,
+    "description": "Slow traffic",
+    "from": "NJ-24/Exit 37 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25665484684008000",
+    "length_m": 648.4362449914,
+    "roads": [
+     "I-287 S"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T12:39:45Z",
+    "to": "NJ-124/Madison Ave/Exit 35 (I-287)"
    }
   ],
   "label": "Near home"
