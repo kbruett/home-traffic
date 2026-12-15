@@ -15,11 +15,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 403,
+    "delay_s": 58,
     "description": "Stopped traffic",
-    "from": "NJ-10 (Littleton Rd/US-202)",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-15T23:36:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 277,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172444026000",
-    "length_m": 1174.1723030293,
+    "length_m": 767.0401028358,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -30,11 +42,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 167,
+    "delay_s": 123,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
-    "length_m": 261.0264591768,
+    "length_m": 157.8006010671,
     "roads": [
      "County Hwy-650"
     ],
@@ -44,65 +56,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 126,
-    "description": "Backed up traffic",
-    "from": "Dryden Way (NJ-10)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
-    "length_m": 966.5805676241,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 2,
-    "start": "2026-12-15T20:24:15Z",
-    "to": "NJ-53/Tabor Rd (NJ-10)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 83,
-    "description": "Backed up traffic",
-    "from": "I-280 W",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248048000",
-    "length_m": 637.0484585086,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-15T20:13:15Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 28,
-    "description": "Slow traffic",
-    "from": "Parsippany Rd/Exit 40 (I-287)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287592040000",
-    "length_m": 1068.3888419215,
-    "roads": [
-     "I-287 N"
-    ],
-    "severity": 1,
-    "start": "2026-12-15T21:32:45Z",
-    "to": "US-46 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 155,
-    "description": "Slow traffic",
-    "from": "US-46/Exit 47 (I-80)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651058512008001",
-    "length_m": 4208.883350664,
-    "roads": [
-     "I-80 W"
-    ],
-    "severity": 1,
-    "start": "2026-12-15T21:51:15Z",
-    "to": "I-287/Exit 43 (I-80)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 173,
+    "delay_s": 36,
     "description": "Slow traffic",
     "from": "NJ-24/Exit 37 (I-287)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828776232000",
-    "length_m": 3016.3484988688,
+    "length_m": 1288.2691864045,
     "roads": [
      "I-287 N"
     ],
@@ -137,11 +95,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 403,
+    "delay_s": 58,
     "description": "Stopped traffic",
-    "from": "NJ-10 (Littleton Rd/US-202)",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-15T23:36:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 277,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172444026000",
-    "length_m": 1174.1723030293,
+    "length_m": 767.0401028358,
     "roads": [
      "US-202 S",
      "US-202 N"
@@ -152,31 +122,17 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 167,
+    "delay_s": 123,
     "description": "Stopped traffic",
     "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
-    "length_m": 261.0264591768,
+    "length_m": 157.8006010671,
     "roads": [
      "County Hwy-650"
     ],
     "severity": 3,
     "start": "2026-12-15T20:26:45Z",
     "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 126,
-    "description": "Backed up traffic",
-    "from": "Dryden Way (NJ-10)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25645287144011002",
-    "length_m": 966.5805676241,
-    "roads": [
-     "NJ-10"
-    ],
-    "severity": 2,
-    "start": "2026-12-15T20:24:15Z",
-    "to": "NJ-53/Tabor Rd (NJ-10)"
    }
   ],
   "label": "Near home"
