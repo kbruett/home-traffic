@@ -1,6 +1,112 @@
 {
  "commute-montclair": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "exit [4A]",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTR25685683424044000",
+    "length_m": 471.7280852362,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-08-11T16:01:38Z",
+    "to": "exit [4A]"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 85,
+    "description": "Stopped traffic",
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
+    "severity": 3,
+    "start": "2026-12-15T20:17:15Z",
+    "to": "Littleton Rd"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 399,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172452010000",
+    "length_m": 918.8160794843,
+    "roads": [
+     "US-202 S",
+     "US-202 N"
+    ],
+    "severity": 3,
+    "start": "2026-12-15T20:13:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 71,
+    "description": "Backed up traffic",
+    "from": "I-280 W",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248048000",
+    "length_m": 637.0484585086,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-15T20:13:15Z",
+    "to": "I-80 W"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 185,
+    "description": "Backed up traffic",
+    "from": "Grove St (Claremont Ave)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25714538188021000",
+    "length_m": 589.6450172663,
+    "roads": [],
+    "severity": 2,
+    "start": "2026-12-15T20:16:45Z",
+    "to": "NJ-23/Pompton Ave (Claremont Ave)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 202,
+    "description": "Slow traffic",
+    "from": "Lafayette Ave/Exit 36 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040000",
+    "length_m": 3762.2481606139,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T19:48:15Z",
+    "to": "Parsippany Rd/Exit 40 (I-287)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 118,
+    "description": "Slow traffic",
+    "from": "US-46/Exit 47 (I-80)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829304008000",
+    "length_m": 2079.7894850677,
+    "roads": [
+     "I-80 W"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T20:05:45Z",
+    "to": "I-287/Exit 43 (I-80)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 49,
+    "description": "Slow traffic",
+    "from": "New Rd/Exit 1 (I-280)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25679912600016000",
+    "length_m": 1825.7054961027,
+    "roads": [
+     "I-280 E"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T20:17:15Z",
+    "to": "Eisenhower Pkwy/4th Ave/Exit 4 (I-280)"
+   }
+  ],
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
@@ -27,32 +133,44 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 151,
+    "delay_s": 85,
     "description": "Stopped traffic",
-    "from": "Martin Luther King Ave/Horse Hill Rd (Hanover Ave/CR-650)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651057796004000",
-    "length_m": 261.0264591768,
-    "roads": [
-     "County Hwy-650"
-    ],
+    "from": "Tabor Rd",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172424011000",
+    "length_m": 52.4816098938,
+    "roads": [],
     "severity": 3,
-    "start": "2026-12-15T19:53:45Z",
-    "to": "US-202/Speedwell Ave (Hanover Ave/CR-650)"
+    "start": "2026-12-15T20:17:15Z",
+    "to": "Littleton Rd"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 131,
-    "description": "Backed up traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25659713876018000",
-    "length_m": 369.5229116271,
+    "delay_s": 399,
+    "description": "Stopped traffic",
+    "from": "Malapardis Rd (Littleton Rd/US-202)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25648172452010000",
+    "length_m": 918.8160794843,
     "roads": [
      "US-202 S",
      "US-202 N"
     ],
-    "severity": 2,
-    "start": "2026-12-15T19:41:15Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
+    "severity": 3,
+    "start": "2026-12-15T20:13:45Z",
+    "to": "Hanover Ave (Speedwell Ave/US-202)"
+   },
+   {
+    "category": "Traffic jam",
+    "delay_s": 202,
+    "description": "Slow traffic",
+    "from": "Lafayette Ave/Exit 36 (I-287)",
+    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656828924040000",
+    "length_m": 3762.2481606139,
+    "roads": [
+     "I-287 N"
+    ],
+    "severity": 1,
+    "start": "2026-12-15T19:48:15Z",
+    "to": "Parsippany Rd/Exit 40 (I-287)"
    }
   ],
   "label": "Near home"
