@@ -15,37 +15,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 339,
-    "description": "Stopped traffic",
-    "from": "I-280 W",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25662600248024000",
-    "length_m": 884.4313585845,
-    "roads": [],
-    "severity": 3,
-    "start": "2026-12-15T12:42:45Z",
-    "to": "I-80 W"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 40,
-    "description": "Slow traffic",
-    "from": "I-80/Exit 41 (I-287)",
-    "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25651058340000000",
-    "length_m": 1822.3454266635,
-    "roads": [
-     "I-287 S"
-    ],
-    "severity": 1,
-    "start": "2026-12-15T14:05:45Z",
-    "to": "NJ-10/Exit 39 (I-287)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 110,
+    "delay_s": 74,
     "description": "Slow traffic",
     "from": "US-46/Exit 47 (I-80)",
     "id": "TTI-d721d92c-29f2-4566-ab43-04c0c25d0f77-TTL25656829308008000",
-    "length_m": 2574.943191006,
+    "length_m": 2536.4444023876,
     "roads": [
      "I-80 W"
     ],
