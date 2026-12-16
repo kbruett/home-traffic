@@ -37,7 +37,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 225,
+    "delay_s": 233,
     "description": "Stopped traffic",
     "from": "US Highway 46",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25662600240009000",
@@ -49,7 +49,7 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 390,
+    "delay_s": 502,
     "description": "Stopped traffic",
     "from": "I-280 W",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25662600248048000",
@@ -61,11 +61,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 209,
+    "delay_s": 226,
     "description": "Backed up traffic",
     "from": "Hook Mountain Rd/Exit 48 (I-80)",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25656829308024000",
-    "length_m": 2981.4558519459,
+    "length_m": 3158.2647930229,
     "roads": [
      "I-80 W"
     ],
@@ -75,23 +75,23 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 96,
-    "description": "Backed up traffic",
-    "from": "State Route 10",
-    "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25659714252019002",
-    "length_m": 636.8702561539,
+    "delay_s": 57,
+    "description": "Slow traffic",
+    "from": "I-287 exit [43]",
+    "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25648172988048002",
+    "length_m": 593.3951938717,
     "roads": [],
-    "severity": 2,
-    "start": "2026-12-16T14:13:45Z",
-    "to": "I-287 N"
+    "severity": 1,
+    "start": "2026-12-16T14:24:15Z",
+    "to": "I-287 S"
    },
    {
     "category": "Traffic jam",
-    "delay_s": 130,
+    "delay_s": 75,
     "description": "Slow traffic",
     "from": "NJ-24/Exit 37 (I-287)",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25651058268048000",
-    "length_m": 2679.4947325874,
+    "length_m": 2240.5726762656,
     "roads": [
      "I-287 N"
     ],
@@ -101,11 +101,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 118,
+    "delay_s": 142,
     "description": "Slow traffic",
     "from": "US-46 (I-287)",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25651058332304000",
-    "length_m": 2378.3711938559,
+    "length_m": 3296.6633921775,
     "roads": [
      "I-287 S"
     ],
@@ -115,11 +115,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 219,
+    "delay_s": 184,
     "description": "Slow traffic",
     "from": "Garden State Pkwy/Exit 62 (I-80)",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25688570208016000",
-    "length_m": 3751.6718909952,
+    "length_m": 3079.2105198523,
     "roads": [
      "I-80 W",
      "Bergen Passaic Expy W"
@@ -130,11 +130,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 76,
+    "delay_s": 96,
     "description": "Slow traffic",
     "from": "I-80/Exit 159 (Garden State Pkwy)",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25708768360017000",
-    "length_m": 1689.2459225226,
+    "length_m": 1573.7471058502,
     "roads": [
      "Garden State Pkwy S"
     ],
@@ -144,11 +144,11 @@
    },
    {
     "category": "Traffic jam",
-    "delay_s": 74,
+    "delay_s": 84,
     "description": "Slow traffic",
     "from": "US-46/Exit 157 (Garden State Pkwy)",
     "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25711654052001001",
-    "length_m": 2494.1733520507,
+    "length_m": 2098.6742812473,
     "roads": [
      "Garden State Pkwy N"
     ],
@@ -172,47 +172,6 @@
     "severity": 4,
     "start": "2026-12-15T19:05:15Z",
     "to": "Emerson Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 165,
-    "description": "Stopped traffic",
-    "from": "Hanover Ave (Speedwell Ave/US-202)",
-    "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25659713880010000",
-    "length_m": 346.8974702714,
-    "roads": [
-     "US-202 S",
-     "US-202 N"
-    ],
-    "severity": 3,
-    "start": "2026-12-16T13:15:45Z",
-    "to": "Spring St (Speedwell Ave/US-202)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 96,
-    "description": "Backed up traffic",
-    "from": "Mills St (Sussex/CR-617)",
-    "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25656828392012000",
-    "length_m": 227.5438049403,
-    "roads": [
-     "County Hwy-617"
-    ],
-    "severity": 2,
-    "start": "2026-12-16T14:16:15Z",
-    "to": "US-202/Speedwell Ave (Sussex/CR-617)"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 64,
-    "description": "Backed up traffic",
-    "from": "Morris Ave (County Hwy-510) exit [36]",
-    "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTL25662599240012000",
-    "length_m": 108.9159728931,
-    "roads": [],
-    "severity": 2,
-    "start": "2026-12-16T14:19:45Z",
-    "to": "Ridgedale Ave"
    }
   ],
   "label": "Near home"
