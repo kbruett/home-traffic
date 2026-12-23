@@ -22329,3 +22329,8 @@ timestamp,dow,hour,current_mph,freeflow_mph,congestion_pct,place,direction,trave
 2026-12-23T06:41:18-05:00,2,6,13.5,13.5,0,east-hanover,Northbound,134,134
 2026-12-23T06:41:18-05:00,2,6,52.1,54.3,4.1,commute-paramus,To office,2060,1975
 2026-12-23T06:41:18-05:00,2,6,49.9,52.5,5.0,commute-paramus,To home,2106,2001
+2026-12-23T06:51:18-05:00,2,6,16.6,18.0,8.0,speedwell,Northbound,113,104
+2026-12-23T06:51:18-05:00,2,6,16.0,16.6,3.4,speedwell,Southbound,117,113
+2026-12-23T06:51:18-05:00,2,6,14.4,14.7,1.8,east-hanover,Southbound,283,278
+2026-12-23T06:51:18-05:00,2,6,13.4,13.5,0.7,east-hanover,Northbound,135,134
+2026-12-23T06:51:18-05:00,2,6,51.2,54.3,5.7,commute-paramus,To office,2094,1975
