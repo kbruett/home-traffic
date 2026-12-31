@@ -27823,3 +27823,7 @@ timestamp,dow,hour,current_mph,freeflow_mph,congestion_pct,place,direction,trave
 2026-12-31T11:00:56-05:00,3,11,15.8,16.7,5.9,speedwell,Southbound,119,112
 2026-12-31T11:00:56-05:00,3,11,13.9,14.7,5.5,east-hanover,Southbound,293,277
 2026-12-31T11:00:56-05:00,3,11,13.2,13.5,2.2,east-hanover,Northbound,137,134
+2026-12-31T11:10:56-05:00,3,11,16.2,18.0,10.3,speedwell,Northbound,116,104
+2026-12-31T11:10:56-05:00,3,11,15.4,16.7,8.2,speedwell,Southbound,122,112
+2026-12-31T11:10:56-05:00,3,11,13.5,14.7,8.3,east-hanover,Southbound,302,277
+2026-12-31T11:10:56-05:00,3,11,13.0,13.5,3.6,east-hanover,Northbound,139,134
