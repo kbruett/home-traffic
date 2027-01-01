@@ -24,20 +24,6 @@
     "severity": 4,
     "start": "2026-12-15T19:05:15Z",
     "to": "Emerson Rd"
-   },
-   {
-    "category": "Traffic jam",
-    "delay_s": 148,
-    "description": "Backed up traffic",
-    "from": "NJ-124/Madison Ave (South St/NJ-24)",
-    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTL25662599264019000",
-    "length_m": 559.404163877,
-    "roads": [
-     "NJ-124"
-    ],
-    "severity": 2,
-    "start": "2027-01-01T00:57:45Z",
-    "to": "US-202/N Park Pl/Market St/Bank St (W Park Pl/Washington St/South St/NJ-24)"
    }
   ],
   "label": "Near home"
