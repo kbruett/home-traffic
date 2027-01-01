@@ -4,22 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Dangerous conditions",
-    "delay_s": 0,
-    "description": "Obstruction on the road",
-    "from": "I-95/US-9/Exit 129 (Garden State Pkwy)",
-    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTR25801097892025001",
-    "length_m": 306.851606361,
-    "roads": [
-     "Garden State Pkwy N"
-    ],
-    "severity": 0,
-    "start": "2027-01-01T21:07:15Z",
-    "to": "US-1/Exit 130 (Garden State Pkwy)"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
