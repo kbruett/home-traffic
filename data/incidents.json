@@ -4,20 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 56,
-    "description": "Backed up traffic",
-    "from": "exit [136]",
-    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTL25769359192012000",
-    "length_m": 66.5472134623,
-    "roads": [],
-    "severity": 2,
-    "start": "2027-01-01T13:14:15Z",
-    "to": "Centennial Ave"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
