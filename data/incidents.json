@@ -1,6 +1,19 @@
 {
  "commute-montclair": {
-  "items": [],
+  "items": [
+   {
+    "category": "Road closed",
+    "delay_s": 0,
+    "description": "Closed",
+    "from": "exit [4A]",
+    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTR25685683424044000",
+    "length_m": 471.7280852362,
+    "roads": [],
+    "severity": 4,
+    "start": "2026-08-11T16:01:30Z",
+    "to": "exit [4A]"
+   }
+  ],
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
@@ -18,7 +31,7 @@
     "delay_s": 0,
     "description": "Closed",
     "from": "Emerson Rd",
-    "id": "TTI-12cb0954-614e-433a-861b-03b42656189a-TTR25639516312014000",
+    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTR25639516312014000",
     "length_m": 134.822,
     "roads": [],
     "severity": 4,
