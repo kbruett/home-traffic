@@ -4,20 +4,7 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [
-   {
-    "category": "Traffic jam",
-    "delay_s": 78,
-    "description": "Stopped traffic",
-    "from": "Eugene Blvd",
-    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTL25832836892012000",
-    "length_m": 101.9551601914,
-    "roads": [],
-    "severity": 3,
-    "start": "2027-01-01T20:05:15Z",
-    "to": "US Highway 9"
-   }
-  ],
+  "items": [],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
