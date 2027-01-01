@@ -4,7 +4,22 @@
   "label": "Montclair commute"
  },
  "commute-old-bridge": {
-  "items": [],
+  "items": [
+   {
+    "category": "Dangerous conditions",
+    "delay_s": 0,
+    "description": "Obstruction on the road",
+    "from": "Centennial Ave/Exit 136 (Garden State Pkwy)",
+    "id": "TTI-b6880195-eebf-44c4-9567-36095c8670ae-TTR25763588208057002",
+    "length_m": 682.1671854915,
+    "roads": [
+     "Garden State Pkwy N"
+    ],
+    "severity": 0,
+    "start": "2027-01-01T20:57:15Z",
+    "to": "NJ-28/Exit 137 (Garden State Pkwy)"
+   }
+  ],
   "label": "Old Bridge commute"
  },
  "commute-paramus": {
